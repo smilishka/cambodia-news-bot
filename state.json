@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/99294": "2026-11-19T14:00+07:00",
-  "https://khmertimeskh.com/502059913/6-foreigners-arrested-for-impersonating-chinese-soldiers": "2026-11-19T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99297": "2026-11-19T14:00+07:00",
-  "https://khmertimeskh.com/502059965/72-indonesian-nationals-deported-over-illegal-stay-work-and-online-scam-activities": "2026-11-19T14:00+07:00",
-  "https://khmertimeskh.com/502059697/chaktomuk-walk-street-to-open-for-five-days-during-water-festival": "2026-11-19T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99285": "2026-11-19T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/99308": "2026-11-19T20:00+07:00",
   "https://khmertimeskh.com/502059678/78-arrested-in-tonle-sap-illegal-fishing-crackdown": "2026-11-19T20:00+07:00",
   "https://khmertimeskh.com/502060080/gdi-denies-airport-officers-abused-woman-barred-from-travelling-to-sri-lanka": "2026-11-19T20:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com?p=2063088": "2026-11-29T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/99649": "2026-11-29T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/99644": "2026-11-29T08:00+07:00",
-  "https://khmertimeskh.com/502063063/cambodia-shifts-investment-focus-to-high-value-manufacturing": "2026-11-29T08:00+07:00"
+  "https://khmertimeskh.com/502063063/cambodia-shifts-investment-focus-to-high-value-manufacturing": "2026-11-29T08:00+07:00",
+  "https://khmertimeskh.com?p=2063252": "2026-11-29T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99670": "2026-11-29T14:00+07:00",
+  "https://khmertimeskh.com/502063263/20-injured-in-multi-vehicle-crash-in-kampong-speu": "2026-11-29T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99672": "2026-11-29T14:00+07:00",
+  "https://khmertimeskh.com?p=2063242": "2026-11-29T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99667": "2026-11-29T14:00+07:00"
  },
  "recent": [
-  {
-   "src": "10 foreigners arrested in Phnom Penh online scam raid",
-   "ru": "В Пномпене провели крупный рейд и задержали десятерых иностранцев",
-   "at": "2026-11-20T14:00+07:00"
-  },
-  {
-   "src": "Beauty influencer jailed over fatal Phnom Penh hit-and-run",
-   "ru": "Известную бьюти-инфлюенсера в Пномпене приговорили к реальному сроку",
-   "at": "2026-11-20T14:00+07:00"
-  },
-  {
-   "src": "Cambodian businessman sanctioned by US over scam allegations",
-   "ru": "США ввели санкции против обладателя камбоджийского паспорта из-за скам-центров",
-   "at": "2026-11-20T20:00+07:00"
-  },
   {
    "src": "Meth’d up trip: Laotian nationals in court after major Phnom Penh drug bust",
    "ru": "Крупный перехват метамфетамина в Пномпене закончился судом для иностранцев",
@@ -581,12 +566,26 @@
    "src": "Cambodia shifts investment focus to high-value manufacturing",
    "ru": "Камбоджа меняет курс: страна переходит к высокотехнологичному производству",
    "at": "2026-11-29T08:00+07:00"
+  },
+  {
+   "src": "Thai ‘Mama’ noodles to shut down operations after 20 years, citing consumer resistance to Thai products",
+   "ru": "Легендарный бренд лапши Mama уходит из Камбоджи после 20 лет на рынке",
+   "at": "2026-11-29T14:00+07:00"
+  },
+  {
+   "src": "20 injured in multi-vehicle crash in Kampong Speu",
+   "ru": "Страшная массовая авария на трассе в Камбодже: пострадали 20 человек",
+   "at": "2026-11-29T14:00+07:00"
+  },
+  {
+   "src": "Cambodia ranked as the 8th cheapest country in the world for tourists",
+   "ru": "Камбоджа вошла в топ-10 самых дешевых стран мира для туристов",
+   "at": "2026-11-29T14:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-11-29T08:00+07:00",
+ "last_run": "2026-11-29T14:00+07:00",
  "slots_done": [
-  "2026-11-19 14:00",
   "2026-11-19 20:00",
   "2026-11-20 08:00",
   "2026-11-20 14:00",
@@ -615,6 +614,7 @@
   "2026-11-28 08:00",
   "2026-11-28 14:00",
   "2026-11-28 20:00",
-  "2026-11-29 08:00"
+  "2026-11-29 08:00",
+  "2026-11-29 14:00"
  ]
 }
