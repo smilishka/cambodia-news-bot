@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://phnompenhpost.com/national/kampot-deputy-police-chief-among-11-arrested-in-almost-one-tonne-drug-bust": "2026-11-21T14:00+07:00",
-  "https://t.me/thephnompenhpost/34953": "2026-11-21T14:00+07:00",
-  "https://phnompenhpost.com/business/gs25-signs-a-master-franchise-agreement-with-meta-retail-in-cambodia": "2026-11-21T14:00+07:00",
-  "https://t.me/thephnompenhpost/34935": "2026-11-21T14:00+07:00",
-  "https://phnompenhpost.com/national/living-heritage-taking-over-siem-reap-with-three-free-shows": "2026-11-21T14:00+07:00",
-  "https://t.me/thephnompenhpost/34955": "2026-11-21T14:00+07:00",
   "https://phnompenhpost.com/socialite/visa-and-national-bank-of-cambodia-sign-mou-to-advance-cross-border-qr-payment-connectivity": "2026-11-21T20:00+07:00",
   "https://t.me/thephnompenhpost/34946": "2026-11-21T20:00+07:00",
   "https://khmertimeskh.com?p=2061035": "2026-11-21T20:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com?p=2064000": "2026-12-01T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/99739": "2026-12-01T08:00+07:00",
   "https://khmertimeskh.com?p=2064209": "2026-12-01T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99742": "2026-12-01T08:00+07:00"
+  "https://t.me/khmertimesbreakingnews/99742": "2026-12-01T08:00+07:00",
+  "https://t.me/thephnompenhpost/35069": "2026-12-01T14:00+07:00",
+  "https://phnompenhpost.com/national/russian-eu-diplomats-trade-accusations-over-recruitment-of-cambodians-to-fight-in-ukraine": "2026-12-01T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99758": "2026-12-01T14:00+07:00",
+  "https://khmertimeskh.com?p=2064459": "2026-12-01T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99744": "2026-12-01T14:00+07:00",
+  "https://khmertimeskh.com?p=2064373": "2026-12-01T14:00+07:00"
  },
  "recent": [
-  {
-   "src": "11 foreigners arrested in Sihanoukville crime crackdown",
-   "ru": "Масштабный рейд в Сиануквиле закончился арестом 11 иностранных граждан",
-   "at": "2026-11-22T14:00+07:00"
-  },
-  {
-   "src": "Retail fuel prices drop again as global oil eases",
-   "ru": "Приятные новости для водителей в Камбодже снова снизились цены на топливо",
-   "at": "2026-11-22T14:00+07:00"
-  },
-  {
-   "src": "Drug suspect caught with over 15kg of ‘ice’",
-   "ru": "Крупный улов полиции в Баттамбанге: у контрабандиста изъяли огромную партию льда",
-   "at": "2026-11-22T20:00+07:00"
-  },
   {
    "src": "Former Cultural Village finds a new role as Siem Reap’s Angkor Green Gardens",
    "ru": "Знаменитая Культурная деревня в Сиемреапе открылась в совершенно новом формате",
@@ -581,12 +566,26 @@
    "src": "Funan Techo Canal enters phase two across 11 sites",
    "ru": "Грандиозная стройка канала Фунань Течо в Камбодже перешла на второй этап",
    "at": "2026-12-01T08:00+07:00"
+  },
+  {
+   "src": "Russian, EU diplomats trade accusations over recruitment of Cambodians to fight in Ukraine",
+   "ru": "Дипломатический скандал в Камбодже: дипломаты России и ЕС спорят о вербовке",
+   "at": "2026-12-01T14:00+07:00"
+  },
+  {
+   "src": "Foreigner found dead in Phnom Penh apartment",
+   "ru": "Страшная находка в Пномпене: иностранца нашли мертвым в собственной квартире",
+   "at": "2026-12-01T14:00+07:00"
+  },
+  {
+   "src": "International tourist arrivals drop 42.6% to 2.72 million in first 10 months of 2026",
+   "ru": "Туристический спад в Камбодже: число иностранных гостей стремительно упало",
+   "at": "2026-12-01T14:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-01T08:00+07:00",
+ "last_run": "2026-12-01T14:00+07:00",
  "slots_done": [
-  "2026-11-21 14:00",
   "2026-11-21 20:00",
   "2026-11-22 08:00",
   "2026-11-22 14:00",
@@ -615,6 +614,7 @@
   "2026-11-30 08:00",
   "2026-11-30 14:00",
   "2026-11-30 20:00",
-  "2026-12-01 08:00"
+  "2026-12-01 08:00",
+  "2026-12-01 14:00"
  ]
 }
