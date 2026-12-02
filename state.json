@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com?p=2061045": "2026-11-22T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99444": "2026-11-22T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99437": "2026-11-22T08:00+07:00",
-  "https://khmertimeskh.com?p=2060993": "2026-11-22T08:00+07:00",
-  "https://khmertimeskh.com?p=2061030": "2026-11-22T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99442": "2026-11-22T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/99463": "2026-11-22T14:00+07:00",
   "https://khmertimeskh.com?p=2061324": "2026-11-22T14:00+07:00",
   "https://khmertimeskh.com?p=2061329": "2026-11-22T14:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com?p=2064480": "2026-12-01T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/99763": "2026-12-01T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/99777": "2026-12-01T20:00+07:00",
-  "https://khmertimeskh.com?p=2064629": "2026-12-01T20:00+07:00"
+  "https://khmertimeskh.com?p=2064629": "2026-12-01T20:00+07:00",
+  "https://khmertimeskh.com?p=2064468": "2026-12-02T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99760": "2026-12-02T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99814": "2026-12-02T08:00+07:00",
+  "https://khmertimeskh.com/502064954/asean-community-day-in-phnom-penh-2026": "2026-12-02T08:00+07:00",
+  "https://khmertimeskh.com?p=2064485": "2026-12-02T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99762": "2026-12-02T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Two suspects arrested over online cigarette scam",
-   "ru": "Продажа сигарет в сети оказалась ловушкой: в Пномпене поймали интернет-мошенников",
-   "at": "2026-11-23T08:00+07:00"
-  },
-  {
-   "src": "PM says border closure with Thailand has not crippled Cambodia’s production and agriculture",
-   "ru": "Закрытие границ с Таиландом не смогло разрушить экономику Камбоджи",
-   "at": "2026-11-23T08:00+07:00"
-  },
-  {
-   "src": "Foreigner fire shots at Sihanoukville café, then shoots himself",
-   "ru": "Иностранец устроил стрельбу у кафе в Сиануквиле и покончил с собой",
-   "at": "2026-11-23T14:00+07:00"
-  },
   {
    "src": "Russian Embassy in Cambodia responds to ‘anti-Russian’ article published by Cambodianess",
    "ru": "Посольство России в Камбодже ответило на скандальную статью в СМИ",
@@ -581,12 +566,26 @@
    "src": "Road accidents claim 165 lives in November",
    "ru": "Смертельная статистика на дорогах Камбоджи снова заставляет насторожиться",
    "at": "2026-12-01T20:00+07:00"
+  },
+  {
+   "src": "‘Not Team’ gang members arrested",
+   "ru": "Опасная группировка в Пномпене: полиция задержала бандитов после атаки",
+   "at": "2026-12-02T08:00+07:00"
+  },
+  {
+   "src": "ASEAN Community Day in Phnom Penh 2026",
+   "ru": "Большой праздник в столице: дипломаты АСЕАН готовят событие в Пномпене",
+   "at": "2026-12-02T08:00+07:00"
+  },
+  {
+   "src": "Baby found abandoned on National Road 10",
+   "ru": "Шокирующая находка у трассы: брошенного младенца спасли в Кох Конге",
+   "at": "2026-12-02T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-01T20:00+07:00",
+ "last_run": "2026-12-02T08:00+07:00",
  "slots_done": [
-  "2026-11-22 08:00",
   "2026-11-22 14:00",
   "2026-11-22 20:00",
   "2026-11-23 08:00",
@@ -615,6 +614,7 @@
   "2026-11-30 20:00",
   "2026-12-01 08:00",
   "2026-12-01 14:00",
-  "2026-12-01 20:00"
+  "2026-12-01 20:00",
+  "2026-12-02 08:00"
  ]
 }
