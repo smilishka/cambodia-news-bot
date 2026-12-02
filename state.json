@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com?p=2061351": "2026-11-22T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99470": "2026-11-22T20:00+07:00",
-  "https://phnompenhpost.com/national/former-cultural-village-finds-a-new-role-as-siem-reaps-angkor-green-gardens": "2026-11-22T20:00+07:00",
-  "https://t.me/thephnompenhpost/34969": "2026-11-22T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99475": "2026-11-22T20:00+07:00",
-  "https://khmertimeskh.com?p=2061371": "2026-11-22T20:00+07:00",
   "https://khmertimeskh.com?p=2061532": "2026-11-23T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/99483": "2026-11-23T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/99471": "2026-11-23T08:00+07:00",
@@ -185,24 +179,15 @@
   "https://khmertimeskh.com?p=2065459": "2026-12-02T18:24+07:00",
   "https://t.me/khmertimesbreakingnews/99866": "2026-12-02T18:24+07:00",
   "https://khmertimeskh.com?p=2065377": "2026-12-02T18:24+07:00",
-  "https://t.me/khmertimesbreakingnews/99851": "2026-12-02T18:24+07:00"
+  "https://t.me/khmertimesbreakingnews/99851": "2026-12-02T18:24+07:00",
+  "https://t.me/khmertimesbreakingnews/99828": "2026-12-03T05:01+07:00",
+  "https://khmertimeskh.com?p=2065298": "2026-12-03T05:01+07:00",
+  "https://t.me/khmertimesbreakingnews/99833": "2026-12-03T05:01+07:00",
+  "https://khmertimeskh.com?p=2065269": "2026-12-03T05:01+07:00",
+  "https://phnompenhpost.com/business/government-launches-digital-application-system-for-tourism-licences": "2026-12-03T05:01+07:00",
+  "https://t.me/thephnompenhpost/35085": "2026-12-03T05:01+07:00"
  },
  "recent": [
-  {
-   "src": "Sunny start to Water Festival predicted",
-   "ru": "Синоптики рассказали о погоде на первые дни Праздника воды в Камбодже",
-   "at": "2026-11-24T08:00+07:00"
-  },
-  {
-   "src": "Green Season 2026 campaign drives 16% surge in domestic tourism",
-   "ru": "Туристическая кампания в Камбодже принесла неожиданно мощный результат",
-   "at": "2026-11-24T08:00+07:00"
-  },
-  {
-   "src": "Man arrested after luxury car crash kills motorcyclist",
-   "ru": "Водитель элитного автомобиля задержан после смертельного ДТП",
-   "at": "2026-11-24T14:00+07:00"
-  },
   {
    "src": "IN PICTURES: 160,000 visit Phnom Penh Walk Street for Water Festival",
    "ru": "Сто тысяч человек посетили пешеходную зону в Пномпене",
@@ -587,12 +572,26 @@
    "src": "Koh Rong declared smoke-free tourism city to protect marine and air environments",
    "ru": "Популярный островной курорт в Камбодже объявили полностью свободным от дыма",
    "at": "2026-12-02T18:24+07:00"
+  },
+  {
+   "src": "Hun Manet orders urgent action to rescue Cambodians allegedly forced to fight in Ukraine",
+   "ru": "Премьер-министр приказал срочно спасти попавших на войну кхмеров",
+   "at": "2026-12-03T05:01+07:00"
+  },
+  {
+   "src": "Authorities draw a blank in Bavet scam raids",
+   "ru": "Полиция ушла ни с чем после облавы на скам-центры в Бавете",
+   "at": "2026-12-03T05:01+07:00"
+  },
+  {
+   "src": "Government launches digital application system for tourism licences",
+   "ru": "В Камбодже запустили цифровые лицензии для туристического бизнеса",
+   "at": "2026-12-03T05:01+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-02T18:24+07:00",
+ "last_run": "2026-12-03T05:01+07:00",
  "slots_done": [
-  "2026-11-23 08:00",
   "2026-11-23 14:00",
   "2026-11-23 20:00",
   "2026-11-24 08:00",
@@ -621,6 +620,7 @@
   "2026-12-01 20:00",
   "2026-12-02 08:00",
   "2026-12-02 14:00",
-  "2026-12-02 20:00"
+  "2026-12-02 20:00",
+  "2026-12-03 08:00"
  ]
 }
