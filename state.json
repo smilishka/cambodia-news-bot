@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/99463": "2026-11-22T14:00+07:00",
-  "https://khmertimeskh.com?p=2061324": "2026-11-22T14:00+07:00",
-  "https://khmertimeskh.com?p=2061329": "2026-11-22T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99464": "2026-11-22T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99457": "2026-11-22T14:00+07:00",
-  "https://khmertimeskh.com?p=2061281": "2026-11-22T14:00+07:00",
   "https://khmertimeskh.com?p=2061351": "2026-11-22T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/99470": "2026-11-22T20:00+07:00",
   "https://phnompenhpost.com/national/former-cultural-village-finds-a-new-role-as-siem-reaps-angkor-green-gardens": "2026-11-22T20:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/99814": "2026-12-02T08:00+07:00",
   "https://khmertimeskh.com/502064954/asean-community-day-in-phnom-penh-2026": "2026-12-02T08:00+07:00",
   "https://khmertimeskh.com?p=2064485": "2026-12-02T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99762": "2026-12-02T08:00+07:00"
+  "https://t.me/khmertimesbreakingnews/99762": "2026-12-02T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99827": "2026-12-02T14:00+07:00",
+  "https://khmertimeskh.com/502065220/colonel-arrested-after-phnom-penh-shooting-incident": "2026-12-02T14:00+07:00",
+  "https://khmertimeskh.com?p=2065321": "2026-12-02T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99844": "2026-12-02T14:00+07:00",
+  "https://khmertimeskh.com/502064962/sihanoukville-welcomes-1900-aboard-westerdam-liner": "2026-12-02T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99825": "2026-12-02T14:00+07:00"
  },
  "recent": [
-  {
-   "src": "Russian Embassy in Cambodia responds to ‘anti-Russian’ article published by Cambodianess",
-   "ru": "Посольство России в Камбодже ответило на скандальную статью в СМИ",
-   "at": "2026-11-23T14:00+07:00"
-  },
-  {
-   "src": "West Mebon Temple enhances visitor experience with new tourism facilities and routes",
-   "ru": "Древний храм Западный Мебон в Сиемреапе открылся после реставрации",
-   "at": "2026-11-23T14:00+07:00"
-  },
-  {
-   "src": "Senior Kampot police officer charged over 874kg ketamine haul, money laundering",
-   "ru": "Замглавы полиции Кампота арестован за рекордную партию кетамина",
-   "at": "2026-11-23T20:00+07:00"
-  },
   {
    "src": "Korean convenience store plans 500 outlets in Cambodia in 10 years",
    "ru": "Южнокорейская сеть магазинов захватит рынок Камбоджи",
@@ -581,12 +566,26 @@
    "src": "Baby found abandoned on National Road 10",
    "ru": "Шокирующая находка у трассы: брошенного младенца спасли в Кох Конге",
    "at": "2026-12-02T08:00+07:00"
+  },
+  {
+   "src": "Colonel arrested after Phnom Penh shooting incident",
+   "ru": "Пьяные разборки с пальбой: в Пномпене арестован высокопоставленный военный",
+   "at": "2026-12-02T14:00+07:00"
+  },
+  {
+   "src": "Tourism Ministry launches online licensing system through CamDX for tourism businesses",
+   "ru": "Бизнес станет ближе: Минтуризма запустило онлайн-лицензирование через CamDX",
+   "at": "2026-12-02T14:00+07:00"
+  },
+  {
+   "src": "Sihanoukville welcomes 1,900 aboard Westerdam liner",
+   "ru": "Морской сезон открыт: в Сиануквиль прибыли почти 1900 туристов на лайнере",
+   "at": "2026-12-02T14:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-02T08:00+07:00",
+ "last_run": "2026-12-02T14:00+07:00",
  "slots_done": [
-  "2026-11-22 14:00",
   "2026-11-22 20:00",
   "2026-11-23 08:00",
   "2026-11-23 14:00",
@@ -615,6 +614,7 @@
   "2026-12-01 08:00",
   "2026-12-01 14:00",
   "2026-12-01 20:00",
-  "2026-12-02 08:00"
+  "2026-12-02 08:00",
+  "2026-12-02 14:00"
  ]
 }
