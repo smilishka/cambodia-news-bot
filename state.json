@@ -1,17 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com?p=2061532": "2026-11-23T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99483": "2026-11-23T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99471": "2026-11-23T08:00+07:00",
-  "https://khmertimeskh.com?p=2061357": "2026-11-23T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99458": "2026-11-23T08:00+07:00",
-  "https://khmertimeskh.com?p=2061288": "2026-11-23T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99492": "2026-11-23T14:00+07:00",
-  "https://khmertimeskh.com?p=2061585": "2026-11-23T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99499": "2026-11-23T14:00+07:00",
-  "https://khmertimeskh.com?p=2061621": "2026-11-23T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99503": "2026-11-23T14:00+07:00",
-  "https://khmertimeskh.com?p=2061710": "2026-11-23T14:00+07:00",
   "https://t.me/thephnompenhpost/34975": "2026-11-23T20:00+07:00",
   "https://phnompenhpost.com/national/senior-kampot-police-officer-charged-over-874kg-ketamine-haul-money-laundering": "2026-11-23T20:00+07:00",
   "https://khmertimeskh.com?p=2061655": "2026-11-23T20:00+07:00",
@@ -185,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/99833": "2026-12-03T05:01+07:00",
   "https://khmertimeskh.com?p=2065269": "2026-12-03T05:01+07:00",
   "https://phnompenhpost.com/business/government-launches-digital-application-system-for-tourism-licences": "2026-12-03T05:01+07:00",
-  "https://t.me/thephnompenhpost/35085": "2026-12-03T05:01+07:00"
+  "https://t.me/thephnompenhpost/35085": "2026-12-03T05:01+07:00",
+  "https://khmertimeskh.com/502065785/military-officer-arrested-after-firing-shots-in-row-with-neighbour": "2026-12-03T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99887": "2026-12-03T14:00+07:00",
+  "https://khmertimeskh.com?p=2066054": "2026-12-03T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99898": "2026-12-03T14:00+07:00",
+  "https://khmertimeskh.com?p=2066257": "2026-12-03T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99918": "2026-12-03T14:00+07:00"
  },
  "recent": [
-  {
-   "src": "IN PICTURES: 160,000 visit Phnom Penh Walk Street for Water Festival",
-   "ru": "Сто тысяч человек посетили пешеходную зону в Пномпене",
-   "at": "2026-11-24T14:00+07:00"
-  },
-  {
-   "src": "Cambodia strongly protests Thailand’s continued violations of its sovereignty and territorial integrity",
-   "ru": "Камбоджа выразила жесткий протест из-за действий соседей",
-   "at": "2026-11-24T14:00+07:00"
-  },
-  {
-   "src": "Cambodia protests Thai military construction, unauthorised tours of occupied territory",
-   "ru": "Камбоджа выразила жесткий протест военным Таиланда из-за действий на границе",
-   "at": "2026-11-24T17:28+07:00"
-  },
   {
    "src": "Driver arrested after Phnom Penh crash injures two",
    "ru": "В Пномпене водитель на полной скорости сбил людей и попытался сбежать с места аварии",
@@ -587,12 +566,26 @@
    "src": "Government launches digital application system for tourism licences",
    "ru": "В Камбодже запустили цифровые лицензии для туристического бизнеса",
    "at": "2026-12-03T05:01+07:00"
+  },
+  {
+   "src": "Military officer arrested after firing shots in row with neighbour",
+   "ru": "Пьяные споры с соседями закончились стрельбой в Пномпене",
+   "at": "2026-12-03T14:00+07:00"
+  },
+  {
+   "src": "EDC announces 4 days of power cuts in Phnom Penh",
+   "ru": "Жителей Пномпеня предупредили о четырех днях без света",
+   "at": "2026-12-03T14:00+07:00"
+  },
+  {
+   "src": "Phnom Penh announces temporary traffic diversions for celebration of Khmer Wedding’s UNESCO recognition",
+   "ru": "Столичные дороги перекроют ради праздника кхмерской свадьбы",
+   "at": "2026-12-03T14:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-03T05:01+07:00",
+ "last_run": "2026-12-03T14:00+07:00",
  "slots_done": [
-  "2026-11-23 14:00",
   "2026-11-23 20:00",
   "2026-11-24 08:00",
   "2026-11-24 14:00",
@@ -621,6 +614,7 @@
   "2026-12-02 08:00",
   "2026-12-02 14:00",
   "2026-12-02 20:00",
-  "2026-12-03 08:00"
+  "2026-12-03 08:00",
+  "2026-12-03 14:00"
  ]
 }
