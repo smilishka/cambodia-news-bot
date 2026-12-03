@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/thephnompenhpost/34975": "2026-11-23T20:00+07:00",
-  "https://phnompenhpost.com/national/senior-kampot-police-officer-charged-over-874kg-ketamine-haul-money-laundering": "2026-11-23T20:00+07:00",
-  "https://khmertimeskh.com?p=2061655": "2026-11-23T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99502": "2026-11-23T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99508": "2026-11-23T20:00+07:00",
-  "https://khmertimeskh.com?p=2061758": "2026-11-23T20:00+07:00",
   "https://khmertimeskh.com?p=2061636": "2026-11-24T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/99500": "2026-11-24T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/99489": "2026-11-24T08:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com?p=2066054": "2026-12-03T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/99898": "2026-12-03T14:00+07:00",
   "https://khmertimeskh.com?p=2066257": "2026-12-03T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99918": "2026-12-03T14:00+07:00"
+  "https://t.me/khmertimesbreakingnews/99918": "2026-12-03T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99943": "2026-12-03T20:00+07:00",
+  "https://khmertimeskh.com?p=2066499": "2026-12-03T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99899": "2026-12-03T20:00+07:00",
+  "https://khmertimeskh.com?p=2065765": "2026-12-03T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/99916": "2026-12-03T20:00+07:00",
+  "https://khmertimeskh.com?p=2065821": "2026-12-03T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Driver arrested after Phnom Penh crash injures two",
-   "ru": "В Пномпене водитель на полной скорости сбил людей и попытался сбежать с места аварии",
-   "at": "2026-11-24T17:28+07:00"
-  },
-  {
-   "src": "Reservoirs nearly full as authorities prepare to counter El Niño",
-   "ru": "Камбоджа готовится к сильнейшей засухе и рекордной жаре из-за явления Эль-Ниньо",
-   "at": "2026-11-24T17:28+07:00"
-  },
-  {
-   "src": "Live firing expected as Cambodia, China stage 15-day Golden Dragon military exercises",
-   "ru": "Камбоджа и Китай начинают масштабные учения со стрельбами и дронами",
-   "at": "2026-11-25T05:47+07:00"
-  },
   {
    "src": "US proposes fingerprint digitisation partnership",
    "ru": "США предлагают оцифровать все отпечатки пальцев в Камбодже",
@@ -581,12 +566,26 @@
    "src": "Phnom Penh announces temporary traffic diversions for celebration of Khmer Wedding’s UNESCO recognition",
    "ru": "Столичные дороги перекроют ради праздника кхмерской свадьбы",
    "at": "2026-12-03T14:00+07:00"
+  },
+  {
+   "src": "Police nab 78 youth gangs, arrest 299 in November",
+   "ru": "Масштабная зачистка: почти три сотни подростков задержаны по всей стране",
+   "at": "2026-12-03T20:00+07:00"
+  },
+  {
+   "src": "Cambodia working with Thailand to aid detained migrant workers",
+   "ru": "Камбоджа помогает своим гражданам, задержанным за нелегальный переход границы",
+   "at": "2026-12-03T20:00+07:00"
+  },
+  {
+   "src": "Koh Rong declared smoke-free tourism destination",
+   "ru": "Остров Кох Ронг официально объявлен зоной, свободной от табачного дыма",
+   "at": "2026-12-03T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-03T14:00+07:00",
+ "last_run": "2026-12-03T20:00+07:00",
  "slots_done": [
-  "2026-11-23 20:00",
   "2026-11-24 08:00",
   "2026-11-24 14:00",
   "2026-11-24 20:00",
@@ -615,6 +614,7 @@
   "2026-12-02 14:00",
   "2026-12-02 20:00",
   "2026-12-03 08:00",
-  "2026-12-03 14:00"
+  "2026-12-03 14:00",
+  "2026-12-03 20:00"
  ]
 }
