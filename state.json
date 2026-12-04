@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://phnompenhpost.com/national/cambodia-protests-thai-military-construction-unauthorised-tours-of-occupied-territory": "2026-11-24T17:28+07:00",
-  "https://t.me/thephnompenhpost/34979": "2026-11-24T17:28+07:00",
-  "https://khmertimeskh.com/502061823/driver-arrested-after-phnom-penh-crash-injures-two": "2026-11-24T17:28+07:00",
-  "https://t.me/khmertimesbreakingnews/99517": "2026-11-24T17:28+07:00",
-  "https://t.me/thephnompenhpost/34974": "2026-11-24T17:28+07:00",
-  "https://phnompenhpost.com/national/reservoirs-nearly-full-as-authorities-prepare-to-counter-el-nino": "2026-11-24T17:28+07:00",
   "https://phnompenhpost.com/national/live-firing-expected-as-cambodia-china-stage-15-day-golden-dragon-military-exercises": "2026-11-25T05:47+07:00",
   "https://t.me/thephnompenhpost/34981": "2026-11-25T05:47+07:00",
   "https://t.me/thephnompenhpost/34977": "2026-11-25T05:47+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com/502067012/thailand-deports-110-cambodians": "2026-12-04T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/99972": "2026-12-04T14:00+07:00",
   "https://khmertimeskh.com/502066998/us-says-cambodia-seized-three-vessels-carrying-sanctioned-north-korean-cargo": "2026-12-04T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99967": "2026-12-04T14:00+07:00"
+  "https://t.me/khmertimesbreakingnews/99967": "2026-12-04T14:00+07:00",
+  "https://t.me/thephnompenhpost/35124": "2026-12-04T20:00+07:00",
+  "https://phnompenhpost.com/national/party-bus-bust-nine-laos-nationals-charged-after-half-tonne-ketamine-seizure": "2026-12-04T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100000": "2026-12-04T20:00+07:00",
+  "https://khmertimeskh.com/502067152/video-cambodia-preparing-for-worst-case-scenario-reveals-300m-defence-procurement-says-hun-sen": "2026-12-04T20:00+07:00",
+  "https://phnompenhpost.com/international/el-nino-set-to-last-through-march-2027-fuelling-heat-and-fire-risks-in-southeast-asia": "2026-12-04T20:00+07:00",
+  "https://t.me/thephnompenhpost/35128": "2026-12-04T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "ABC issues statement on historical data exposure on former development fund website",
-   "ru": "Утечка данных в банковской сфере Камбоджи: хакеры добрались до сайта",
-   "at": "2026-11-25T20:00+07:00"
-  },
-  {
-   "src": "Police arrest 16 over armed robbery and gang violence in Battambang",
-   "ru": "Нападения на дорогах и бандитизм: в Баттамбанге задержаны 16 человек",
-   "at": "2026-11-25T20:00+07:00"
-  },
-  {
-   "src": "Daytime drunk driver drives into dwelling",
-   "ru": "Пьяный водитель посреди дня врезался прямо в жилой дом в столице",
-   "at": "2026-11-26T08:00+07:00"
-  },
   {
    "src": "Over 200,000 crowd Phnom Penh for second festival night",
    "ru": "Сотни тысяч человек заполнили улицы Пномпеня во вторую ночь Водного фестиваля",
@@ -581,12 +566,26 @@
    "src": "US says Cambodia seized three vessels carrying sanctioned North Korean cargo",
    "ru": "Камбоджа арестовала три судна с подсанкционным грузом из КНДР",
    "at": "2026-12-04T14:00+07:00"
+  },
+  {
+   "src": "Party bus bust: Nine Laos nationals charged after half tonne ketamine seizure",
+   "ru": "Перевозка полтонны кетамина закончилась судом для девяти иностранцев",
+   "at": "2026-12-04T20:00+07:00"
+  },
+  {
+   "src": "VIDEO: Cambodia preparing for worst-case scenario, reveals $300M defence procurement, says Hun Sen",
+   "ru": "Камбоджа готовится к худшему сценарию и закупает оружие на сотни миллионов",
+   "at": "2026-12-04T20:00+07:00"
+  },
+  {
+   "src": "El Niño set to last through March 2027, fuelling heat and fire risks in Southeast Asia",
+   "ru": "Жара и засуха накрывают регион: феномен Эль-Ниньо затянется до 2027 года",
+   "at": "2026-12-04T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-04T14:00+07:00",
+ "last_run": "2026-12-04T20:00+07:00",
  "slots_done": [
-  "2026-11-24 20:00",
   "2026-11-25 08:00",
   "2026-11-25 14:00",
   "2026-11-25 20:00",
@@ -615,6 +614,7 @@
   "2026-12-03 14:00",
   "2026-12-03 20:00",
   "2026-12-04 08:00",
-  "2026-12-04 14:00"
+  "2026-12-04 14:00",
+  "2026-12-04 20:00"
  ]
 }
