@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/99558": "2026-11-25T20:00+07:00",
-  "https://khmertimeskh.com/502062092/friends-appeal-for-help-to-find-irishman-missing-in-phnom-penh": "2026-11-25T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99564": "2026-11-25T20:00+07:00",
-  "https://khmertimeskh.com?p=2062356": "2026-11-25T20:00+07:00",
-  "https://khmertimeskh.com/502062141/police-arrest-16-over-armed-robbery-and-gang-violence-in-battambang": "2026-11-25T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99547": "2026-11-25T20:00+07:00",
   "https://khmertimeskh.com?p=2062085": "2026-11-26T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/99537": "2026-11-26T08:00+07:00",
   "https://khmertimeskh.com/category/national": "2026-11-26T08:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com?p=2067520": "2026-12-05T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100040": "2026-12-05T14:00+07:00",
   "https://khmertimeskh.com?p=2067510": "2026-12-05T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100039": "2026-12-05T14:00+07:00"
+  "https://t.me/khmertimesbreakingnews/100039": "2026-12-05T14:00+07:00",
+  "https://khmertimeskh.com?p=2067388": "2026-12-05T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100041": "2026-12-05T20:00+07:00",
+  "https://phnompenhpost.com/national/record-breaking-102kg-giant-barb-released-into-tonle-sap-to-welcome-2027": "2026-12-05T20:00+07:00",
+  "https://t.me/thephnompenhpost/35143": "2026-12-05T20:00+07:00",
+  "https://khmertimeskh.com?p=2067378": "2026-12-05T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100036": "2026-12-05T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Water Festival road toll hits 27, up 14 from last year",
-   "ru": "Трагическая статистика: на праздник воды погибло вдвое больше людей",
-   "at": "2026-11-26T20:00+07:00"
-  },
-  {
-   "src": "US announces plans for new tariffs on Cambodian goods",
-   "ru": "Удар по экспорту: США вводят новые пошлины на товары из Камбоджи",
-   "at": "2026-11-26T20:00+07:00"
-  },
-  {
-   "src": "Cambodia considering ‘sin tax’ to sustain HIV response as foreign aid declines",
-   "ru": "В Камбодже могут резко вырасти цены на алкоголь и сигареты из-за нового налога",
-   "at": "2026-11-27T08:00+07:00"
-  },
   {
    "src": "Four Cambodians detained while attempting to cross illegally into Thailand",
    "ru": "Четверых жителей Сиемреапа задержали при попытке нелегально уйти в Таиланд",
@@ -581,12 +566,26 @@
    "src": "Ta Prohm Temple’s eastern gate reopens to visitors after restoration",
    "ru": "Восточные ворота легендарного храма Та Пром снова открылись для туристов",
    "at": "2026-12-05T14:00+07:00"
+  },
+  {
+   "src": "Eight arrested after gunfire at suspected drug-fuelled party in Poipet",
+   "ru": "Бурная вечеринка со стрельбой в Пойпете закончилась облавой и арестами",
+   "at": "2026-12-05T20:00+07:00"
+  },
+  {
+   "src": "Record-breaking 102kg giant barb released into Tonle Sap to welcome 2027",
+   "ru": "Гигантский 102-килограммовый усач установил новый рекорд на реке Тонлесап",
+   "at": "2026-12-05T20:00+07:00"
+  },
+  {
+   "src": "Sunny weekend expected across Cambodia",
+   "ru": "Жара до 34 градусов: синоптики обещают солнечные выходные по всей Камбодже",
+   "at": "2026-12-05T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-05T14:00+07:00",
+ "last_run": "2026-12-05T20:00+07:00",
  "slots_done": [
-  "2026-11-25 20:00",
   "2026-11-26 08:00",
   "2026-11-26 14:00",
   "2026-11-26 20:00",
@@ -615,6 +614,7 @@
   "2026-12-04 14:00",
   "2026-12-04 20:00",
   "2026-12-05 08:00",
-  "2026-12-05 14:00"
+  "2026-12-05 14:00",
+  "2026-12-05 20:00"
  ]
 }
