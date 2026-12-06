@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://phnompenhpost.com/national/man-accused-for-murder-of-wife-friend-with-gun-bought-in-thailand": "2026-11-26T20:00+07:00",
-  "https://t.me/thephnompenhpost/34997": "2026-11-26T20:00+07:00",
-  "https://t.me/thephnompenhpost/34996": "2026-11-26T20:00+07:00",
-  "https://phnompenhpost.com/national/water-festival-road-toll-hits-27-up-14-from-last-year": "2026-11-26T20:00+07:00",
-  "https://phnompenhpost.com/business/us-announces-plans-for-new-tariffs-on-cambodian-goods": "2026-11-26T20:00+07:00",
-  "https://t.me/thephnompenhpost/34995": "2026-11-26T20:00+07:00",
   "https://phnompenhpost.com/national/cambodia-considering-sin-tax-to-sustain-hiv-response-as-foreign-aid-declines": "2026-11-27T08:00+07:00",
   "https://t.me/thephnompenhpost/35000": "2026-11-27T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/99585": "2026-11-27T08:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com?p=2067849": "2026-12-06T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100071": "2026-12-06T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100066": "2026-12-06T14:00+07:00",
-  "https://khmertimeskh.com?p=2067769": "2026-12-06T14:00+07:00"
+  "https://khmertimeskh.com?p=2067769": "2026-12-06T14:00+07:00",
+  "https://khmertimeskh.com?p=2067774": "2026-12-06T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100067": "2026-12-06T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100073": "2026-12-06T20:00+07:00",
+  "https://khmertimeskh.com?p=2067870": "2026-12-06T20:00+07:00",
+  "https://khmertimeskh.com?p=2067899": "2026-12-06T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100075": "2026-12-06T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Police arrest 59 suspected gang members in 14 cases during Water Festival",
-   "ru": "Масштабные облавы по всей стране: полиция задерживает сотни людей",
-   "at": "2026-11-27T20:00+07:00"
-  },
-  {
-   "src": "Butterful & Creamorous Brings Its Seoul-Born French Bakery to Cambodia with Nourish and Sips",
-   "ru": "Легендарная сеульская пекарня в парижском стиле выходит на рынок",
-   "at": "2026-11-27T20:00+07:00"
-  },
-  {
-   "src": "Cambodia warns against illegal recruitment for jobs in Africa, citing human trafficking risks",
-   "ru": "Минтруда Камбоджи экстренно предупреждает об опасных вакансиях в Африке",
-   "at": "2026-11-28T08:00+07:00"
-  },
   {
    "src": "Progress in UNCLOS talks: Cambodia, Thailand agree to maritime site visits",
    "ru": "Камбоджа и Таиланд сделали шаг к окончательному разделу морских границ",
@@ -581,12 +566,26 @@
    "src": "Woman arrested for $100,000 fraud",
    "ru": "Псевдопрокурор из Пномпеня выманила у покупателей земли сотню тысяч долларов",
    "at": "2026-12-06T14:00+07:00"
+  },
+  {
+   "src": "Drunk driver detained for causing teacher’s death",
+   "ru": "Пьяный бизнесмен насмерть сбил учителя в Пномпене",
+   "at": "2026-12-06T20:00+07:00"
+  },
+  {
+   "src": "Cambodia tightens measures against illegal E-waste imports (VIDEO)",
+   "ru": "Власти жестко пресекают ввоз опасных электронных отходов",
+   "at": "2026-12-06T20:00+07:00"
+  },
+  {
+   "src": "Health Ministry launches digital platform for private healthcare services",
+   "ru": "Частные клиники в Камбодже переходят на цифровой формат",
+   "at": "2026-12-06T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-06T14:00+07:00",
+ "last_run": "2026-12-06T20:00+07:00",
  "slots_done": [
-  "2026-11-26 20:00",
   "2026-11-27 08:00",
   "2026-11-27 14:00",
   "2026-11-27 20:00",
@@ -615,6 +614,7 @@
   "2026-12-05 14:00",
   "2026-12-05 20:00",
   "2026-12-06 08:00",
-  "2026-12-06 14:00"
+  "2026-12-06 14:00",
+  "2026-12-06 20:00"
  ]
 }
