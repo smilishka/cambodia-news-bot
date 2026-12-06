@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com?p=2062085": "2026-11-26T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99537": "2026-11-26T08:00+07:00",
-  "https://khmertimeskh.com/category/national": "2026-11-26T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99575": "2026-11-26T08:00+07:00",
-  "https://khmertimeskh.com/502062011/cruise-ship-star-seeker-makes-one-day-port-call-in-sihanoukville": "2026-11-26T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99533": "2026-11-26T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/99584": "2026-11-26T14:00+07:00",
   "https://khmertimeskh.com?p=2062485": "2026-11-26T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/99583": "2026-11-26T14:00+07:00",
@@ -179,24 +173,15 @@
   "https://phnompenhpost.com/national/record-breaking-102kg-giant-barb-released-into-tonle-sap-to-welcome-2027": "2026-12-05T20:00+07:00",
   "https://t.me/thephnompenhpost/35143": "2026-12-05T20:00+07:00",
   "https://khmertimeskh.com?p=2067378": "2026-12-05T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100036": "2026-12-05T20:00+07:00"
+  "https://t.me/khmertimesbreakingnews/100036": "2026-12-05T20:00+07:00",
+  "https://t.me/thephnompenhpost/35141": "2026-12-06T08:00+07:00",
+  "https://phnompenhpost.com/national/south-korean-ambassador-cites-success-of-scam-crackdown-invites-president-to-visit-cambodia": "2026-12-06T08:00+07:00",
+  "https://khmertimeskh.com?p=2067368": "2026-12-06T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100034": "2026-12-06T08:00+07:00",
+  "https://khmertimeskh.com?p=2067364": "2026-12-06T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100033": "2026-12-06T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Four Cambodians detained while attempting to cross illegally into Thailand",
-   "ru": "Четверых жителей Сиемреапа задержали при попытке нелегально уйти в Таиланд",
-   "at": "2026-11-27T08:00+07:00"
-  },
-  {
-   "src": "‘Familiar but also New’: South Korean Indie Darlings Say Sue Me Set for Cambodian Debut",
-   "ru": "Известная инди-группа из Южной Кореи впервые выступит с концертом в Камбодже",
-   "at": "2026-11-27T08:00+07:00"
-  },
-  {
-   "src": "‘Drunk’ foreigner driver in Phnom Penh flip",
-   "ru": "Иностранец на бешеной скорости перевернул машину в Пномпене",
-   "at": "2026-11-27T14:00+07:00"
-  },
   {
    "src": "Poipet station chief tests positive for drugs",
    "ru": "Начальника полицейского участка в Пойпете арестовали за наркотики",
@@ -581,12 +566,26 @@
    "src": "Sunny weekend expected across Cambodia",
    "ru": "Жара до 34 градусов: синоптики обещают солнечные выходные по всей Камбодже",
    "at": "2026-12-05T20:00+07:00"
+  },
+  {
+   "src": "South Korean ambassador cites success of scam crackdown; invites president to visit Cambodia",
+   "ru": "В Южной Корее признали Камбоджу безопасной для туристов и ждут визита президента",
+   "at": "2026-12-06T08:00+07:00"
+  },
+  {
+   "src": "Drug trafficking suspects arrested in Phnom Penh",
+   "ru": "Крупный улов полиции в Пномпене: перехвачены десятки упаковок кристаллического мета",
+   "at": "2026-12-06T08:00+07:00"
+  },
+  {
+   "src": "Bogus police officer arrested in Kampong Speu",
+   "ru": "Фальшивый полицейский наживался на местных жителях в провинции Кампонгспы",
+   "at": "2026-12-06T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-05T20:00+07:00",
+ "last_run": "2026-12-06T08:00+07:00",
  "slots_done": [
-  "2026-11-26 08:00",
   "2026-11-26 14:00",
   "2026-11-26 20:00",
   "2026-11-27 08:00",
@@ -615,6 +614,7 @@
   "2026-12-04 20:00",
   "2026-12-05 08:00",
   "2026-12-05 14:00",
-  "2026-12-05 20:00"
+  "2026-12-05 20:00",
+  "2026-12-06 08:00"
  ]
 }
