@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/99624": "2026-11-27T20:00+07:00",
-  "https://khmertimeskh.com?p=2062885": "2026-11-27T20:00+07:00",
-  "https://khmertimeskh.com?p=2062744": "2026-11-27T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99606": "2026-11-27T20:00+07:00",
-  "https://t.me/thephnompenhpost/35019": "2026-11-27T20:00+07:00",
-  "https://phnompenhpost.com/business/butterful-creamorous-brings-its-seoul-born-french-bakery-to-cambodia-with-nourish-and-sips": "2026-11-27T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/99612": "2026-11-28T08:00+07:00",
   "https://khmertimeskh.com?p=2062770": "2026-11-28T08:00+07:00",
   "https://t.me/thephnompenhpost/35005": "2026-11-28T08:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com?p=2067759": "2026-12-07T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100110": "2026-12-07T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100095": "2026-12-07T14:00+07:00",
-  "https://khmertimeskh.com/502068318/1-million-project-to-improve-kep-crab-market-planned": "2026-12-07T14:00+07:00"
+  "https://khmertimeskh.com/502068318/1-million-project-to-improve-kep-crab-market-planned": "2026-12-07T14:00+07:00",
+  "https://t.me/thephnompenhpost/35155": "2026-12-07T20:00+07:00",
+  "https://phnompenhpost.com/business/air-cambodia-announces-new-russian-route": "2026-12-07T20:00+07:00",
+  "https://khmertimeskh.com?p=2068594": "2026-12-07T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100148": "2026-12-07T20:00+07:00",
+  "https://khmertimeskh.com/502068310/man-arrested-for-sex-with-minor-in-kampong-chhnang": "2026-12-07T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100094": "2026-12-07T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Labour ministry warning: Recruitment for employment in Africa illegal",
-   "ru": "Минтруд Камбоджи объявил вне закона любые вакансии и вербовку на работу в Африке",
-   "at": "2026-11-28T20:00+07:00"
-  },
-  {
-   "src": "CTB, Siem Reap airport host roadshow for 700 Chinese agents",
-   "ru": "Камбоджа борется за китайских туристов и проводит встречи с сотнями турагентов",
-   "at": "2026-11-28T20:00+07:00"
-  },
-  {
-   "src": "VIDEO: NA president urges public to take diabetes risks more seriously",
-   "ru": "В Камбодже бьют тревогу из-за диабета: болезнь уносит тысячи жизней",
-   "at": "2026-11-29T08:00+07:00"
-  },
   {
    "src": "Toddler drowns in sink in Prey Veng",
    "ru": "Трагедия в провинции Прейвенг: полуторагодовалый ребенок погиб дома",
@@ -581,12 +566,26 @@
    "src": "$1 million project to improve Kep crab market planned",
    "ru": "Знаменитый крабовый рынок в Кепе ждет масштабная реконструкция за миллион долларов",
    "at": "2026-12-07T14:00+07:00"
+  },
+  {
+   "src": "Air Cambodia announces new Russian route",
+   "ru": "Прямо из Пномпеня во Владивосток: новый авиамаршрут запускают в декабре",
+   "at": "2026-12-07T20:00+07:00"
+  },
+  {
+   "src": "Cellcard secures $20 million loan to reimburse 4G spectrum licence costs",
+   "ru": "Операция на 20 миллионов: сотовый оператор Cellcard берет крупный кредит",
+   "at": "2026-12-07T20:00+07:00"
+  },
+  {
+   "src": "Man arrested for sex with minor in Kampong Chhnang",
+   "ru": "Жесткое задержание: житель провинции попался на связи с несовершеннолетней",
+   "at": "2026-12-07T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-07T14:00+07:00",
+ "last_run": "2026-12-07T20:00+07:00",
  "slots_done": [
-  "2026-11-27 20:00",
   "2026-11-28 08:00",
   "2026-11-28 14:00",
   "2026-11-28 20:00",
@@ -615,6 +614,7 @@
   "2026-12-06 14:00",
   "2026-12-06 20:00",
   "2026-12-07 08:00",
-  "2026-12-07 14:00"
+  "2026-12-07 14:00",
+  "2026-12-07 20:00"
  ]
 }
