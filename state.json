@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com?p=2062768": "2026-11-27T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99616": "2026-11-27T14:00+07:00",
-  "https://khmertimeskh.com?p=2062802": "2026-11-27T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99617": "2026-11-27T14:00+07:00",
-  "https://khmertimeskh.com?p=2062739": "2026-11-27T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99614": "2026-11-27T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/99624": "2026-11-27T20:00+07:00",
   "https://khmertimeskh.com?p=2062885": "2026-11-27T20:00+07:00",
   "https://khmertimeskh.com?p=2062744": "2026-11-27T20:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/100065": "2026-12-07T08:00+07:00",
   "https://khmertimeskh.com?p=2067766": "2026-12-07T08:00+07:00",
   "https://khmertimeskh.com/502067710/siem-reap-opens-fourth-angkor-product-expo-to-promote-local-goods": "2026-12-07T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100061": "2026-12-07T08:00+07:00"
+  "https://t.me/khmertimesbreakingnews/100061": "2026-12-07T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100092": "2026-12-07T14:00+07:00",
+  "https://khmertimeskh.com/502068254/air-cambodia-expands-long-haul-network-with-first-flight-to-russia": "2026-12-07T14:00+07:00",
+  "https://khmertimeskh.com?p=2067759": "2026-12-07T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100110": "2026-12-07T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100095": "2026-12-07T14:00+07:00",
+  "https://khmertimeskh.com/502068318/1-million-project-to-improve-kep-crab-market-planned": "2026-12-07T14:00+07:00"
  },
  "recent": [
-  {
-   "src": "Cambodia signs aviation deals with Saudi Arabia, Argentina",
-   "ru": "Камбоджа открывает новые авианаправления и расширяет полётную карту",
-   "at": "2026-11-28T14:00+07:00"
-  },
-  {
-   "src": "Coastal rain forecast for Cambodia",
-   "ru": "Синоптики предупреждают о дождях с грозами и сильным ветром",
-   "at": "2026-11-28T14:00+07:00"
-  },
-  {
-   "src": "Officials stop lorry carrying 24,000 smuggled chickens",
-   "ru": "В провинции Прейвэнг перехватили грузовик с десятками тысяч нелегальных кур",
-   "at": "2026-11-28T20:00+07:00"
-  },
   {
    "src": "Labour ministry warning: Recruitment for employment in Africa illegal",
    "ru": "Минтруд Камбоджи объявил вне закона любые вакансии и вербовку на работу в Африке",
@@ -581,12 +566,26 @@
    "src": "Siem Reap opens fourth Angkor product expo to promote local goods",
    "ru": "В Сиемреапе стартовала четвертая выставка местной продукции и ремесел",
    "at": "2026-12-07T08:00+07:00"
+  },
+  {
+   "src": "Air Cambodia expands long-haul network with first flight to Russia",
+   "ru": "Прямые рейсы между Камбоджей и Россией станут реальностью совсем скоро",
+   "at": "2026-12-07T14:00+07:00"
+  },
+  {
+   "src": "Man arrested for beating woman to death",
+   "ru": "Жестокое убийство в провинции Баттамбанг закончилось немедленным арестом",
+   "at": "2026-12-07T14:00+07:00"
+  },
+  {
+   "src": "$1 million project to improve Kep crab market planned",
+   "ru": "Знаменитый крабовый рынок в Кепе ждет масштабная реконструкция за миллион долларов",
+   "at": "2026-12-07T14:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-07T08:00+07:00",
+ "last_run": "2026-12-07T14:00+07:00",
  "slots_done": [
-  "2026-11-27 14:00",
   "2026-11-27 20:00",
   "2026-11-28 08:00",
   "2026-11-28 14:00",
@@ -615,6 +614,7 @@
   "2026-12-06 08:00",
   "2026-12-06 14:00",
   "2026-12-06 20:00",
-  "2026-12-07 08:00"
+  "2026-12-07 08:00",
+  "2026-12-07 14:00"
  ]
 }
