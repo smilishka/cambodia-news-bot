@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/99612": "2026-11-28T08:00+07:00",
-  "https://khmertimeskh.com?p=2062770": "2026-11-28T08:00+07:00",
-  "https://t.me/thephnompenhpost/35005": "2026-11-28T08:00+07:00",
-  "https://phnompenhpost.com/national/progress-in-unclos-talks-cambodia-thailand-agree-to-maritime-site-visits": "2026-11-28T08:00+07:00",
-  "https://khmertimeskh.com?p=2062788": "2026-11-28T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99615": "2026-11-28T08:00+07:00",
   "https://khmertimeskh.com?p=2063092": "2026-11-28T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/99650": "2026-11-28T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/99640": "2026-11-28T14:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com?p=2068594": "2026-12-07T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/100148": "2026-12-07T20:00+07:00",
   "https://khmertimeskh.com/502068310/man-arrested-for-sex-with-minor-in-kampong-chhnang": "2026-12-07T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100094": "2026-12-07T20:00+07:00"
+  "https://t.me/khmertimesbreakingnews/100094": "2026-12-07T20:00+07:00",
+  "https://khmertimeskh.com/502068648/prince-norodom-sirivudh-dies-at-75": "2026-12-08T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100151": "2026-12-08T08:00+07:00",
+  "https://t.me/thephnompenhpost/35157": "2026-12-08T08:00+07:00",
+  "https://phnompenhpost.com/national/supreme-council-of-magistracy-disciplines-17-judges-8-prosecutors": "2026-12-08T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100102": "2026-12-08T08:00+07:00",
+  "https://khmertimeskh.com/502068373/angkor-glowing-night-illuminates-the-magnificent-beauty-of-bayon-temple": "2026-12-08T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Toddler drowns in sink in Prey Veng",
-   "ru": "Трагедия в провинции Прейвенг: полуторагодовалый ребенок погиб дома",
-   "at": "2026-11-29T08:00+07:00"
-  },
-  {
-   "src": "Cambodia shifts investment focus to high-value manufacturing",
-   "ru": "Камбоджа меняет курс: страна переходит к высокотехнологичному производству",
-   "at": "2026-11-29T08:00+07:00"
-  },
-  {
-   "src": "Thai ‘Mama’ noodles to shut down operations after 20 years, citing consumer resistance to Thai products",
-   "ru": "Легендарный бренд лапши Mama уходит из Камбоджи после 20 лет на рынке",
-   "at": "2026-11-29T14:00+07:00"
-  },
   {
    "src": "20 injured in multi-vehicle crash in Kampong Speu",
    "ru": "Страшная массовая авария на трассе в Камбодже: пострадали 20 человек",
@@ -581,12 +566,26 @@
    "src": "Man arrested for sex with minor in Kampong Chhnang",
    "ru": "Жесткое задержание: житель провинции попался на связи с несовершеннолетней",
    "at": "2026-12-07T20:00+07:00"
+  },
+  {
+   "src": "Prince Norodom Sirivudh dies at 75",
+   "ru": "В Камбодже ушел из жизни высший советник короля принц Нородом Сиривуд",
+   "at": "2026-12-08T08:00+07:00"
+  },
+  {
+   "src": "Supreme Council of Magistracy disciplines 17 judges, 8 prosecutors",
+   "ru": "Власти Камбоджи наказали сразу семнадцать судей и восемь прокуроров",
+   "at": "2026-12-08T08:00+07:00"
+  },
+  {
+   "src": "‘Angkor Glowing Night’ illuminates the magnificent beauty of Bayon Temple",
+   "ru": "Храм Байон в Сиемреапе озарился яркими красками во время ночного шоу",
+   "at": "2026-12-08T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-07T20:00+07:00",
+ "last_run": "2026-12-08T08:00+07:00",
  "slots_done": [
-  "2026-11-28 08:00",
   "2026-11-28 14:00",
   "2026-11-28 20:00",
   "2026-11-29 08:00",
@@ -615,6 +614,7 @@
   "2026-12-06 20:00",
   "2026-12-07 08:00",
   "2026-12-07 14:00",
-  "2026-12-07 20:00"
+  "2026-12-07 20:00",
+  "2026-12-08 08:00"
  ]
 }
