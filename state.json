@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com?p=2063092": "2026-11-28T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99650": "2026-11-28T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99640": "2026-11-28T14:00+07:00",
-  "https://khmertimeskh.com/502063045/cambodia-signs-aviation-deals-with-saudi-arabia-argentina": "2026-11-28T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99647": "2026-11-28T14:00+07:00",
-  "https://khmertimeskh.com?p=2063077": "2026-11-28T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/99648": "2026-11-28T20:00+07:00",
   "https://khmertimeskh.com?p=2063082": "2026-11-28T20:00+07:00",
   "https://t.me/thephnompenhpost/35016": "2026-11-28T20:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/thephnompenhpost/35157": "2026-12-08T08:00+07:00",
   "https://phnompenhpost.com/national/supreme-council-of-magistracy-disciplines-17-judges-8-prosecutors": "2026-12-08T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100102": "2026-12-08T08:00+07:00",
-  "https://khmertimeskh.com/502068373/angkor-glowing-night-illuminates-the-magnificent-beauty-of-bayon-temple": "2026-12-08T08:00+07:00"
+  "https://khmertimeskh.com/502068373/angkor-glowing-night-illuminates-the-magnificent-beauty-of-bayon-temple": "2026-12-08T08:00+07:00",
+  "https://khmertimeskh.com/502068983/man-arrested-after-murdering-friend": "2026-12-08T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100167": "2026-12-08T14:00+07:00",
+  "https://khmertimeskh.com/502068603/sme-coordination-unit-debuts-portal-to-ease-business-rules": "2026-12-08T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100186": "2026-12-08T14:00+07:00",
+  "https://t.me/thephnompenhpost/35163": "2026-12-08T14:00+07:00",
+  "https://phnompenhpost.com/national/angkor-botanical-garden-lights-up-for-night-time-visitors": "2026-12-08T14:00+07:00"
  },
  "recent": [
-  {
-   "src": "20 injured in multi-vehicle crash in Kampong Speu",
-   "ru": "Страшная массовая авария на трассе в Камбодже: пострадали 20 человек",
-   "at": "2026-11-29T14:00+07:00"
-  },
-  {
-   "src": "Cambodia ranked as the 8th cheapest country in the world for tourists",
-   "ru": "Камбоджа вошла в топ-10 самых дешевых стран мира для туристов",
-   "at": "2026-11-29T14:00+07:00"
-  },
-  {
-   "src": "Hun Manet urges CLMV members to step up fight against online scams, boost connectivity",
-   "ru": "Премьер Камбоджи призвал соседние страны объединить силы против онлайн-мошенников",
-   "at": "2026-11-29T20:00+07:00"
-  },
   {
    "src": "Cambodia lodges formal protesy over Thai border road expension in Oddar Meanchey",
    "ru": "Камбоджа заявила жесткий протест Таиланду из-за действий военных на границе",
@@ -581,12 +566,26 @@
    "src": "‘Angkor Glowing Night’ illuminates the magnificent beauty of Bayon Temple",
    "ru": "Храм Байон в Сиемреапе озарился яркими красками во время ночного шоу",
    "at": "2026-12-08T08:00+07:00"
+  },
+  {
+   "src": "Man arrested after murdering friend",
+   "ru": "Застолье со спиртным закончилось трагедией и арестом в провинции Кампонгчнанг",
+   "at": "2026-12-08T14:00+07:00"
+  },
+  {
+   "src": "SME Coordination Unit debuts portal to ease business rules",
+   "ru": "В Камбодже запустили единый портал для бизнеса, который упростит работу предпринимателям",
+   "at": "2026-12-08T14:00+07:00"
+  },
+  {
+   "src": "Angkor Botanical Garden lights up for night-time visitors",
+   "ru": "Ботанический сад Ангкора в Сиемреапе теперь открыт для вечерних прогулок",
+   "at": "2026-12-08T14:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-08T08:00+07:00",
+ "last_run": "2026-12-08T14:00+07:00",
  "slots_done": [
-  "2026-11-28 14:00",
   "2026-11-28 20:00",
   "2026-11-29 08:00",
   "2026-11-29 14:00",
@@ -615,6 +614,7 @@
   "2026-12-07 08:00",
   "2026-12-07 14:00",
   "2026-12-07 20:00",
-  "2026-12-08 08:00"
+  "2026-12-08 08:00",
+  "2026-12-08 14:00"
  ]
 }
