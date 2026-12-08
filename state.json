@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/99648": "2026-11-28T20:00+07:00",
-  "https://khmertimeskh.com?p=2063082": "2026-11-28T20:00+07:00",
-  "https://t.me/thephnompenhpost/35016": "2026-11-28T20:00+07:00",
-  "https://phnompenhpost.com/national/labour-ministry-warning-recruitment-for-employment-in-africa-illegal": "2026-11-28T20:00+07:00",
-  "https://khmertimeskh.com/502063057/ctb-siem-reap-airport-host-roadshow-for-700-chinese-agents": "2026-11-28T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99646": "2026-11-28T20:00+07:00",
   "https://khmertimeskh.com?p=2063131": "2026-11-29T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/99653": "2026-11-29T08:00+07:00",
   "https://khmertimeskh.com?p=2063088": "2026-11-29T08:00+07:00",
@@ -185,24 +179,15 @@
   "https://khmertimeskh.com/502068614/siem-reap-japan-strengthen-ties-in-tourism-security-and-culture": "2026-12-08T18:21+07:00",
   "https://t.me/khmertimesbreakingnews/100188": "2026-12-08T18:21+07:00",
   "https://khmertimeskh.com/502068565/indonesia-evacuates-hundreds-from-riot-hit-papuan-cities": "2026-12-08T18:21+07:00",
-  "https://t.me/khmertimesbreakingnews/100183": "2026-12-08T18:21+07:00"
+  "https://t.me/khmertimesbreakingnews/100183": "2026-12-08T18:21+07:00",
+  "https://t.me/khmertimesbreakingnews/100163": "2026-12-09T06:48+07:00",
+  "https://khmertimeskh.com/502068887/video-new-video-emerges-of-2-more-cambodians-in-russian-military-camp": "2026-12-09T06:48+07:00",
+  "https://phnompenhpost.com/national/cambodia-lodges-protest-over-thai-tourism-activities-at-ta-krabei-temple": "2026-12-09T06:48+07:00",
+  "https://t.me/thephnompenhpost/35173": "2026-12-09T06:48+07:00",
+  "https://khmertimeskh.com/502068656/manhunt-launched-after-chroy-changvar-youth-gang-assault": "2026-12-09T06:48+07:00",
+  "https://t.me/khmertimesbreakingnews/100160": "2026-12-09T06:48+07:00"
  },
  "recent": [
-  {
-   "src": "The Soul of Kun Lbokator’ procession marks UNESCO inscription anniversary (VIDEO)",
-   "ru": "Шествие в центре Пномпеня: столица отмечает 5-летие признания ЮНЕСКО",
-   "at": "2026-11-30T08:00+07:00"
-  },
-  {
-   "src": "Indonesia promotes trade and cultural ties through Phnom Penh festival",
-   "ru": "Индонезийский ночной рынок в Пномпене: товары, кухня и шоу на фестивале",
-   "at": "2026-11-30T08:00+07:00"
-  },
-  {
-   "src": "Foreign travel agent took money for non-existent rooms in Siem Reap",
-   "ru": "Туристы остались без жилья на праздник: в Сиемреапе задержали мошенника",
-   "at": "2026-11-30T14:00+07:00"
-  },
   {
    "src": "Kingdom expands DTA network to 16 partners",
    "ru": "Камбоджа подписала важное соглашение о двойном налогообложении с Францией",
@@ -587,12 +572,26 @@
    "src": "Indonesia evacuates hundreds from riot-hit Papuan cities",
    "ru": "Сотни людей эвакуируют из-за жестоких беспорядков и гибели десятков жителей",
    "at": "2026-12-08T18:21+07:00"
+  },
+  {
+   "src": "VIDEO: New video emerges of 2 more Cambodians in Russian military camp",
+   "ru": "Появились новые кадры с камбоджийцами в российском военном лагере",
+   "at": "2026-12-09T06:48+07:00"
+  },
+  {
+   "src": "Cambodia lodges protest over Thai tourism activities at Ta Krabei Temple",
+   "ru": "Камбоджа выразила решительный протест Таиланду из-за храма Та Крабей",
+   "at": "2026-12-09T06:48+07:00"
+  },
+  {
+   "src": "Manhunt launched after Chroy Changvar youth gang assault",
+   "ru": "В Пномпене начата масштабная облава на молодежную банду с мачете",
+   "at": "2026-12-09T06:48+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-08T18:21+07:00",
+ "last_run": "2026-12-09T06:48+07:00",
  "slots_done": [
-  "2026-11-29 08:00",
   "2026-11-29 14:00",
   "2026-11-29 20:00",
   "2026-11-30 08:00",
@@ -621,6 +620,7 @@
   "2026-12-07 20:00",
   "2026-12-08 08:00",
   "2026-12-08 14:00",
-  "2026-12-08 20:00"
+  "2026-12-08 20:00",
+  "2026-12-09 08:00"
  ]
 }
