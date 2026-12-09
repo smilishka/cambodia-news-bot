@@ -179,24 +179,15 @@
   "https://t.me/khmertimesbreakingnews/100229": "2026-12-09T14:00+07:00",
   "https://khmertimeskh.com/502069727/2-million-riel-stolen-by-phnom-penh-moto-bandit": "2026-12-09T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100227": "2026-12-09T14:00+07:00",
-  "https://khmertimeskh.com/502069312/siem-reap-unveils-angkor-glowing-night-initiative": "2026-12-09T14:00+07:00"
+  "https://khmertimeskh.com/502069312/siem-reap-unveils-angkor-glowing-night-initiative": "2026-12-09T14:00+07:00",
+  "https://phnompenhpost.com/national/kampong-speu-factory-shut-down-over-illegal-e-waste-imports-processing": "2026-12-09T19:00+07:00",
+  "https://t.me/thephnompenhpost/35188": "2026-12-09T19:00+07:00",
+  "https://t.me/thephnompenhpost/35176": "2026-12-09T19:00+07:00",
+  "https://phnompenhpost.com/national/siem-reap-ring-road-improvement-on-way-thanks-to-30m-adb-loan": "2026-12-09T19:00+07:00",
+  "https://t.me/thephnompenhpost/35187": "2026-12-09T19:00+07:00",
+  "https://phnompenhpost.com/national/road-crashes-kill-37-in-cambodia-during-first-week-of-december": "2026-12-09T19:00+07:00"
  },
  "recent": [
-  {
-   "src": "Carnival Luminosa cruise ship brings nearly 1,800 international tourists to Sihanoukville",
-   "ru": "Круизный лайнер привез в Сиануквиль почти 1800 иностранных туристов",
-   "at": "2026-11-30T20:00+07:00"
-  },
-  {
-   "src": "Rain forecast for Cambodia from today",
-   "ru": "Синоптики предупредили об изменении погоды и дождях в Камбодже",
-   "at": "2026-11-30T20:00+07:00"
-  },
-  {
-   "src": "Vietnam, China account for over half of tourist arrivals as Thai market collapses",
-   "ru": "Туристический поток из Таиланда в Камбоджу рухнул почти на сто процентов",
-   "at": "2026-12-01T08:00+07:00"
-  },
   {
    "src": "ACU uncovers forged diplomas among law, healthcare candidates",
    "ru": "Скандал в Камбодже: медики и юристы пытались сдать экзамены по фальшивым аттестатам",
@@ -581,12 +572,26 @@
    "src": "Siem Reap unveils ‘Angkor Glowing Night’ initiative",
    "ru": "Древние храмы Ангкора подсветят ночью ради привлечения туристов",
    "at": "2026-12-09T14:00+07:00"
+  },
+  {
+   "src": "Kampong Speu factory shut down over illegal e-waste imports, processing",
+   "ru": "В провинции Кампонгспы властям пришлось срочно закрыть опасный завод",
+   "at": "2026-12-09T19:00+07:00"
+  },
+  {
+   "src": "Siem Reap ring road improvement on way, thanks to $30M ADB loan",
+   "ru": "На ремонт ключевой трассы в Сиемреапе выделяют огромную сумму",
+   "at": "2026-12-09T19:00+07:00"
+  },
+  {
+   "src": "Road crashes kill 37 in Cambodia during first week of December",
+   "ru": "Жуткая статистика ДТП в Камбодже за первую неделю декабря поражает",
+   "at": "2026-12-09T19:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-09T14:00+07:00",
+ "last_run": "2026-12-09T19:00+07:00",
  "slots_done": [
-  "2026-11-29 20:00",
   "2026-11-30 08:00",
   "2026-11-30 14:00",
   "2026-11-30 20:00",
@@ -615,6 +620,7 @@
   "2026-12-08 14:00",
   "2026-12-08 20:00",
   "2026-12-09 08:00",
-  "2026-12-09 14:00"
+  "2026-12-09 14:00",
+  "2026-12-09 20:00"
  ]
 }
