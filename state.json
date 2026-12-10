@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/99692": "2026-11-30T20:00+07:00",
-  "https://khmertimeskh.com/502063689/clmv-leaders-agree-to-jointly-combat-online-scams": "2026-11-30T20:00+07:00",
-  "https://khmertimeskh.com?p=2063710": "2026-11-30T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99711": "2026-11-30T20:00+07:00",
-  "https://khmertimeskh.com/502063745/rain-forecast-for-cambodia-from-today": "2026-11-30T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99694": "2026-11-30T20:00+07:00",
   "https://phnompenhpost.com/national/vietnam-china-account-for-over-half-of-tourist-arrivals-as-thai-market-collapses": "2026-12-01T08:00+07:00",
   "https://t.me/thephnompenhpost/35051": "2026-12-01T08:00+07:00",
   "https://khmertimeskh.com?p=2064000": "2026-12-01T08:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com/502070573/french-embassy-to-host-french-market-in-phnom-penh-this-saturday": "2026-12-10T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100311": "2026-12-10T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100317": "2026-12-10T14:00+07:00",
-  "https://khmertimeskh.com?p=2070088": "2026-12-10T14:00+07:00"
+  "https://khmertimeskh.com?p=2070088": "2026-12-10T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100327": "2026-12-10T20:00+07:00",
+  "https://khmertimeskh.com/502070617/161-chinese-nationals-expelled-over-online-scams-and-other-offences": "2026-12-10T20:00+07:00",
+  "https://khmertimeskh.com/502070419/4-arrested-in-casino-raid": "2026-12-10T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100309": "2026-12-10T20:00+07:00",
+  "https://khmertimeskh.com/502070408/man-arrested-for-attempted-murder-at-salon": "2026-12-10T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100308": "2026-12-10T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Official removed for taking bribes",
-   "ru": "Чиновника в Камбодже сняли с должности сразу после поборов с рыбаков",
-   "at": "2026-12-01T20:00+07:00"
-  },
-  {
-   "src": "Road accidents claim 165 lives in November",
-   "ru": "Смертельная статистика на дорогах Камбоджи снова заставляет насторожиться",
-   "at": "2026-12-01T20:00+07:00"
-  },
-  {
-   "src": "‘Not Team’ gang members arrested",
-   "ru": "Опасная группировка в Пномпене: полиция задержала бандитов после атаки",
-   "at": "2026-12-02T08:00+07:00"
-  },
   {
    "src": "ASEAN Community Day in Phnom Penh 2026",
    "ru": "Большой праздник в столице: дипломаты АСЕАН готовят событие в Пномпене",
@@ -581,12 +566,26 @@
    "src": "Angkor Wat Half Marathon ranks 11th most scenic globally",
    "ru": "Международный полумарафон в Ангкор-Вате признали одним из лучших в мире",
    "at": "2026-12-10T14:00+07:00"
+  },
+  {
+   "src": "161 Chinese nationals expelled over online scams and other offences",
+   "ru": "Очередная массовая депортация из Камбоджи: 161 гражданин Китая выслан из страны",
+   "at": "2026-12-10T20:00+07:00"
+  },
+  {
+   "src": "4 arrested in casino raid",
+   "ru": "Рейд в казино города Бавет завершился арестом четверых иностранцев",
+   "at": "2026-12-10T20:00+07:00"
+  },
+  {
+   "src": "Man arrested for attempted murder at salon",
+   "ru": "Погоня длиной в три недели: в Камбодже задержан подозреваемый в покушении",
+   "at": "2026-12-10T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-10T14:00+07:00",
+ "last_run": "2026-12-10T20:00+07:00",
  "slots_done": [
-  "2026-11-30 20:00",
   "2026-12-01 08:00",
   "2026-12-01 14:00",
   "2026-12-01 20:00",
@@ -615,6 +614,7 @@
   "2026-12-09 14:00",
   "2026-12-09 20:00",
   "2026-12-10 08:00",
-  "2026-12-10 14:00"
+  "2026-12-10 14:00",
+  "2026-12-10 20:00"
  ]
 }
