@@ -1,17 +1,5 @@
 {
  "posted": {
-  "https://phnompenhpost.com/national/hun-manet-urges-clmv-members-to-step-up-fight-against-online-scams-boost-connectivity": "2026-11-29T20:00+07:00",
-  "https://t.me/thephnompenhpost/35028": "2026-11-29T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99642": "2026-11-29T20:00+07:00",
-  "https://khmertimeskh.com?p=2062956": "2026-11-29T20:00+07:00",
-  "https://khmertimeskh.com?p=2063256": "2026-11-29T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99671": "2026-11-29T20:00+07:00",
-  "https://khmertimeskh.com?p=2063500": "2026-11-30T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99681": "2026-11-30T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99679": "2026-11-30T08:00+07:00",
-  "https://khmertimeskh.com?p=2063482": "2026-11-30T08:00+07:00",
-  "https://khmertimeskh.com?p=2063345": "2026-11-30T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99674": "2026-11-30T08:00+07:00",
   "https://khmertimeskh.com/502063827/foreign-travel-agent-took-money-for-non-existent-rooms-in-siem-reap": "2026-11-30T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/99697": "2026-11-30T14:00+07:00",
   "https://khmertimeskh.com?p=2063473": "2026-11-30T14:00+07:00",
@@ -185,24 +173,15 @@
   "https://t.me/thephnompenhpost/35176": "2026-12-09T19:00+07:00",
   "https://phnompenhpost.com/national/siem-reap-ring-road-improvement-on-way-thanks-to-30m-adb-loan": "2026-12-09T19:00+07:00",
   "https://t.me/thephnompenhpost/35187": "2026-12-09T19:00+07:00",
-  "https://phnompenhpost.com/national/road-crashes-kill-37-in-cambodia-during-first-week-of-december": "2026-12-09T19:00+07:00"
+  "https://phnompenhpost.com/national/road-crashes-kill-37-in-cambodia-during-first-week-of-december": "2026-12-09T19:00+07:00",
+  "https://phnompenhpost.com/opinion/is-the-7-eleven-exit-from-cambodia-due-to-strong-national-sentiment": "2026-12-10T08:00+07:00",
+  "https://t.me/thephnompenhpost/35177": "2026-12-10T08:00+07:00",
+  "https://t.me/thephnompenhpost/35186": "2026-12-10T08:00+07:00",
+  "https://phnompenhpost.com/national/manet-calls-for-tougher-sentencing-for-delinquent-youth": "2026-12-10T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100249": "2026-12-10T08:00+07:00",
+  "https://khmertimeskh.com/502069854/environment-ministry-steps-up-clean-up-and-restoration-after-oil-train-derailment-in-battambang": "2026-12-10T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "ACU uncovers forged diplomas among law, healthcare candidates",
-   "ru": "Скандал в Камбодже: медики и юристы пытались сдать экзамены по фальшивым аттестатам",
-   "at": "2026-12-01T08:00+07:00"
-  },
-  {
-   "src": "Funan Techo Canal enters phase two across 11 sites",
-   "ru": "Грандиозная стройка канала Фунань Течо в Камбодже перешла на второй этап",
-   "at": "2026-12-01T08:00+07:00"
-  },
-  {
-   "src": "Russian, EU diplomats trade accusations over recruitment of Cambodians to fight in Ukraine",
-   "ru": "Дипломатический скандал в Камбодже: дипломаты России и ЕС спорят о вербовке",
-   "at": "2026-12-01T14:00+07:00"
-  },
   {
    "src": "Foreigner found dead in Phnom Penh apartment",
    "ru": "Страшная находка в Пномпене: иностранца нашли мертвым в собственной квартире",
@@ -587,12 +566,26 @@
    "src": "Road crashes kill 37 in Cambodia during first week of December",
    "ru": "Жуткая статистика ДТП в Камбодже за первую неделю декабря поражает",
    "at": "2026-12-09T19:00+07:00"
+  },
+  {
+   "src": "Is the 7-Eleven Exit from Cambodia Due to Strong National Sentiment?",
+   "ru": "Популярная сеть магазинов 7-Eleven неожиданно уходит из Камбоджи",
+   "at": "2026-12-10T08:00+07:00"
+  },
+  {
+   "src": "Manet calls for tougher sentencing for delinquent youth",
+   "ru": "Премьер-министр Камбоджи потребовал еще ужесточить наказания для молодежи",
+   "at": "2026-12-10T08:00+07:00"
+  },
+  {
+   "src": "Environment Ministry steps up clean-up and restoration after oil train derailment in Battambang",
+   "ru": "В провинции Баттамбанг устраняют последствия катастрофы с поездом",
+   "at": "2026-12-10T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-09T19:00+07:00",
+ "last_run": "2026-12-10T08:00+07:00",
  "slots_done": [
-  "2026-11-30 08:00",
   "2026-11-30 14:00",
   "2026-11-30 20:00",
   "2026-12-01 08:00",
@@ -621,6 +614,7 @@
   "2026-12-08 20:00",
   "2026-12-09 08:00",
   "2026-12-09 14:00",
-  "2026-12-09 20:00"
+  "2026-12-09 20:00",
+  "2026-12-10 08:00"
  ]
 }
