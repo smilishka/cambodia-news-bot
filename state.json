@@ -179,24 +179,15 @@
   "https://khmertimeskh.com/502070419/4-arrested-in-casino-raid": "2026-12-10T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/100309": "2026-12-10T20:00+07:00",
   "https://khmertimeskh.com/502070408/man-arrested-for-attempted-murder-at-salon": "2026-12-10T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100308": "2026-12-10T20:00+07:00"
+  "https://t.me/khmertimesbreakingnews/100308": "2026-12-10T20:00+07:00",
+  "https://phnompenhpost.com/national/thai-army-claims-wider-border-control-as-20000-cambodians-remain-displaced": "2026-12-11T06:32+07:00",
+  "https://t.me/thephnompenhpost/35208": "2026-12-11T06:32+07:00",
+  "https://t.me/thephnompenhpost/35209": "2026-12-11T06:32+07:00",
+  "https://phnompenhpost.com/national/anti-drug-department-woman-in-leaked-drug-use-video-not-interior-ministry-official": "2026-12-11T06:32+07:00",
+  "https://t.me/khmertimesbreakingnews/100336": "2026-12-11T06:32+07:00",
+  "https://khmertimeskh.com/502070648/kofi-boosts-production-capacity-with-the-official-launch-of-an-automated-coffee-roasting-enterprise": "2026-12-11T06:32+07:00"
  },
  "recent": [
-  {
-   "src": "ASEAN Community Day in Phnom Penh 2026",
-   "ru": "Большой праздник в столице: дипломаты АСЕАН готовят событие в Пномпене",
-   "at": "2026-12-02T08:00+07:00"
-  },
-  {
-   "src": "Baby found abandoned on National Road 10",
-   "ru": "Шокирующая находка у трассы: брошенного младенца спасли в Кох Конге",
-   "at": "2026-12-02T08:00+07:00"
-  },
-  {
-   "src": "Colonel arrested after Phnom Penh shooting incident",
-   "ru": "Пьяные разборки с пальбой: в Пномпене арестован высокопоставленный военный",
-   "at": "2026-12-02T14:00+07:00"
-  },
   {
    "src": "Tourism Ministry launches online licensing system through CamDX for tourism businesses",
    "ru": "Бизнес станет ближе: Минтуризма запустило онлайн-лицензирование через CamDX",
@@ -581,12 +572,26 @@
    "src": "Man arrested for attempted murder at salon",
    "ru": "Погоня длиной в три недели: в Камбодже задержан подозреваемый в покушении",
    "at": "2026-12-10T20:00+07:00"
+  },
+  {
+   "src": "Thai army claims wider border control as 20,000 Cambodians remain displaced",
+   "ru": "Около 20 тысяч камбоджийцев не могут вернуться домой из-за спора на границе",
+   "at": "2026-12-11T06:32+07:00"
+  },
+  {
+   "src": "Anti-Drug Department: Woman in leaked drug-use video not interior ministry official",
+   "ru": "Власти прокомментировали скандальное видео с употреблением наркотиков",
+   "at": "2026-12-11T06:32+07:00"
+  },
+  {
+   "src": "KOFI boosts production capacity with the official launch of an automated coffee roasting enterprise",
+   "ru": "В Камбодже открылось крупнейшее автоматизированное предприятие по обжарке кофе",
+   "at": "2026-12-11T06:32+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-10T20:00+07:00",
+ "last_run": "2026-12-11T06:32+07:00",
  "slots_done": [
-  "2026-12-01 08:00",
   "2026-12-01 14:00",
   "2026-12-01 20:00",
   "2026-12-02 08:00",
@@ -615,6 +620,7 @@
   "2026-12-09 20:00",
   "2026-12-10 08:00",
   "2026-12-10 14:00",
-  "2026-12-10 20:00"
+  "2026-12-10 20:00",
+  "2026-12-11 08:00"
  ]
 }
