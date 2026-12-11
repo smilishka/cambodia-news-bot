@@ -179,24 +179,15 @@
   "https://khmertimeskh.com/502071064/russian-automaker-gaz-group-eyes-vehicle-assembly-plant-in-cambodia": "2026-12-11T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/100398": "2026-12-11T20:00+07:00",
   "https://phnompenhpost.com/socialite/cambodian-international-hospital-breaks-ground-on-300-million-world-class-hospital-100-cambodian-owned": "2026-12-11T20:00+07:00",
-  "https://t.me/thephnompenhpost/35233": "2026-12-11T20:00+07:00"
+  "https://t.me/thephnompenhpost/35233": "2026-12-11T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100394": "2026-12-12T06:55+07:00",
+  "https://khmertimeskh.com/502071326/techo-international-airport-named-among-worlds-most-beautiful-airports": "2026-12-12T06:55+07:00",
+  "https://t.me/khmertimesbreakingnews/100421": "2026-12-12T06:55+07:00",
+  "https://khmertimeskh.com?p=2071393": "2026-12-12T06:55+07:00",
+  "https://khmertimeskh.com/502071319/westerdam-cruise-ship-brings-nearly-2000-foreign-tourists-to-sihanoukville-port": "2026-12-12T06:55+07:00",
+  "https://t.me/khmertimesbreakingnews/100393": "2026-12-12T06:55+07:00"
  },
  "recent": [
-  {
-   "src": "Authorities draw a blank in Bavet scam raids",
-   "ru": "Полиция ушла ни с чем после облавы на скам-центры в Бавете",
-   "at": "2026-12-03T05:01+07:00"
-  },
-  {
-   "src": "Government launches digital application system for tourism licences",
-   "ru": "В Камбодже запустили цифровые лицензии для туристического бизнеса",
-   "at": "2026-12-03T05:01+07:00"
-  },
-  {
-   "src": "Military officer arrested after firing shots in row with neighbour",
-   "ru": "Пьяные споры с соседями закончились стрельбой в Пномпене",
-   "at": "2026-12-03T14:00+07:00"
-  },
   {
    "src": "EDC announces 4 days of power cuts in Phnom Penh",
    "ru": "Жителей Пномпеня предупредили о четырех днях без света",
@@ -581,12 +572,26 @@
    "src": "Cambodian International Hospital Breaks Ground on $300 Million World-Class Hospital, 100% Cambodian-Owned",
    "ru": "В Пномпене началось строительство больницы мирового уровня за $300 млн",
    "at": "2026-12-11T20:00+07:00"
+  },
+  {
+   "src": "Techo International Airport named among World’s Most Beautiful Airports",
+   "ru": "Новый главный аэропорт Камбоджи вошел в список самых красивых в мире",
+   "at": "2026-12-12T06:55+07:00"
+  },
+  {
+   "src": "Cambodia plans separate detention centre for juvenile gang offenders",
+   "ru": "В Камбодже откроют спецтюрьму для несовершеннолетних членов банд",
+   "at": "2026-12-12T06:55+07:00"
+  },
+  {
+   "src": "Westerdam cruise ship brings nearly 2,000 foreign tourists to Sihanoukville Port",
+   "ru": "Огромный круизный лайнер доставил тысячи туристов в Сиануквиль",
+   "at": "2026-12-12T06:55+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-11T20:00+07:00",
+ "last_run": "2026-12-12T06:55+07:00",
  "slots_done": [
-  "2026-12-02 08:00",
   "2026-12-02 14:00",
   "2026-12-02 20:00",
   "2026-12-03 08:00",
@@ -615,6 +620,7 @@
   "2026-12-10 20:00",
   "2026-12-11 08:00",
   "2026-12-11 14:00",
-  "2026-12-11 20:00"
+  "2026-12-11 20:00",
+  "2026-12-12 08:00"
  ]
 }
