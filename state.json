@@ -1,17 +1,5 @@
 {
  "posted": {
-  "https://phnompenhpost.com/national/vietnam-china-account-for-over-half-of-tourist-arrivals-as-thai-market-collapses": "2026-12-01T08:00+07:00",
-  "https://t.me/thephnompenhpost/35051": "2026-12-01T08:00+07:00",
-  "https://khmertimeskh.com?p=2064000": "2026-12-01T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99739": "2026-12-01T08:00+07:00",
-  "https://khmertimeskh.com?p=2064209": "2026-12-01T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99742": "2026-12-01T08:00+07:00",
-  "https://t.me/thephnompenhpost/35069": "2026-12-01T14:00+07:00",
-  "https://phnompenhpost.com/national/russian-eu-diplomats-trade-accusations-over-recruitment-of-cambodians-to-fight-in-ukraine": "2026-12-01T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99758": "2026-12-01T14:00+07:00",
-  "https://khmertimeskh.com?p=2064459": "2026-12-01T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99744": "2026-12-01T14:00+07:00",
-  "https://khmertimeskh.com?p=2064373": "2026-12-01T14:00+07:00",
   "https://phnompenhpost.com/business/fuel-prices-fall-close-to-pre-iran-war-levels": "2026-12-01T20:00+07:00",
   "https://t.me/thephnompenhpost/35071": "2026-12-01T20:00+07:00",
   "https://khmertimeskh.com?p=2064480": "2026-12-01T20:00+07:00",
@@ -185,24 +173,15 @@
   "https://t.me/thephnompenhpost/35209": "2026-12-11T06:32+07:00",
   "https://phnompenhpost.com/national/anti-drug-department-woman-in-leaked-drug-use-video-not-interior-ministry-official": "2026-12-11T06:32+07:00",
   "https://t.me/khmertimesbreakingnews/100336": "2026-12-11T06:32+07:00",
-  "https://khmertimeskh.com/502070648/kofi-boosts-production-capacity-with-the-official-launch-of-an-automated-coffee-roasting-enterprise": "2026-12-11T06:32+07:00"
+  "https://khmertimeskh.com/502070648/kofi-boosts-production-capacity-with-the-official-launch-of-an-automated-coffee-roasting-enterprise": "2026-12-11T06:32+07:00",
+  "https://khmertimeskh.com/502071150/nbc-sets-year-end-progress-deadline-for-apd-bank-to-repay-depositors": "2026-12-11T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100376": "2026-12-11T14:00+07:00",
+  "https://phnompenhpost.com/national/90-day-confiscation-of-young-stunt-riders-motorcycles-parents-liable-for-damage-caused": "2026-12-11T14:00+07:00",
+  "https://t.me/thephnompenhpost/35217": "2026-12-11T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100365": "2026-12-11T14:00+07:00",
+  "https://khmertimeskh.com/502070881/car-dealer-charged-with-fraud-over-1-vehicle-giveaway-scheme": "2026-12-11T14:00+07:00"
  },
  "recent": [
-  {
-   "src": "Tourism Ministry launches online licensing system through CamDX for tourism businesses",
-   "ru": "Бизнес станет ближе: Минтуризма запустило онлайн-лицензирование через CamDX",
-   "at": "2026-12-02T14:00+07:00"
-  },
-  {
-   "src": "Sihanoukville welcomes 1,900 aboard Westerdam liner",
-   "ru": "Морской сезон открыт: в Сиануквиль прибыли почти 1900 туристов на лайнере",
-   "at": "2026-12-02T14:00+07:00"
-  },
-  {
-   "src": "UNESCO says ‘I do’: Traditional Khmer Wedding inscribed on cultural heritage list",
-   "ru": "Традиционная кхмерская свадьба официально вошла в список ЮНЕСКО",
-   "at": "2026-12-02T18:24+07:00"
-  },
   {
    "src": "Cambodia deports 1,030 foreign nationals of 40 nationalities in November",
    "ru": "Более тысячи иностранцев депортировали из Камбоджи за один месяц",
@@ -587,12 +566,26 @@
    "src": "KOFI boosts production capacity with the official launch of an automated coffee roasting enterprise",
    "ru": "В Камбодже открылось крупнейшее автоматизированное предприятие по обжарке кофе",
    "at": "2026-12-11T06:32+07:00"
+  },
+  {
+   "src": "NBC sets year-end progress deadline for APD Bank to repay depositors",
+   "ru": "Нацбанк Камбоджи поставил жесткий ультиматум акционерам APD Bank",
+   "at": "2026-12-11T14:00+07:00"
+  },
+  {
+   "src": "90-day confiscation of young stunt riders’ motorcycles; parents liable for damage caused",
+   "ru": "В Камбодже жестко взялись за юных дрифтеров и лихачей на мотоциклах",
+   "at": "2026-12-11T14:00+07:00"
+  },
+  {
+   "src": "Car dealer charged with fraud over $1 vehicle giveaway scheme",
+   "ru": "Продавец машин обещал авто за 1 доллар и попал под суд за мошенничество",
+   "at": "2026-12-11T14:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-11T06:32+07:00",
+ "last_run": "2026-12-11T14:00+07:00",
  "slots_done": [
-  "2026-12-01 14:00",
   "2026-12-01 20:00",
   "2026-12-02 08:00",
   "2026-12-02 14:00",
@@ -621,6 +614,7 @@
   "2026-12-10 08:00",
   "2026-12-10 14:00",
   "2026-12-10 20:00",
-  "2026-12-11 08:00"
+  "2026-12-11 08:00",
+  "2026-12-11 14:00"
  ]
 }
