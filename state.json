@@ -1,17 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com?p=2064468": "2026-12-02T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99760": "2026-12-02T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99814": "2026-12-02T08:00+07:00",
-  "https://khmertimeskh.com/502064954/asean-community-day-in-phnom-penh-2026": "2026-12-02T08:00+07:00",
-  "https://khmertimeskh.com?p=2064485": "2026-12-02T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99762": "2026-12-02T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99827": "2026-12-02T14:00+07:00",
-  "https://khmertimeskh.com/502065220/colonel-arrested-after-phnom-penh-shooting-incident": "2026-12-02T14:00+07:00",
-  "https://khmertimeskh.com?p=2065321": "2026-12-02T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99844": "2026-12-02T14:00+07:00",
-  "https://khmertimeskh.com/502064962/sihanoukville-welcomes-1900-aboard-westerdam-liner": "2026-12-02T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99825": "2026-12-02T14:00+07:00",
   "https://phnompenhpost.com/national/unesco-says-i-do-traditional-khmer-wedding-inscribed-on-cultural-heritage-list": "2026-12-02T18:24+07:00",
   "https://t.me/thephnompenhpost/35089": "2026-12-02T18:24+07:00",
   "https://khmertimeskh.com?p=2065459": "2026-12-02T18:24+07:00",
@@ -185,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/100421": "2026-12-12T06:55+07:00",
   "https://khmertimeskh.com?p=2071393": "2026-12-12T06:55+07:00",
   "https://khmertimeskh.com/502071319/westerdam-cruise-ship-brings-nearly-2000-foreign-tourists-to-sihanoukville-port": "2026-12-12T06:55+07:00",
-  "https://t.me/khmertimesbreakingnews/100393": "2026-12-12T06:55+07:00"
+  "https://t.me/khmertimesbreakingnews/100393": "2026-12-12T06:55+07:00",
+  "https://t.me/khmertimesbreakingnews/100438": "2026-12-12T14:00+07:00",
+  "https://khmertimeskh.com?p=2071530": "2026-12-12T14:00+07:00",
+  "https://khmertimeskh.com?p=2071516": "2026-12-12T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100436": "2026-12-12T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100435": "2026-12-12T14:00+07:00",
+  "https://khmertimeskh.com?p=2071510": "2026-12-12T14:00+07:00"
  },
  "recent": [
-  {
-   "src": "EDC announces 4 days of power cuts in Phnom Penh",
-   "ru": "Жителей Пномпеня предупредили о четырех днях без света",
-   "at": "2026-12-03T14:00+07:00"
-  },
-  {
-   "src": "Phnom Penh announces temporary traffic diversions for celebration of Khmer Wedding’s UNESCO recognition",
-   "ru": "Столичные дороги перекроют ради праздника кхмерской свадьбы",
-   "at": "2026-12-03T14:00+07:00"
-  },
-  {
-   "src": "Police nab 78 youth gangs, arrest 299 in November",
-   "ru": "Масштабная зачистка: почти три сотни подростков задержаны по всей стране",
-   "at": "2026-12-03T20:00+07:00"
-  },
   {
    "src": "Cambodia working with Thailand to aid detained migrant workers",
    "ru": "Камбоджа помогает своим гражданам, задержанным за нелегальный переход границы",
@@ -587,12 +566,26 @@
    "src": "Westerdam cruise ship brings nearly 2,000 foreign tourists to Sihanoukville Port",
    "ru": "Огромный круизный лайнер доставил тысячи туристов в Сиануквиль",
    "at": "2026-12-12T06:55+07:00"
+  },
+  {
+   "src": "Burglars steal $50,000 from Phnom Penh factory safe",
+   "ru": "Дерзкое ограбление в столице: злоумышленники вскрыли сейф и забрали 50 тысяч долларов",
+   "at": "2026-12-12T14:00+07:00"
+  },
+  {
+   "src": "Cambodia deports 37 Thai nationals over illegal work",
+   "ru": "Массовая депортация: из Камбоджи выслали группу нелегальных иностранных рабочих",
+   "at": "2026-12-12T14:00+07:00"
+  },
+  {
+   "src": "Cooler weather and scattered rain forecast for Cambodia",
+   "ru": "Камбоджу накроют кратковременные дожди и долгожданное похолодание",
+   "at": "2026-12-12T14:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-12T06:55+07:00",
+ "last_run": "2026-12-12T14:00+07:00",
  "slots_done": [
-  "2026-12-02 14:00",
   "2026-12-02 20:00",
   "2026-12-03 08:00",
   "2026-12-03 14:00",
@@ -621,6 +614,7 @@
   "2026-12-11 08:00",
   "2026-12-11 14:00",
   "2026-12-11 20:00",
-  "2026-12-12 08:00"
+  "2026-12-12 08:00",
+  "2026-12-12 14:00"
  ]
 }
