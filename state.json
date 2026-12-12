@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://phnompenhpost.com/national/unesco-says-i-do-traditional-khmer-wedding-inscribed-on-cultural-heritage-list": "2026-12-02T18:24+07:00",
-  "https://t.me/thephnompenhpost/35089": "2026-12-02T18:24+07:00",
-  "https://khmertimeskh.com?p=2065459": "2026-12-02T18:24+07:00",
-  "https://t.me/khmertimesbreakingnews/99866": "2026-12-02T18:24+07:00",
-  "https://khmertimeskh.com?p=2065377": "2026-12-02T18:24+07:00",
-  "https://t.me/khmertimesbreakingnews/99851": "2026-12-02T18:24+07:00",
   "https://t.me/khmertimesbreakingnews/99828": "2026-12-03T05:01+07:00",
   "https://khmertimeskh.com?p=2065298": "2026-12-03T05:01+07:00",
   "https://t.me/khmertimesbreakingnews/99833": "2026-12-03T05:01+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com?p=2071516": "2026-12-12T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100436": "2026-12-12T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100435": "2026-12-12T14:00+07:00",
-  "https://khmertimeskh.com?p=2071510": "2026-12-12T14:00+07:00"
+  "https://khmertimeskh.com?p=2071510": "2026-12-12T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100434": "2026-12-12T20:00+07:00",
+  "https://khmertimeskh.com?p=2071491": "2026-12-12T20:00+07:00",
+  "https://t.me/thephnompenhpost/35248": "2026-12-12T20:00+07:00",
+  "https://phnompenhpost.com/national/chinese-hotel-owner-appeals-for-intervention-over-alleged-thai-destruction-of-pursat-property": "2026-12-12T20:00+07:00",
+  "https://t.me/thephnompenhpost/35223": "2026-12-12T20:00+07:00",
+  "https://phnompenhpost.com/socialite/gs25-officially-opens-vanda-branch-target-500-stores": "2026-12-12T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Cambodia working with Thailand to aid detained migrant workers",
-   "ru": "Камбоджа помогает своим гражданам, задержанным за нелегальный переход границы",
-   "at": "2026-12-03T20:00+07:00"
-  },
-  {
-   "src": "Koh Rong declared smoke-free tourism destination",
-   "ru": "Остров Кох Ронг официально объявлен зоной, свободной от табачного дыма",
-   "at": "2026-12-03T20:00+07:00"
-  },
-  {
-   "src": "Environmental rangers cracks down on 2,056 natural resource crimes in first 11 months of 2026",
-   "ru": "Тысячи нарушений и десятки арестов: итоги борьбы за природу",
-   "at": "2026-12-04T08:00+07:00"
-  },
   {
    "src": "ADB Approves $52.2 Million Loan To Build, Upgrade Cambodian Hospitals",
    "ru": "Медицина будущего: АБР выделил миллионы на больницы в регионах",
@@ -581,12 +566,26 @@
    "src": "Cooler weather and scattered rain forecast for Cambodia",
    "ru": "Камбоджу накроют кратковременные дожди и долгожданное похолодание",
    "at": "2026-12-12T14:00+07:00"
+  },
+  {
+   "src": "IN PICTURES: 43 arrested in Bavet scam raids",
+   "ru": "Масштабная облава в Бавете закончилась арестом десятков иностранцев",
+   "at": "2026-12-12T20:00+07:00"
+  },
+  {
+   "src": "Chinese hotel owner appeals for intervention over alleged Thai destruction of Pursat property",
+   "ru": "Тайские военные разбирают отель: китайский инвестор умоляет о помощи",
+   "at": "2026-12-12T20:00+07:00"
+  },
+  {
+   "src": "GS25 Officially Opens Vanda Branch, Target 500 Stores",
+   "ru": "Сеть корейских супермаркетов открыла новый филиал и планирует захват рынка",
+   "at": "2026-12-12T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-12T14:00+07:00",
+ "last_run": "2026-12-12T20:00+07:00",
  "slots_done": [
-  "2026-12-02 20:00",
   "2026-12-03 08:00",
   "2026-12-03 14:00",
   "2026-12-03 20:00",
@@ -615,6 +614,7 @@
   "2026-12-11 14:00",
   "2026-12-11 20:00",
   "2026-12-12 08:00",
-  "2026-12-12 14:00"
+  "2026-12-12 14:00",
+  "2026-12-12 20:00"
  ]
 }
