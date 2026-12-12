@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/99828": "2026-12-03T05:01+07:00",
-  "https://khmertimeskh.com?p=2065298": "2026-12-03T05:01+07:00",
-  "https://t.me/khmertimesbreakingnews/99833": "2026-12-03T05:01+07:00",
-  "https://khmertimeskh.com?p=2065269": "2026-12-03T05:01+07:00",
-  "https://phnompenhpost.com/business/government-launches-digital-application-system-for-tourism-licences": "2026-12-03T05:01+07:00",
-  "https://t.me/thephnompenhpost/35085": "2026-12-03T05:01+07:00",
   "https://khmertimeskh.com/502065785/military-officer-arrested-after-firing-shots-in-row-with-neighbour": "2026-12-03T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/99887": "2026-12-03T14:00+07:00",
   "https://khmertimeskh.com?p=2066054": "2026-12-03T14:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/thephnompenhpost/35248": "2026-12-12T20:00+07:00",
   "https://phnompenhpost.com/national/chinese-hotel-owner-appeals-for-intervention-over-alleged-thai-destruction-of-pursat-property": "2026-12-12T20:00+07:00",
   "https://t.me/thephnompenhpost/35223": "2026-12-12T20:00+07:00",
-  "https://phnompenhpost.com/socialite/gs25-officially-opens-vanda-branch-target-500-stores": "2026-12-12T20:00+07:00"
+  "https://phnompenhpost.com/socialite/gs25-officially-opens-vanda-branch-target-500-stores": "2026-12-12T20:00+07:00",
+  "https://phnompenhpost.com/national/cambodia-will-not-perish-hun-sen-rebukes-anutin-over-repeated-border-closure-remarks": "2026-12-13T05:44+07:00",
+  "https://t.me/thephnompenhpost/35253": "2026-12-13T05:44+07:00",
+  "https://khmertimeskh.com?p=2071521": "2026-12-13T05:44+07:00",
+  "https://t.me/khmertimesbreakingnews/100437": "2026-12-13T05:44+07:00",
+  "https://phnompenhpost.com/national/information-ministry-reports-at-least-16-fake-news-items-circulate-daily-across-kingdom": "2026-12-13T05:44+07:00",
+  "https://t.me/thephnompenhpost/35250": "2026-12-13T05:44+07:00"
  },
  "recent": [
-  {
-   "src": "ADB Approves $52.2 Million Loan To Build, Upgrade Cambodian Hospitals",
-   "ru": "Медицина будущего: АБР выделил миллионы на больницы в регионах",
-   "at": "2026-12-04T08:00+07:00"
-  },
-  {
-   "src": "Cambodia protests Thai military ceremony in Preah Vihear",
-   "ru": "Новый дипломатический скандал на границе с Таиландом",
-   "at": "2026-12-04T08:00+07:00"
-  },
-  {
-   "src": "Eight Cambodians identified as Russian military recruits; experts warn of deadly frontline",
-   "ru": "Восемь граждан Камбоджи были вербованы для участия в боях на Украине",
-   "at": "2026-12-04T14:00+07:00"
-  },
   {
    "src": "Thailand deports 110 Cambodians",
    "ru": "Таиланд вернул в Камбоджу более сотни нелегальных мигрантов",
@@ -581,12 +566,26 @@
    "src": "GS25 Officially Opens Vanda Branch, Target 500 Stores",
    "ru": "Сеть корейских супермаркетов открыла новый филиал и планирует захват рынка",
    "at": "2026-12-12T20:00+07:00"
+  },
+  {
+   "src": "‘Cambodia will not perish’: Hun Sen rebukes Anutin over repeated border closure remarks",
+   "ru": "Даже если границу закроют на 500 лет: жесткий ответ Хун Сена властям Таиланда",
+   "at": "2026-12-13T05:44+07:00"
+  },
+  {
+   "src": "55 Cambodians arrested in Thailand for illegal entry",
+   "ru": "Побег через кордон сорвался: в Таиланде перехватили десятки нелегалов из Камбоджи",
+   "at": "2026-12-13T05:44+07:00"
+  },
+  {
+   "src": "Information ministry reports ‘at least 16’ fake news items circulate daily across Kingdom",
+   "ru": "Власти бьют тревогу: цифровое пространство страны ежедневно наводняют фейки",
+   "at": "2026-12-13T05:44+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-12T20:00+07:00",
+ "last_run": "2026-12-13T05:44+07:00",
  "slots_done": [
-  "2026-12-03 08:00",
   "2026-12-03 14:00",
   "2026-12-03 20:00",
   "2026-12-04 08:00",
@@ -615,6 +614,7 @@
   "2026-12-11 20:00",
   "2026-12-12 08:00",
   "2026-12-12 14:00",
-  "2026-12-12 20:00"
+  "2026-12-12 20:00",
+  "2026-12-13 08:00"
  ]
 }
