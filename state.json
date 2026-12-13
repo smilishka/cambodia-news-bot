@@ -179,24 +179,15 @@
   "https://khmertimeskh.com?p=2071521": "2026-12-13T05:44+07:00",
   "https://t.me/khmertimesbreakingnews/100437": "2026-12-13T05:44+07:00",
   "https://phnompenhpost.com/national/information-ministry-reports-at-least-16-fake-news-items-circulate-daily-across-kingdom": "2026-12-13T05:44+07:00",
-  "https://t.me/thephnompenhpost/35250": "2026-12-13T05:44+07:00"
+  "https://t.me/thephnompenhpost/35250": "2026-12-13T05:44+07:00",
+  "https://khmertimeskh.com?p=2071768": "2026-12-13T11:57+07:00",
+  "https://t.me/khmertimesbreakingnews/100454": "2026-12-13T11:57+07:00",
+  "https://t.me/khmertimesbreakingnews/100458": "2026-12-13T11:57+07:00",
+  "https://khmertimeskh.com?p=2071803": "2026-12-13T11:57+07:00",
+  "https://khmertimeskh.com?p=2071798": "2026-12-13T11:57+07:00",
+  "https://t.me/khmertimesbreakingnews/100457": "2026-12-13T11:57+07:00"
  },
  "recent": [
-  {
-   "src": "Thailand deports 110 Cambodians",
-   "ru": "Таиланд вернул в Камбоджу более сотни нелегальных мигрантов",
-   "at": "2026-12-04T14:00+07:00"
-  },
-  {
-   "src": "US says Cambodia seized three vessels carrying sanctioned North Korean cargo",
-   "ru": "Камбоджа арестовала три судна с подсанкционным грузом из КНДР",
-   "at": "2026-12-04T14:00+07:00"
-  },
-  {
-   "src": "Party bus bust: Nine Laos nationals charged after half tonne ketamine seizure",
-   "ru": "Перевозка полтонны кетамина закончилась судом для девяти иностранцев",
-   "at": "2026-12-04T20:00+07:00"
-  },
   {
    "src": "VIDEO: Cambodia preparing for worst-case scenario, reveals $300M defence procurement, says Hun Sen",
    "ru": "Камбоджа готовится к худшему сценарию и закупает оружие на сотни миллионов",
@@ -581,12 +572,26 @@
    "src": "Information ministry reports ‘at least 16’ fake news items circulate daily across Kingdom",
    "ru": "Власти бьют тревогу: цифровое пространство страны ежедневно наводняют фейки",
    "at": "2026-12-13T05:44+07:00"
+  },
+  {
+   "src": "Sokha says at least 19 Cambodians have been tricked into fighting for Russia",
+   "ru": "Камбоджийцев обманом отправили воевать в Украину на стороне России",
+   "at": "2026-12-13T11:57+07:00"
+  },
+  {
+   "src": "Almost 400 scam centres closed in Cambodia this year",
+   "ru": "Грандиозная зачистка: сотни мошеннических кол-центров ликвидированы",
+   "at": "2026-12-13T11:57+07:00"
+  },
+  {
+   "src": "Illegal cigarette factory raided",
+   "ru": "Полиция накрыла подпольное табачное производство прямо в столице",
+   "at": "2026-12-13T11:57+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-13T05:44+07:00",
+ "last_run": "2026-12-13T11:57+07:00",
  "slots_done": [
-  "2026-12-03 14:00",
   "2026-12-03 20:00",
   "2026-12-04 08:00",
   "2026-12-04 14:00",
@@ -615,6 +620,7 @@
   "2026-12-12 08:00",
   "2026-12-12 14:00",
   "2026-12-12 20:00",
-  "2026-12-13 08:00"
+  "2026-12-13 08:00",
+  "2026-12-13 14:00"
  ]
 }
