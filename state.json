@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/thephnompenhpost/35124": "2026-12-04T20:00+07:00",
-  "https://phnompenhpost.com/national/party-bus-bust-nine-laos-nationals-charged-after-half-tonne-ketamine-seizure": "2026-12-04T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100000": "2026-12-04T20:00+07:00",
-  "https://khmertimeskh.com/502067152/video-cambodia-preparing-for-worst-case-scenario-reveals-300m-defence-procurement-says-hun-sen": "2026-12-04T20:00+07:00",
-  "https://phnompenhpost.com/international/el-nino-set-to-last-through-march-2027-fuelling-heat-and-fire-risks-in-southeast-asia": "2026-12-04T20:00+07:00",
-  "https://t.me/thephnompenhpost/35128": "2026-12-04T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/99991": "2026-12-05T08:00+07:00",
   "https://khmertimeskh.com/502067106/cambodia-deports-29-vietnamese-nationals-for-immigration-and-scam-related-offences": "2026-12-05T08:00+07:00",
   "https://khmertimeskh.com/502067133/cambodia-prepares-songkran-and-khmer-cuisine-dossiers-for-unesco-recognition": "2026-12-05T08:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com/502072002/police-arrest-five-over-kandal-family-killings": "2026-12-14T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100494": "2026-12-14T14:00+07:00",
   "https://khmertimeskh.com/502072000/cambodias-11-month-trade-surges-20-3-to-nearly-70b": "2026-12-14T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100472": "2026-12-14T14:00+07:00"
+  "https://t.me/khmertimesbreakingnews/100472": "2026-12-14T14:00+07:00",
+  "https://t.me/thephnompenhpost/35261": "2026-12-14T20:00+07:00",
+  "https://phnompenhpost.com/business/employers-encouraged-to-introduce-five-and-a-half-day-working-week": "2026-12-14T20:00+07:00",
+  "https://khmertimeskh.com/502072327/drunk-driver-causes-chaos-in-phnom-penh": "2026-12-14T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100482": "2026-12-14T20:00+07:00",
+  "https://khmertimeskh.com/502072004/national-book-fair-turns-the-page-with-319-stalls": "2026-12-14T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100527": "2026-12-14T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Record-breaking 102kg giant barb released into Tonle Sap to welcome 2027",
-   "ru": "Гигантский 102-килограммовый усач установил новый рекорд на реке Тонлесап",
-   "at": "2026-12-05T20:00+07:00"
-  },
-  {
-   "src": "Sunny weekend expected across Cambodia",
-   "ru": "Жара до 34 градусов: синоптики обещают солнечные выходные по всей Камбодже",
-   "at": "2026-12-05T20:00+07:00"
-  },
-  {
-   "src": "South Korean ambassador cites success of scam crackdown; invites president to visit Cambodia",
-   "ru": "В Южной Корее признали Камбоджу безопасной для туристов и ждут визита президента",
-   "at": "2026-12-06T08:00+07:00"
-  },
   {
    "src": "Drug trafficking suspects arrested in Phnom Penh",
    "ru": "Крупный улов полиции в Пномпене: перехвачены десятки упаковок кристаллического мета",
@@ -581,12 +566,26 @@
    "src": "Cambodia’s 11-month trade surges 20.3% to nearly $70B",
    "ru": "Внешняя торговля Камбоджи взлетела почти до 70 миллиардов долларов",
    "at": "2026-12-14T14:00+07:00"
+  },
+  {
+   "src": "Employers encouraged to introduce five-and-a-half-day working week",
+   "ru": "В Камбодже крупному бизнесу предложили сократить привычную шестидневку",
+   "at": "2026-12-14T20:00+07:00"
+  },
+  {
+   "src": "Drunk driver causes chaos in Phnom Penh",
+   "ru": "Пьяный водитель на элитном авто устроил тяжелую аварию в столице",
+   "at": "2026-12-14T20:00+07:00"
+  },
+  {
+   "src": "National Book Fair turns the page with 319 stalls",
+   "ru": "Сотни палаток и море гостей: в столице стартует масштабная ярмарка",
+   "at": "2026-12-14T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-14T14:00+07:00",
+ "last_run": "2026-12-14T20:00+07:00",
  "slots_done": [
-  "2026-12-04 20:00",
   "2026-12-05 08:00",
   "2026-12-05 14:00",
   "2026-12-05 20:00",
@@ -615,6 +614,7 @@
   "2026-12-13 14:00",
   "2026-12-13 20:00",
   "2026-12-14 08:00",
-  "2026-12-14 14:00"
+  "2026-12-14 14:00",
+  "2026-12-14 20:00"
  ]
 }
