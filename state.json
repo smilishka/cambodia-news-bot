@@ -179,24 +179,15 @@
   "https://t.me/khmertimesbreakingnews/100572": "2026-12-15T14:00+07:00",
   "https://khmertimeskh.com/502073143/cambodia-inaugurates-national-road-48-strengthening-connectivity-and-tourism-in-koh-kong": "2026-12-15T14:00+07:00",
   "https://khmertimeskh.com/502072671/cgmc-revokes-22-casino-licences-suspends-27": "2026-12-15T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100541": "2026-12-15T14:00+07:00"
+  "https://t.me/khmertimesbreakingnews/100541": "2026-12-15T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100545": "2026-12-15T17:26+07:00",
+  "https://khmertimeskh.com/502073025/foreigner-mistakenly-pays-2900-for-tuk-tuk-ride": "2026-12-15T17:26+07:00",
+  "https://khmertimeskh.com/502073064/residents-flee-ammonia-leak-in-phnom-penh": "2026-12-15T17:26+07:00",
+  "https://t.me/khmertimesbreakingnews/100549": "2026-12-15T17:26+07:00",
+  "https://khmertimeskh.com/502073041/preah-sihanouk-investment-incentives-attract-8-8b-in-projects-over-three-years": "2026-12-15T17:26+07:00",
+  "https://t.me/khmertimesbreakingnews/100553": "2026-12-15T17:26+07:00"
  },
  "recent": [
-  {
-   "src": "Cambodia tightens measures against illegal E-waste imports (VIDEO)",
-   "ru": "Власти жестко пресекают ввоз опасных электронных отходов",
-   "at": "2026-12-06T20:00+07:00"
-  },
-  {
-   "src": "Health Ministry launches digital platform for private healthcare services",
-   "ru": "Частные клиники в Камбодже переходят на цифровой формат",
-   "at": "2026-12-06T20:00+07:00"
-  },
-  {
-   "src": "Cambodia-based social media pages promoting hate for monetary gain, says report",
-   "ru": "Фейковые новости из Камбоджи разжигали ненависть в США ради денег",
-   "at": "2026-12-07T08:00+07:00"
-  },
   {
    "src": "Handcuffed thief escapes from custody",
    "ru": "Задержанный вор умудрился сбежать от камбоджийской полиции прямо в наручниках",
@@ -581,12 +572,26 @@
    "src": "CGMC revokes 22 casino licences, suspends 27",
    "ru": "Власти Камбоджи массово лишают лицензий и закрывают казино по всей стране",
    "at": "2026-12-15T14:00+07:00"
+  },
+  {
+   "src": "Foreigner mistakenly pays $2,900 for tuk-tuk ride",
+   "ru": "Иностранец по ошибке заплатил $2900 за поездку на тук-туке",
+   "at": "2026-12-15T17:26+07:00"
+  },
+  {
+   "src": "Residents flee ammonia leak in Phnom Penh",
+   "ru": "Жители Пномпеня спасаются от утечки аммиака",
+   "at": "2026-12-15T17:26+07:00"
+  },
+  {
+   "src": "Preah Sihanouk investment incentives attract $8.8B in projects over three years",
+   "ru": "Инвестиционные стимулы Преа Сианука привлекли $8,8 млрд в проекты за три года",
+   "at": "2026-12-15T17:26+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-15T14:00+07:00",
+ "last_run": "2026-12-15T17:27+07:00",
  "slots_done": [
-  "2026-12-05 20:00",
   "2026-12-06 08:00",
   "2026-12-06 14:00",
   "2026-12-06 20:00",
@@ -615,6 +620,7 @@
   "2026-12-14 14:00",
   "2026-12-14 20:00",
   "2026-12-15 08:00",
-  "2026-12-15 14:00"
+  "2026-12-15 14:00",
+  "2026-12-15 20:00"
  ]
 }
