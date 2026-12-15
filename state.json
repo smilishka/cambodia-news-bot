@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/99991": "2026-12-05T08:00+07:00",
-  "https://khmertimeskh.com/502067106/cambodia-deports-29-vietnamese-nationals-for-immigration-and-scam-related-offences": "2026-12-05T08:00+07:00",
-  "https://khmertimeskh.com/502067133/cambodia-prepares-songkran-and-khmer-cuisine-dossiers-for-unesco-recognition": "2026-12-05T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/99998": "2026-12-05T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100025": "2026-12-05T08:00+07:00",
-  "https://khmertimeskh.com?p=2067314": "2026-12-05T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100043": "2026-12-05T14:00+07:00",
   "https://khmertimeskh.com?p=2067405": "2026-12-05T14:00+07:00",
   "https://khmertimeskh.com?p=2067520": "2026-12-05T14:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com/502072327/drunk-driver-causes-chaos-in-phnom-penh": "2026-12-14T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/100482": "2026-12-14T20:00+07:00",
   "https://khmertimeskh.com/502072004/national-book-fair-turns-the-page-with-319-stalls": "2026-12-14T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100527": "2026-12-14T20:00+07:00"
+  "https://t.me/khmertimesbreakingnews/100527": "2026-12-14T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100532": "2026-12-15T08:00+07:00",
+  "https://khmertimeskh.com/category/business": "2026-12-15T08:00+07:00",
+  "https://t.me/thephnompenhpost/35266": "2026-12-15T08:00+07:00",
+  "https://phnompenhpost.com/national/court-detains-17-freezes-nearly-500000-after-pailin-scam-busts": "2026-12-15T08:00+07:00",
+  "https://phnompenhpost.com/national/government-rules-out-widening-bavet-road-following-residents-appeal": "2026-12-15T08:00+07:00",
+  "https://t.me/thephnompenhpost/35256": "2026-12-15T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Drug trafficking suspects arrested in Phnom Penh",
-   "ru": "Крупный улов полиции в Пномпене: перехвачены десятки упаковок кристаллического мета",
-   "at": "2026-12-06T08:00+07:00"
-  },
-  {
-   "src": "Bogus police officer arrested in Kampong Speu",
-   "ru": "Фальшивый полицейский наживался на местных жителях в провинции Кампонгспы",
-   "at": "2026-12-06T08:00+07:00"
-  },
-  {
-   "src": "17 arrested in Pailin scam raids",
-   "ru": "Масштабные рейды в Пайлине завершились арестом 17 участников онлайн-афер",
-   "at": "2026-12-06T14:00+07:00"
-  },
   {
    "src": "Cambodia Mandates Bachelor’s Degrees for All Teachers Starting 2027, Phasing Out Contract Teachers (VIDEO)",
    "ru": "Учителей без высшего образования в Камбодже полностью заменит новый штат",
@@ -581,12 +566,26 @@
    "src": "National Book Fair turns the page with 319 stalls",
    "ru": "Сотни палаток и море гостей: в столице стартует масштабная ярмарка",
    "at": "2026-12-14T20:00+07:00"
+  },
+  {
+   "src": "TUI Airways to launch seasonal Prague-Sihanoukville charter flights",
+   "ru": "Прямые рейсы из Европы на пляжи Сиануквиля запускает крупная авиакомпания",
+   "at": "2026-12-15T08:00+07:00"
+  },
+  {
+   "src": "Court detains 17, freezes nearly $500,000 after Pailin scam busts",
+   "ru": "Суд Пномпеня арестовал 17 иностранцев и заморозил полмиллиона долларов",
+   "at": "2026-12-15T08:00+07:00"
+  },
+  {
+   "src": "Government rules out widening Bavet road, following residents’ appeal",
+   "ru": "Власти Камбоджи отказались расширять трассу у границы после жалоб жителей",
+   "at": "2026-12-15T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-14T20:00+07:00",
+ "last_run": "2026-12-15T08:00+07:00",
  "slots_done": [
-  "2026-12-05 08:00",
   "2026-12-05 14:00",
   "2026-12-05 20:00",
   "2026-12-06 08:00",
@@ -615,6 +614,7 @@
   "2026-12-13 20:00",
   "2026-12-14 08:00",
   "2026-12-14 14:00",
-  "2026-12-14 20:00"
+  "2026-12-14 20:00",
+  "2026-12-15 08:00"
  ]
 }
