@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com?p=2067752": "2026-12-06T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100062": "2026-12-06T14:00+07:00",
-  "https://khmertimeskh.com?p=2067849": "2026-12-06T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100071": "2026-12-06T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100066": "2026-12-06T14:00+07:00",
-  "https://khmertimeskh.com?p=2067769": "2026-12-06T14:00+07:00",
   "https://khmertimeskh.com?p=2067774": "2026-12-06T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/100067": "2026-12-06T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/100073": "2026-12-06T20:00+07:00",
@@ -185,24 +179,15 @@
   "https://khmertimeskh.com/502073855/laos-mobile-5-cambodian-security-firms-sanctioned-by-us": "2026-12-16T13:09+07:00",
   "https://t.me/khmertimesbreakingnews/100622": "2026-12-16T13:09+07:00",
   "https://khmertimeskh.com/502073454/police-target-crash-prone-roads-with-speed-cameras": "2026-12-16T13:09+07:00",
-  "https://t.me/khmertimesbreakingnews/100624": "2026-12-16T13:09+07:00"
+  "https://t.me/khmertimesbreakingnews/100624": "2026-12-16T13:09+07:00",
+  "https://phnompenhpost.com/national/chinese-scammers-arrested-drugs-firearm-seized-in-phnom-penh-raids": "2026-12-16T18:57+07:00",
+  "https://t.me/thephnompenhpost/35292": "2026-12-16T18:57+07:00",
+  "https://t.me/khmertimesbreakingnews/100646": "2026-12-16T18:57+07:00",
+  "https://khmertimeskh.com/502073952/cambodias-koh-rong-ranks-ninth-among-worlds-50-best-beaches-in-2026": "2026-12-16T18:57+07:00",
+  "https://khmertimeskh.com/502073940/extreme-heat-warning-issued-for-cambodia": "2026-12-16T18:57+07:00",
+  "https://t.me/khmertimesbreakingnews/100641": "2026-12-16T18:57+07:00"
  },
  "recent": [
-  {
-   "src": "Cellcard secures $20 million loan to reimburse 4G spectrum licence costs",
-   "ru": "Операция на 20 миллионов: сотовый оператор Cellcard берет крупный кредит",
-   "at": "2026-12-07T20:00+07:00"
-  },
-  {
-   "src": "Man arrested for sex with minor in Kampong Chhnang",
-   "ru": "Жесткое задержание: житель провинции попался на связи с несовершеннолетней",
-   "at": "2026-12-07T20:00+07:00"
-  },
-  {
-   "src": "Prince Norodom Sirivudh dies at 75",
-   "ru": "В Камбодже ушел из жизни высший советник короля принц Нородом Сиривуд",
-   "at": "2026-12-08T08:00+07:00"
-  },
   {
    "src": "Supreme Council of Magistracy disciplines 17 judges, 8 prosecutors",
    "ru": "Власти Камбоджи наказали сразу семнадцать судей и восемь прокуроров",
@@ -587,12 +572,26 @@
    "src": "Police target crash-prone roads with speed cameras",
    "ru": "На дорогах Камбоджи массово устанавливают новые камеры фиксации скорости",
    "at": "2026-12-16T13:09+07:00"
+  },
+  {
+   "src": "Chinese scammers arrested, drugs, firearm seized in Phnom Penh raids",
+   "ru": "Крупный рейд в Пномпене: задержаны 17 скамеров, изъяты наркотики и пистолет",
+   "at": "2026-12-16T18:57+07:00"
+  },
+  {
+   "src": "Cambodia’s Koh Rong ranks ninth among World’s 50 Best Beaches in 2026",
+   "ru": "Камбоджийский остров Ко Ронг попал в десятку лучших пляжей мира",
+   "at": "2026-12-16T18:57+07:00"
+  },
+  {
+   "src": "Extreme heat warning issued for Cambodia",
+   "ru": "Жителей Камбоджи предупредили об экстремальной жаре почти до сорока градусов",
+   "at": "2026-12-16T18:57+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-16T13:09+07:00",
+ "last_run": "2026-12-16T18:57+07:00",
  "slots_done": [
-  "2026-12-06 20:00",
   "2026-12-07 08:00",
   "2026-12-07 14:00",
   "2026-12-07 20:00",
@@ -621,6 +620,7 @@
   "2026-12-15 14:00",
   "2026-12-15 20:00",
   "2026-12-16 08:00",
-  "2026-12-16 14:00"
+  "2026-12-16 14:00",
+  "2026-12-16 20:00"
  ]
 }
