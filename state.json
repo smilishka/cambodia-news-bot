@@ -179,24 +179,15 @@
   "https://khmertimeskh.com/502073240/cambodia-korea-friendship-bridge-construction-to-begin-next-year": "2026-12-16T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100597": "2026-12-16T08:00+07:00",
   "https://khmertimeskh.com/502073452/a-very-factory-christmas-celebrate-cambodian-creativity-and-community-spirit": "2026-12-16T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100604": "2026-12-16T08:00+07:00"
+  "https://t.me/khmertimesbreakingnews/100604": "2026-12-16T08:00+07:00",
+  "https://khmertimeskh.com/502073864/20000-reward-offered-for-information-on-british-man-missing-in-cambodia": "2026-12-16T13:08+07:00",
+  "https://t.me/khmertimesbreakingnews/100623": "2026-12-16T13:08+07:00",
+  "https://khmertimeskh.com/502073855/laos-mobile-5-cambodian-security-firms-sanctioned-by-us": "2026-12-16T13:09+07:00",
+  "https://t.me/khmertimesbreakingnews/100622": "2026-12-16T13:09+07:00",
+  "https://khmertimeskh.com/502073454/police-target-crash-prone-roads-with-speed-cameras": "2026-12-16T13:09+07:00",
+  "https://t.me/khmertimesbreakingnews/100624": "2026-12-16T13:09+07:00"
  },
  "recent": [
-  {
-   "src": "Man arrested for beating woman to death",
-   "ru": "Жестокое убийство в провинции Баттамбанг закончилось немедленным арестом",
-   "at": "2026-12-07T14:00+07:00"
-  },
-  {
-   "src": "$1 million project to improve Kep crab market planned",
-   "ru": "Знаменитый крабовый рынок в Кепе ждет масштабная реконструкция за миллион долларов",
-   "at": "2026-12-07T14:00+07:00"
-  },
-  {
-   "src": "Air Cambodia announces new Russian route",
-   "ru": "Прямо из Пномпеня во Владивосток: новый авиамаршрут запускают в декабре",
-   "at": "2026-12-07T20:00+07:00"
-  },
   {
    "src": "Cellcard secures $20 million loan to reimburse 4G spectrum licence costs",
    "ru": "Операция на 20 миллионов: сотовый оператор Cellcard берет крупный кредит",
@@ -581,12 +572,26 @@
    "src": "A Very Factory Christmas: Celebrate Cambodian Creativity and Community Spirit",
    "ru": "Трехдневный рождественский фестиваль с бесплатным входом пройдет в Пномпене",
    "at": "2026-12-16T08:00+07:00"
+  },
+  {
+   "src": "£20,000 reward offered for information on British man ‘missing in Cambodia’",
+   "ru": "За информацию об исчезнувшем в Пномпене иностранце объявлена огромная награда",
+   "at": "2026-12-16T13:08+07:00"
+  },
+  {
+   "src": "Laos Mobile, 5 Cambodian security firms sanctioned by US",
+   "ru": "США ввели жесткие санкции против охранных компаний и организаций в Камбодже",
+   "at": "2026-12-16T13:09+07:00"
+  },
+  {
+   "src": "Police target crash-prone roads with speed cameras",
+   "ru": "На дорогах Камбоджи массово устанавливают новые камеры фиксации скорости",
+   "at": "2026-12-16T13:09+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-16T08:00+07:00",
+ "last_run": "2026-12-16T13:09+07:00",
  "slots_done": [
-  "2026-12-06 14:00",
   "2026-12-06 20:00",
   "2026-12-07 08:00",
   "2026-12-07 14:00",
@@ -615,6 +620,7 @@
   "2026-12-15 08:00",
   "2026-12-15 14:00",
   "2026-12-15 20:00",
-  "2026-12-16 08:00"
+  "2026-12-16 08:00",
+  "2026-12-16 14:00"
  ]
 }
