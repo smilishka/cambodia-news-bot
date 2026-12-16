@@ -1,17 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com?p=2067388": "2026-12-05T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100041": "2026-12-05T20:00+07:00",
-  "https://phnompenhpost.com/national/record-breaking-102kg-giant-barb-released-into-tonle-sap-to-welcome-2027": "2026-12-05T20:00+07:00",
-  "https://t.me/thephnompenhpost/35143": "2026-12-05T20:00+07:00",
-  "https://khmertimeskh.com?p=2067378": "2026-12-05T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100036": "2026-12-05T20:00+07:00",
-  "https://t.me/thephnompenhpost/35141": "2026-12-06T08:00+07:00",
-  "https://phnompenhpost.com/national/south-korean-ambassador-cites-success-of-scam-crackdown-invites-president-to-visit-cambodia": "2026-12-06T08:00+07:00",
-  "https://khmertimeskh.com?p=2067368": "2026-12-06T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100034": "2026-12-06T08:00+07:00",
-  "https://khmertimeskh.com?p=2067364": "2026-12-06T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100033": "2026-12-06T08:00+07:00",
   "https://khmertimeskh.com?p=2067752": "2026-12-06T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100062": "2026-12-06T14:00+07:00",
   "https://khmertimeskh.com?p=2067849": "2026-12-06T14:00+07:00",
@@ -185,24 +173,15 @@
   "https://khmertimeskh.com/502073064/residents-flee-ammonia-leak-in-phnom-penh": "2026-12-15T17:26+07:00",
   "https://t.me/khmertimesbreakingnews/100549": "2026-12-15T17:26+07:00",
   "https://khmertimeskh.com/502073041/preah-sihanouk-investment-incentives-attract-8-8b-in-projects-over-three-years": "2026-12-15T17:26+07:00",
-  "https://t.me/khmertimesbreakingnews/100553": "2026-12-15T17:26+07:00"
+  "https://t.me/khmertimesbreakingnews/100553": "2026-12-15T17:26+07:00",
+  "https://t.me/thephnompenhpost/35281": "2026-12-16T08:00+07:00",
+  "https://phnompenhpost.com/national/ministry-suggests-family-code-words-to-guard-against-ai-voice-scams": "2026-12-16T08:00+07:00",
+  "https://khmertimeskh.com/502073240/cambodia-korea-friendship-bridge-construction-to-begin-next-year": "2026-12-16T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100597": "2026-12-16T08:00+07:00",
+  "https://khmertimeskh.com/502073452/a-very-factory-christmas-celebrate-cambodian-creativity-and-community-spirit": "2026-12-16T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100604": "2026-12-16T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Handcuffed thief escapes from custody",
-   "ru": "Задержанный вор умудрился сбежать от камбоджийской полиции прямо в наручниках",
-   "at": "2026-12-07T08:00+07:00"
-  },
-  {
-   "src": "Siem Reap opens fourth Angkor product expo to promote local goods",
-   "ru": "В Сиемреапе стартовала четвертая выставка местной продукции и ремесел",
-   "at": "2026-12-07T08:00+07:00"
-  },
-  {
-   "src": "Air Cambodia expands long-haul network with first flight to Russia",
-   "ru": "Прямые рейсы между Камбоджей и Россией станут реальностью совсем скоро",
-   "at": "2026-12-07T14:00+07:00"
-  },
   {
    "src": "Man arrested for beating woman to death",
    "ru": "Жестокое убийство в провинции Баттамбанг закончилось немедленным арестом",
@@ -587,12 +566,26 @@
    "src": "Preah Sihanouk investment incentives attract $8.8B in projects over three years",
    "ru": "Инвестиционные стимулы Преа Сианука привлекли $8,8 млрд в проекты за три года",
    "at": "2026-12-15T17:26+07:00"
+  },
+  {
+   "src": "Ministry suggests ‘family code words’ to guard against AI voice scams",
+   "ru": "Мошенники подделывают голоса родных через ИИ: властями предложен способ защиты",
+   "at": "2026-12-16T08:00+07:00"
+  },
+  {
+   "src": "Cambodia-Korea Friendship bridge construction to begin next year",
+   "ru": "Мост камбоджийско-корейской дружбы построят в Пномпене для борьбы с пробками",
+   "at": "2026-12-16T08:00+07:00"
+  },
+  {
+   "src": "A Very Factory Christmas: Celebrate Cambodian Creativity and Community Spirit",
+   "ru": "Трехдневный рождественский фестиваль с бесплатным входом пройдет в Пномпене",
+   "at": "2026-12-16T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-15T17:27+07:00",
+ "last_run": "2026-12-16T08:00+07:00",
  "slots_done": [
-  "2026-12-06 08:00",
   "2026-12-06 14:00",
   "2026-12-06 20:00",
   "2026-12-07 08:00",
@@ -621,6 +614,7 @@
   "2026-12-14 20:00",
   "2026-12-15 08:00",
   "2026-12-15 14:00",
-  "2026-12-15 20:00"
+  "2026-12-15 20:00",
+  "2026-12-16 08:00"
  ]
 }
