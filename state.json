@@ -1,17 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com?p=2067774": "2026-12-06T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100067": "2026-12-06T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100073": "2026-12-06T20:00+07:00",
-  "https://khmertimeskh.com?p=2067870": "2026-12-06T20:00+07:00",
-  "https://khmertimeskh.com?p=2067899": "2026-12-06T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100075": "2026-12-06T20:00+07:00",
-  "https://khmertimeskh.com?p=2067778": "2026-12-07T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100069": "2026-12-07T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100065": "2026-12-07T08:00+07:00",
-  "https://khmertimeskh.com?p=2067766": "2026-12-07T08:00+07:00",
-  "https://khmertimeskh.com/502067710/siem-reap-opens-fourth-angkor-product-expo-to-promote-local-goods": "2026-12-07T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100061": "2026-12-07T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100092": "2026-12-07T14:00+07:00",
   "https://khmertimeskh.com/502068254/air-cambodia-expands-long-haul-network-with-first-flight-to-russia": "2026-12-07T14:00+07:00",
   "https://khmertimeskh.com?p=2067759": "2026-12-07T14:00+07:00",
@@ -185,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/100646": "2026-12-16T18:57+07:00",
   "https://khmertimeskh.com/502073952/cambodias-koh-rong-ranks-ninth-among-worlds-50-best-beaches-in-2026": "2026-12-16T18:57+07:00",
   "https://khmertimeskh.com/502073940/extreme-heat-warning-issued-for-cambodia": "2026-12-16T18:57+07:00",
-  "https://t.me/khmertimesbreakingnews/100641": "2026-12-16T18:57+07:00"
+  "https://t.me/khmertimesbreakingnews/100641": "2026-12-16T18:57+07:00",
+  "https://khmertimeskh.com/502073923/cambodia-deports-468-foreign-nationals-from-24-countries-in-15-days": "2026-12-17T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100645": "2026-12-17T08:00+07:00",
+  "https://khmertimeskh.com/502074153/govt-invests-40-million-to-boost-siem-reap-tourism": "2026-12-17T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100673": "2026-12-17T08:00+07:00",
+  "https://phnompenhpost.com/business/gs25-koreas-cvs-meta-retail-and-kpbiz-sign-10-year-strategic-partnership-to-develop-20-gs25-stores-in-kampot-province": "2026-12-17T08:00+07:00",
+  "https://t.me/thephnompenhpost/35299": "2026-12-17T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Supreme Council of Magistracy disciplines 17 judges, 8 prosecutors",
-   "ru": "Власти Камбоджи наказали сразу семнадцать судей и восемь прокуроров",
-   "at": "2026-12-08T08:00+07:00"
-  },
-  {
-   "src": "‘Angkor Glowing Night’ illuminates the magnificent beauty of Bayon Temple",
-   "ru": "Храм Байон в Сиемреапе озарился яркими красками во время ночного шоу",
-   "at": "2026-12-08T08:00+07:00"
-  },
-  {
-   "src": "Man arrested after murdering friend",
-   "ru": "Застолье со спиртным закончилось трагедией и арестом в провинции Кампонгчнанг",
-   "at": "2026-12-08T14:00+07:00"
-  },
   {
    "src": "SME Coordination Unit debuts portal to ease business rules",
    "ru": "В Камбодже запустили единый портал для бизнеса, который упростит работу предпринимателям",
@@ -587,12 +566,26 @@
    "src": "Extreme heat warning issued for Cambodia",
    "ru": "Жителей Камбоджи предупредили об экстремальной жаре почти до сорока градусов",
    "at": "2026-12-16T18:57+07:00"
+  },
+  {
+   "src": "Cambodia deports 468 foreign nationals from 24 countries in 15 days",
+   "ru": "Массовая зачистка: сотни иностранцев высланы из Камбоджи всего за две недели",
+   "at": "2026-12-17T08:00+07:00"
+  },
+  {
+   "src": "Govt invests $40 million to boost Siem Reap tourism",
+   "ru": "Власти Камбоджи вложат 40 миллионов долларов в спасение туризма в Сиемреапе",
+   "at": "2026-12-17T08:00+07:00"
+  },
+  {
+   "src": "GS25 Korea’s CVS, Meta Retail and KPBIZ Sign 10-Year Strategic Partnership to Develop 20 GS25 Stores in Kampot Province",
+   "ru": "Популярная корейская сеть круглосуточных магазинов GS25 заходит в Кампот",
+   "at": "2026-12-17T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-16T18:57+07:00",
+ "last_run": "2026-12-17T08:00+07:00",
  "slots_done": [
-  "2026-12-07 08:00",
   "2026-12-07 14:00",
   "2026-12-07 20:00",
   "2026-12-08 08:00",
@@ -621,6 +614,7 @@
   "2026-12-15 20:00",
   "2026-12-16 08:00",
   "2026-12-16 14:00",
-  "2026-12-16 20:00"
+  "2026-12-16 20:00",
+  "2026-12-17 08:00"
  ]
 }
