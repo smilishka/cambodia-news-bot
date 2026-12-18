@@ -179,24 +179,15 @@
   "https://t.me/khmertimesbreakingnews/100748": "2026-12-18T08:00+07:00",
   "https://khmertimeskh.com/502075084/northeast-monsoon-brings-cool-nights-and-foggy-mornings": "2026-12-18T08:00+07:00",
   "https://khmertimeskh.com/502074369/gdt-hosts-workshop-to-guide-businesses-on-2026-income-tax-declarations": "2026-12-18T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100712": "2026-12-18T08:00+07:00"
+  "https://t.me/khmertimesbreakingnews/100712": "2026-12-18T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100759": "2026-12-18T12:58+07:00",
+  "https://khmertimeskh.com/502075119/ganzberg-ordered-to-stop-calling-product-german-premium-beer": "2026-12-18T12:58+07:00",
+  "https://khmertimeskh.com/502075228/3-foreigners-arrested-in-phnom-penh-scam-raids": "2026-12-18T12:58+07:00",
+  "https://t.me/khmertimesbreakingnews/100766": "2026-12-18T12:58+07:00",
+  "https://khmertimeskh.com/502074901/kep-dives-into-art-and-conservation-with-10-million-underwater-gallery": "2026-12-18T12:58+07:00",
+  "https://t.me/khmertimesbreakingnews/100772": "2026-12-18T12:58+07:00"
  },
  "recent": [
-  {
-   "src": "2 million riel stolen by Phnom Penh moto bandit",
-   "ru": "Опасный грабитель на мотоцикле отобрал у женщины миллионы риелей в Пномпене",
-   "at": "2026-12-09T14:00+07:00"
-  },
-  {
-   "src": "Siem Reap unveils ‘Angkor Glowing Night’ initiative",
-   "ru": "Древние храмы Ангкора подсветят ночью ради привлечения туристов",
-   "at": "2026-12-09T14:00+07:00"
-  },
-  {
-   "src": "Kampong Speu factory shut down over illegal e-waste imports, processing",
-   "ru": "В провинции Кампонгспы властям пришлось срочно закрыть опасный завод",
-   "at": "2026-12-09T19:00+07:00"
-  },
   {
    "src": "Siem Reap ring road improvement on way, thanks to $30M ADB loan",
    "ru": "На ремонт ключевой трассы в Сиемреапе выделяют огромную сумму",
@@ -581,12 +572,26 @@
    "src": "GDT hosts workshop to guide businesses on 2026 income tax declarations",
    "ru": "Налоговая служба Камбоджи проводит обучающий семинар для владельцев бизнеса",
    "at": "2026-12-18T08:00+07:00"
+  },
+  {
+   "src": "Ganzberg ordered to stop calling product ‘German Premium Beer’",
+   "ru": "Популярное пиво Ganzberg лишили статуса немецкого премиума",
+   "at": "2026-12-18T12:58+07:00"
+  },
+  {
+   "src": "3 foreigners arrested in Phnom Penh scam raids",
+   "ru": "Масштабные облавы на скамеров в Пномпене закончились арестами иностранцев",
+   "at": "2026-12-18T12:58+07:00"
+  },
+  {
+   "src": "Kep dives into art and conservation with $10 million underwater gallery",
+   "ru": "На дне моря возле Кепа создают огромную арт-галерею за миллионы долларов",
+   "at": "2026-12-18T12:58+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-18T08:00+07:00",
+ "last_run": "2026-12-18T12:58+07:00",
  "slots_done": [
-  "2026-12-08 14:00",
   "2026-12-08 20:00",
   "2026-12-09 08:00",
   "2026-12-09 14:00",
@@ -615,6 +620,7 @@
   "2026-12-17 08:00",
   "2026-12-17 14:00",
   "2026-12-17 20:00",
-  "2026-12-18 08:00"
+  "2026-12-18 08:00",
+  "2026-12-18 14:00"
  ]
 }
