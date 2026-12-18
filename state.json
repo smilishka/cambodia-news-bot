@@ -1,17 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com/502068983/man-arrested-after-murdering-friend": "2026-12-08T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100167": "2026-12-08T14:00+07:00",
-  "https://khmertimeskh.com/502068603/sme-coordination-unit-debuts-portal-to-ease-business-rules": "2026-12-08T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100186": "2026-12-08T14:00+07:00",
-  "https://t.me/thephnompenhpost/35163": "2026-12-08T14:00+07:00",
-  "https://phnompenhpost.com/national/angkor-botanical-garden-lights-up-for-night-time-visitors": "2026-12-08T14:00+07:00",
-  "https://phnompenhpost.com/sport/cambodia-targeting-international-shooting-medals-after-nationals-uncover-emerging-talent": "2026-12-08T18:21+07:00",
-  "https://t.me/thephnompenhpost/35172": "2026-12-08T18:21+07:00",
-  "https://khmertimeskh.com/502068614/siem-reap-japan-strengthen-ties-in-tourism-security-and-culture": "2026-12-08T18:21+07:00",
-  "https://t.me/khmertimesbreakingnews/100188": "2026-12-08T18:21+07:00",
-  "https://khmertimeskh.com/502068565/indonesia-evacuates-hundreds-from-riot-hit-papuan-cities": "2026-12-08T18:21+07:00",
-  "https://t.me/khmertimesbreakingnews/100183": "2026-12-08T18:21+07:00",
   "https://t.me/khmertimesbreakingnews/100163": "2026-12-09T06:48+07:00",
   "https://khmertimeskh.com/502068887/video-new-video-emerges-of-2-more-cambodians-in-russian-military-camp": "2026-12-09T06:48+07:00",
   "https://phnompenhpost.com/national/cambodia-lodges-protest-over-thai-tourism-activities-at-ta-krabei-temple": "2026-12-09T06:48+07:00",
@@ -185,24 +173,15 @@
   "https://khmertimeskh.com/502075228/3-foreigners-arrested-in-phnom-penh-scam-raids": "2026-12-18T12:58+07:00",
   "https://t.me/khmertimesbreakingnews/100766": "2026-12-18T12:58+07:00",
   "https://khmertimeskh.com/502074901/kep-dives-into-art-and-conservation-with-10-million-underwater-gallery": "2026-12-18T12:58+07:00",
-  "https://t.me/khmertimesbreakingnews/100772": "2026-12-18T12:58+07:00"
+  "https://t.me/khmertimesbreakingnews/100772": "2026-12-18T12:58+07:00",
+  "https://t.me/khmertimesbreakingnews/100764": "2026-12-18T20:00+07:00",
+  "https://khmertimeskh.com/502075152/in-pictures-14-arrested-in-gambling-raid-on-shopping-mall": "2026-12-18T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100804": "2026-12-18T20:00+07:00",
+  "https://khmertimeskh.com/502074850/russian-diplomats-cambodian-royals-celebrate-ties-through-football": "2026-12-18T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100774": "2026-12-18T20:00+07:00",
+  "https://khmertimeskh.com/502075327/bassac-river-bridge-project-reaches-88-33-completion": "2026-12-18T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Siem Reap ring road improvement on way, thanks to $30M ADB loan",
-   "ru": "На ремонт ключевой трассы в Сиемреапе выделяют огромную сумму",
-   "at": "2026-12-09T19:00+07:00"
-  },
-  {
-   "src": "Road crashes kill 37 in Cambodia during first week of December",
-   "ru": "Жуткая статистика ДТП в Камбодже за первую неделю декабря поражает",
-   "at": "2026-12-09T19:00+07:00"
-  },
-  {
-   "src": "Is the 7-Eleven Exit from Cambodia Due to Strong National Sentiment?",
-   "ru": "Популярная сеть магазинов 7-Eleven неожиданно уходит из Камбоджи",
-   "at": "2026-12-10T08:00+07:00"
-  },
   {
    "src": "Manet calls for tougher sentencing for delinquent youth",
    "ru": "Премьер-министр Камбоджи потребовал еще ужесточить наказания для молодежи",
@@ -587,12 +566,26 @@
    "src": "Kep dives into art and conservation with $10 million underwater gallery",
    "ru": "На дне моря возле Кепа создают огромную арт-галерею за миллионы долларов",
    "at": "2026-12-18T12:58+07:00"
+  },
+  {
+   "src": "IN PICTURES: 14 arrested in gambling raid on shopping mall",
+   "ru": "Внезапная облава в популярном торговом центре Пномпеня закончилась арестами",
+   "at": "2026-12-18T20:00+07:00"
+  },
+  {
+   "src": "Russian diplomats, Cambodian royals celebrate ties through football",
+   "ru": "Российские дипломаты и члены королевской семьи Камбоджи сошлись на футбольном поле",
+   "at": "2026-12-18T20:00+07:00"
+  },
+  {
+   "src": "Bassac River Bridge project reaches 88.33% completion",
+   "ru": "Важнейший мост через реку Бассак готов почти на девяносто процентов",
+   "at": "2026-12-18T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-18T12:58+07:00",
+ "last_run": "2026-12-18T20:00+07:00",
  "slots_done": [
-  "2026-12-08 20:00",
   "2026-12-09 08:00",
   "2026-12-09 14:00",
   "2026-12-09 20:00",
@@ -621,6 +614,7 @@
   "2026-12-17 14:00",
   "2026-12-17 20:00",
   "2026-12-18 08:00",
-  "2026-12-18 14:00"
+  "2026-12-18 14:00",
+  "2026-12-18 20:00"
  ]
 }
