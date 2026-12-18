@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com/502068648/prince-norodom-sirivudh-dies-at-75": "2026-12-08T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100151": "2026-12-08T08:00+07:00",
-  "https://t.me/thephnompenhpost/35157": "2026-12-08T08:00+07:00",
-  "https://phnompenhpost.com/national/supreme-council-of-magistracy-disciplines-17-judges-8-prosecutors": "2026-12-08T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100102": "2026-12-08T08:00+07:00",
-  "https://khmertimeskh.com/502068373/angkor-glowing-night-illuminates-the-magnificent-beauty-of-bayon-temple": "2026-12-08T08:00+07:00",
   "https://khmertimeskh.com/502068983/man-arrested-after-murdering-friend": "2026-12-08T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100167": "2026-12-08T14:00+07:00",
   "https://khmertimeskh.com/502068603/sme-coordination-unit-debuts-portal-to-ease-business-rules": "2026-12-08T14:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com/502074606/road-accidents-kill-79-people-in-first-15-days-of-december": "2026-12-17T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/100695": "2026-12-17T20:00+07:00",
   "https://khmertimeskh.com/502074643/cambodia-and-russia-eye-development-of-new-vehicle-assembly-factory": "2026-12-17T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100698": "2026-12-17T20:00+07:00"
+  "https://t.me/khmertimesbreakingnews/100698": "2026-12-17T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100710": "2026-12-18T08:00+07:00",
+  "https://khmertimeskh.com/502074665/cambodia-raids-1018-online-scam-sites-arrests-over-32000-and-freezes-over-300-million": "2026-12-18T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100748": "2026-12-18T08:00+07:00",
+  "https://khmertimeskh.com/502075084/northeast-monsoon-brings-cool-nights-and-foggy-mornings": "2026-12-18T08:00+07:00",
+  "https://khmertimeskh.com/502074369/gdt-hosts-workshop-to-guide-businesses-on-2026-income-tax-declarations": "2026-12-18T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100712": "2026-12-18T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Cambodia lodges protest over Thai tourism activities at Ta Krabei Temple",
-   "ru": "Камбоджа выразила решительный протест Таиланду из-за храма Та Крабей",
-   "at": "2026-12-09T06:48+07:00"
-  },
-  {
-   "src": "Manhunt launched after Chroy Changvar youth gang assault",
-   "ru": "В Пномпене начата масштабная облава на молодежную банду с мачете",
-   "at": "2026-12-09T06:48+07:00"
-  },
-  {
-   "src": "DPM reminds property owners that all foreigners must be registered in FPCS system",
-   "ru": "Власти Камбоджи напомнили о жестком правиле регистрации всех иностранцев",
-   "at": "2026-12-09T14:00+07:00"
-  },
   {
    "src": "2 million riel stolen by Phnom Penh moto bandit",
    "ru": "Опасный грабитель на мотоцикле отобрал у женщины миллионы риелей в Пномпене",
@@ -581,12 +566,26 @@
    "src": "Cambodia and Russia eye development of new vehicle assembly factory",
    "ru": "Российские автомобили камбоджийской сборки: стороны обсуждают новый завод",
    "at": "2026-12-17T20:00+07:00"
+  },
+  {
+   "src": "Cambodia raids 1,018 online scam sites, arrests over 32,000 and freezes over $300 million",
+   "ru": "Масштабная облава в Камбодже: тысячи арестов и сотни миллионов долларов",
+   "at": "2026-12-18T08:00+07:00"
+  },
+  {
+   "src": "Northeast monsoon brings cool nights and foggy mornings",
+   "ru": "Туманы и прохладные ночи: в Камбоджу идет мощный северо-восточный муссон",
+   "at": "2026-12-18T08:00+07:00"
+  },
+  {
+   "src": "GDT hosts workshop to guide businesses on 2026 income tax declarations",
+   "ru": "Налоговая служба Камбоджи проводит обучающий семинар для владельцев бизнеса",
+   "at": "2026-12-18T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-17T20:00+07:00",
+ "last_run": "2026-12-18T08:00+07:00",
  "slots_done": [
-  "2026-12-08 08:00",
   "2026-12-08 14:00",
   "2026-12-08 20:00",
   "2026-12-09 08:00",
@@ -615,6 +614,7 @@
   "2026-12-16 20:00",
   "2026-12-17 08:00",
   "2026-12-17 14:00",
-  "2026-12-17 20:00"
+  "2026-12-17 20:00",
+  "2026-12-18 08:00"
  ]
 }
