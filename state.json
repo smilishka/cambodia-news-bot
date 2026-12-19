@@ -179,24 +179,15 @@
   "https://khmertimeskh.com?p=2075528": "2026-12-19T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100814": "2026-12-19T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100812": "2026-12-19T08:00+07:00",
-  "https://khmertimeskh.com?p=2075500": "2026-12-19T08:00+07:00"
+  "https://khmertimeskh.com?p=2075500": "2026-12-19T08:00+07:00",
+  "https://khmertimeskh.com/502075603/father-arrested-after-hacking-son-to-death-with-axe": "2026-12-19T12:44+07:00",
+  "https://t.me/khmertimesbreakingnews/100829": "2026-12-19T12:44+07:00",
+  "https://t.me/khmertimesbreakingnews/100830": "2026-12-19T12:44+07:00",
+  "https://khmertimeskh.com/502075607/cambodia-to-seize-billions-of-dollars-in-scam-assets-next-year": "2026-12-19T12:44+07:00",
+  "https://t.me/khmertimesbreakingnews/100806": "2026-12-19T12:44+07:00",
+  "https://khmertimeskh.com/502074848/sea-festival-fun-run-draws-tide-of-13000-to-sihanoukville": "2026-12-19T12:44+07:00"
  },
  "recent": [
-  {
-   "src": "French Embassy to host ‘French Market’ in Phnom Penh this Saturday",
-   "ru": "Посольство Франции в Пномпене устраивает бесплатный Французский маркет",
-   "at": "2026-12-10T14:00+07:00"
-  },
-  {
-   "src": "Angkor Wat Half Marathon ranks 11th most scenic globally",
-   "ru": "Международный полумарафон в Ангкор-Вате признали одним из лучших в мире",
-   "at": "2026-12-10T14:00+07:00"
-  },
-  {
-   "src": "161 Chinese nationals expelled over online scams and other offences",
-   "ru": "Очередная массовая депортация из Камбоджи: 161 гражданин Китая выслан из страны",
-   "at": "2026-12-10T20:00+07:00"
-  },
   {
    "src": "4 arrested in casino raid",
    "ru": "Рейд в казино города Бавет завершился арестом четверых иностранцев",
@@ -581,12 +572,26 @@
    "src": "Cambodia launches instant stock trading accounts to attract investors",
    "ru": "Инвестировать станет проще: в Камбодже запустили мгновенное открытие счетов",
    "at": "2026-12-19T08:00+07:00"
+  },
+  {
+   "src": "Father arrested after hacking son to death with axe",
+   "ru": "Семейная ссора в Баттамбанге закончилась жестокой расправой с топором",
+   "at": "2026-12-19T12:44+07:00"
+  },
+  {
+   "src": "Cambodia to seize billions of dollars in scam assets next year",
+   "ru": "Власти Камбоджи намерены конфисковать миллиарды долларов у организаторов скама",
+   "at": "2026-12-19T12:44+07:00"
+  },
+  {
+   "src": "Sea Festival fun run draws tide of 13,000 to Sihanoukville",
+   "ru": "Морской фестиваль в Сиануквиле собрал 13 тысяч участников на пляжный забег",
+   "at": "2026-12-19T12:44+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-19T08:00+07:00",
+ "last_run": "2026-12-19T12:44+07:00",
  "slots_done": [
-  "2026-12-09 14:00",
   "2026-12-09 20:00",
   "2026-12-10 08:00",
   "2026-12-10 14:00",
@@ -615,6 +620,7 @@
   "2026-12-18 08:00",
   "2026-12-18 14:00",
   "2026-12-18 20:00",
-  "2026-12-19 08:00"
+  "2026-12-19 08:00",
+  "2026-12-19 14:00"
  ]
 }
