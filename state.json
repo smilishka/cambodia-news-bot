@@ -1,17 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com/2069715/dpm-reminds-property-owners-that-all-foreigners-must-be-registered-in-fpcs-system": "2026-12-09T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100228": "2026-12-09T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100229": "2026-12-09T14:00+07:00",
-  "https://khmertimeskh.com/502069727/2-million-riel-stolen-by-phnom-penh-moto-bandit": "2026-12-09T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100227": "2026-12-09T14:00+07:00",
-  "https://khmertimeskh.com/502069312/siem-reap-unveils-angkor-glowing-night-initiative": "2026-12-09T14:00+07:00",
-  "https://phnompenhpost.com/national/kampong-speu-factory-shut-down-over-illegal-e-waste-imports-processing": "2026-12-09T19:00+07:00",
-  "https://t.me/thephnompenhpost/35188": "2026-12-09T19:00+07:00",
-  "https://t.me/thephnompenhpost/35176": "2026-12-09T19:00+07:00",
-  "https://phnompenhpost.com/national/siem-reap-ring-road-improvement-on-way-thanks-to-30m-adb-loan": "2026-12-09T19:00+07:00",
-  "https://t.me/thephnompenhpost/35187": "2026-12-09T19:00+07:00",
-  "https://phnompenhpost.com/national/road-crashes-kill-37-in-cambodia-during-first-week-of-december": "2026-12-09T19:00+07:00",
   "https://phnompenhpost.com/opinion/is-the-7-eleven-exit-from-cambodia-due-to-strong-national-sentiment": "2026-12-10T08:00+07:00",
   "https://t.me/thephnompenhpost/35177": "2026-12-10T08:00+07:00",
   "https://t.me/thephnompenhpost/35186": "2026-12-10T08:00+07:00",
@@ -185,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/100830": "2026-12-19T12:44+07:00",
   "https://khmertimeskh.com/502075607/cambodia-to-seize-billions-of-dollars-in-scam-assets-next-year": "2026-12-19T12:44+07:00",
   "https://t.me/khmertimesbreakingnews/100806": "2026-12-19T12:44+07:00",
-  "https://khmertimeskh.com/502074848/sea-festival-fun-run-draws-tide-of-13000-to-sihanoukville": "2026-12-19T12:44+07:00"
+  "https://khmertimeskh.com/502074848/sea-festival-fun-run-draws-tide-of-13000-to-sihanoukville": "2026-12-19T12:44+07:00",
+  "https://khmertimeskh.com/502075599/cambodian-woman-found-dead-foreign-boyfriend-sought-by-police": "2026-12-19T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100827": "2026-12-19T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100831": "2026-12-19T20:00+07:00",
+  "https://khmertimeskh.com?p=2075610": "2026-12-19T20:00+07:00",
+  "https://khmertimeskh.com/502075705/nbc-to-introduce-khmer-riel-savings-guarantee-next-year": "2026-12-19T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100836": "2026-12-19T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "4 arrested in casino raid",
-   "ru": "Рейд в казино города Бавет завершился арестом четверых иностранцев",
-   "at": "2026-12-10T20:00+07:00"
-  },
-  {
-   "src": "Man arrested for attempted murder at salon",
-   "ru": "Погоня длиной в три недели: в Камбодже задержан подозреваемый в покушении",
-   "at": "2026-12-10T20:00+07:00"
-  },
-  {
-   "src": "Thai army claims wider border control as 20,000 Cambodians remain displaced",
-   "ru": "Около 20 тысяч камбоджийцев не могут вернуться домой из-за спора на границе",
-   "at": "2026-12-11T06:32+07:00"
-  },
   {
    "src": "Anti-Drug Department: Woman in leaked drug-use video not interior ministry official",
    "ru": "Власти прокомментировали скандальное видео с употреблением наркотиков",
@@ -587,12 +566,26 @@
    "src": "Sea Festival fun run draws tide of 13,000 to Sihanoukville",
    "ru": "Морской фестиваль в Сиануквиле собрал 13 тысяч участников на пляжный забег",
    "at": "2026-12-19T12:44+07:00"
+  },
+  {
+   "src": "Cambodian woman found dead, foreign boyfriend sought by police",
+   "ru": "Трагедия в Пномпене: полиция разыскивает иностранца после гибели девушки",
+   "at": "2026-12-19T20:00+07:00"
+  },
+  {
+   "src": "Australian man charged over alleged child sexual exploitation in Cambodia",
+   "ru": "Австралиец предстал перед судом за растление детей в Камбодже",
+   "at": "2026-12-19T20:00+07:00"
+  },
+  {
+   "src": "NBC to introduce Khmer Riel savings guarantee next year",
+   "ru": "Вклады в национальной валюте Камбоджи получат государственную защиту",
+   "at": "2026-12-19T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-19T12:44+07:00",
+ "last_run": "2026-12-19T20:00+07:00",
  "slots_done": [
-  "2026-12-09 20:00",
   "2026-12-10 08:00",
   "2026-12-10 14:00",
   "2026-12-10 20:00",
@@ -621,6 +614,7 @@
   "2026-12-18 14:00",
   "2026-12-18 20:00",
   "2026-12-19 08:00",
-  "2026-12-19 14:00"
+  "2026-12-19 14:00",
+  "2026-12-19 20:00"
  ]
 }
