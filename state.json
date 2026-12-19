@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/100163": "2026-12-09T06:48+07:00",
-  "https://khmertimeskh.com/502068887/video-new-video-emerges-of-2-more-cambodians-in-russian-military-camp": "2026-12-09T06:48+07:00",
-  "https://phnompenhpost.com/national/cambodia-lodges-protest-over-thai-tourism-activities-at-ta-krabei-temple": "2026-12-09T06:48+07:00",
-  "https://t.me/thephnompenhpost/35173": "2026-12-09T06:48+07:00",
-  "https://khmertimeskh.com/502068656/manhunt-launched-after-chroy-changvar-youth-gang-assault": "2026-12-09T06:48+07:00",
-  "https://t.me/khmertimesbreakingnews/100160": "2026-12-09T06:48+07:00",
   "https://khmertimeskh.com/2069715/dpm-reminds-property-owners-that-all-foreigners-must-be-registered-in-fpcs-system": "2026-12-09T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100228": "2026-12-09T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100229": "2026-12-09T14:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/100804": "2026-12-18T20:00+07:00",
   "https://khmertimeskh.com/502074850/russian-diplomats-cambodian-royals-celebrate-ties-through-football": "2026-12-18T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/100774": "2026-12-18T20:00+07:00",
-  "https://khmertimeskh.com/502075327/bassac-river-bridge-project-reaches-88-33-completion": "2026-12-18T20:00+07:00"
+  "https://khmertimeskh.com/502075327/bassac-river-bridge-project-reaches-88-33-completion": "2026-12-18T20:00+07:00",
+  "https://phnompenhpost.com/national/asset-confiscation-on-way-cambodia-eyes-january-hearings-in-prince-group-other-scam-cases": "2026-12-19T08:00+07:00",
+  "https://t.me/thephnompenhpost/35334": "2026-12-19T08:00+07:00",
+  "https://khmertimeskh.com?p=2075528": "2026-12-19T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100814": "2026-12-19T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100812": "2026-12-19T08:00+07:00",
+  "https://khmertimeskh.com?p=2075500": "2026-12-19T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Manet calls for tougher sentencing for delinquent youth",
-   "ru": "Премьер-министр Камбоджи потребовал еще ужесточить наказания для молодежи",
-   "at": "2026-12-10T08:00+07:00"
-  },
-  {
-   "src": "Environment Ministry steps up clean-up and restoration after oil train derailment in Battambang",
-   "ru": "В провинции Баттамбанг устраняют последствия катастрофы с поездом",
-   "at": "2026-12-10T08:00+07:00"
-  },
-  {
-   "src": "Foreigners arrested in Sihanoukville scam sweep",
-   "ru": "Очередной рейд в Сиануквиле завершился арестом иностранных граждан",
-   "at": "2026-12-10T14:00+07:00"
-  },
   {
    "src": "French Embassy to host ‘French Market’ in Phnom Penh this Saturday",
    "ru": "Посольство Франции в Пномпене устраивает бесплатный Французский маркет",
@@ -581,12 +566,26 @@
    "src": "Bassac River Bridge project reaches 88.33% completion",
    "ru": "Важнейший мост через реку Бассак готов почти на девяносто процентов",
    "at": "2026-12-18T20:00+07:00"
+  },
+  {
+   "src": "Asset confiscation on way: Cambodia eyes January hearings in Prince Group, other scam cases",
+   "ru": "Суды над крупнейшими скам-сетями и Prince Group могут начаться уже в январе",
+   "at": "2026-12-19T08:00+07:00"
+  },
+  {
+   "src": "Sihanoukville kicks off 12th Sea Festival celebrating blue economy",
+   "ru": "В провинции Преа Сианук стартовал двенадцатый Морской фестиваль",
+   "at": "2026-12-19T08:00+07:00"
+  },
+  {
+   "src": "Cambodia launches instant stock trading accounts to attract investors",
+   "ru": "Инвестировать станет проще: в Камбодже запустили мгновенное открытие счетов",
+   "at": "2026-12-19T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-18T20:00+07:00",
+ "last_run": "2026-12-19T08:00+07:00",
  "slots_done": [
-  "2026-12-09 08:00",
   "2026-12-09 14:00",
   "2026-12-09 20:00",
   "2026-12-10 08:00",
@@ -615,6 +614,7 @@
   "2026-12-17 20:00",
   "2026-12-18 08:00",
   "2026-12-18 14:00",
-  "2026-12-18 20:00"
+  "2026-12-18 20:00",
+  "2026-12-19 08:00"
  ]
 }
