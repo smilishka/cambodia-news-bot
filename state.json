@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://phnompenhpost.com/opinion/is-the-7-eleven-exit-from-cambodia-due-to-strong-national-sentiment": "2026-12-10T08:00+07:00",
-  "https://t.me/thephnompenhpost/35177": "2026-12-10T08:00+07:00",
-  "https://t.me/thephnompenhpost/35186": "2026-12-10T08:00+07:00",
-  "https://phnompenhpost.com/national/manet-calls-for-tougher-sentencing-for-delinquent-youth": "2026-12-10T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100249": "2026-12-10T08:00+07:00",
-  "https://khmertimeskh.com/502069854/environment-ministry-steps-up-clean-up-and-restoration-after-oil-train-derailment-in-battambang": "2026-12-10T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100293": "2026-12-10T14:00+07:00",
   "https://khmertimeskh.com/502070395/foreigners-arrested-in-sihanoukville-scam-sweep": "2026-12-10T14:00+07:00",
   "https://khmertimeskh.com/502070573/french-embassy-to-host-french-market-in-phnom-penh-this-saturday": "2026-12-10T14:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/100831": "2026-12-19T20:00+07:00",
   "https://khmertimeskh.com?p=2075610": "2026-12-19T20:00+07:00",
   "https://khmertimeskh.com/502075705/nbc-to-introduce-khmer-riel-savings-guarantee-next-year": "2026-12-19T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100836": "2026-12-19T20:00+07:00"
+  "https://t.me/khmertimesbreakingnews/100836": "2026-12-19T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100825": "2026-12-20T08:00+07:00",
+  "https://khmertimeskh.com/502075590/man-arrested-for-selling-bank-account-to-telegram-scammers-2": "2026-12-20T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100844": "2026-12-20T08:00+07:00",
+  "https://khmertimeskh.com/502075855/ganzberg-maker-ordered-to-pay-fine-drop-german-premium-beer-claim": "2026-12-20T08:00+07:00",
+  "https://khmertimeskh.com/502075594/dry-warm-weekend-forecast-for-cambodia": "2026-12-20T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100826": "2026-12-20T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Anti-Drug Department: Woman in leaked drug-use video not interior ministry official",
-   "ru": "Власти прокомментировали скандальное видео с употреблением наркотиков",
-   "at": "2026-12-11T06:32+07:00"
-  },
-  {
-   "src": "KOFI boosts production capacity with the official launch of an automated coffee roasting enterprise",
-   "ru": "В Камбодже открылось крупнейшее автоматизированное предприятие по обжарке кофе",
-   "at": "2026-12-11T06:32+07:00"
-  },
-  {
-   "src": "NBC sets year-end progress deadline for APD Bank to repay depositors",
-   "ru": "Нацбанк Камбоджи поставил жесткий ультиматум акционерам APD Bank",
-   "at": "2026-12-11T14:00+07:00"
-  },
   {
    "src": "90-day confiscation of young stunt riders’ motorcycles; parents liable for damage caused",
    "ru": "В Камбодже жестко взялись за юных дрифтеров и лихачей на мотоциклах",
@@ -581,12 +566,26 @@
    "src": "NBC to introduce Khmer Riel savings guarantee next year",
    "ru": "Вклады в национальной валюте Камбоджи получат государственную защиту",
    "at": "2026-12-19T20:00+07:00"
+  },
+  {
+   "src": "Man arrested for selling bank account to Telegram scammers",
+   "ru": "Продал свой банковский счет мошенникам в Telegram и попал под арест",
+   "at": "2026-12-20T08:00+07:00"
+  },
+  {
+   "src": "Ganzberg maker ordered to pay fine, drop ‘German Premium Beer’ claim",
+   "ru": "Знаменитое пиво Ganzberg больше не сможет называться немецким",
+   "at": "2026-12-20T08:00+07:00"
+  },
+  {
+   "src": "Dry, warm weekend forecast for Cambodia",
+   "ru": "Никаких дождей и жара до 34 градусов ждут жителей Камбоджи в эти выходные",
+   "at": "2026-12-20T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-19T20:00+07:00",
+ "last_run": "2026-12-20T08:00+07:00",
  "slots_done": [
-  "2026-12-10 08:00",
   "2026-12-10 14:00",
   "2026-12-10 20:00",
   "2026-12-11 08:00",
@@ -615,6 +614,7 @@
   "2026-12-18 20:00",
   "2026-12-19 08:00",
   "2026-12-19 14:00",
-  "2026-12-19 20:00"
+  "2026-12-19 20:00",
+  "2026-12-20 08:00"
  ]
 }
