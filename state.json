@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://phnompenhpost.com/national/thai-army-claims-wider-border-control-as-20000-cambodians-remain-displaced": "2026-12-11T06:32+07:00",
-  "https://t.me/thephnompenhpost/35208": "2026-12-11T06:32+07:00",
-  "https://t.me/thephnompenhpost/35209": "2026-12-11T06:32+07:00",
-  "https://phnompenhpost.com/national/anti-drug-department-woman-in-leaked-drug-use-video-not-interior-ministry-official": "2026-12-11T06:32+07:00",
-  "https://t.me/khmertimesbreakingnews/100336": "2026-12-11T06:32+07:00",
-  "https://khmertimeskh.com/502070648/kofi-boosts-production-capacity-with-the-official-launch-of-an-automated-coffee-roasting-enterprise": "2026-12-11T06:32+07:00",
   "https://khmertimeskh.com/502071150/nbc-sets-year-end-progress-deadline-for-apd-bank-to-repay-depositors": "2026-12-11T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100376": "2026-12-11T14:00+07:00",
   "https://phnompenhpost.com/national/90-day-confiscation-of-young-stunt-riders-motorcycles-parents-liable-for-damage-caused": "2026-12-11T14:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/100861": "2026-12-20T20:00+07:00",
   "https://khmertimeskh.com/502075919/phnom-penh-aims-to-launch-bicycle-and-e-bike-lanes-in-2027": "2026-12-20T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/100837": "2026-12-20T20:00+07:00",
-  "https://khmertimeskh.com/502075681/banking-microfinance-sectors-npl-ratio-rises-above-10-in-2026": "2026-12-20T20:00+07:00"
+  "https://khmertimeskh.com/502075681/banking-microfinance-sectors-npl-ratio-rises-above-10-in-2026": "2026-12-20T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100871": "2026-12-21T08:00+07:00",
+  "https://khmertimeskh.com/502076193/icg-warns-cambodia-thailand-ceasefire-at-risk-of-collapse": "2026-12-21T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100857": "2026-12-21T08:00+07:00",
+  "https://khmertimeskh.com/502075933/family-seeks-help-after-27-year-old-man-goes-missing-in-cambodia-for-three-months": "2026-12-21T08:00+07:00",
+  "https://khmertimeskh.com/502075879/cambodia-and-vietnam-plan-border-trade-infrastructure-upgrades": "2026-12-21T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100851": "2026-12-21T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Cambodia plans separate detention centre for juvenile gang offenders",
-   "ru": "В Камбодже откроют спецтюрьму для несовершеннолетних членов банд",
-   "at": "2026-12-12T06:55+07:00"
-  },
-  {
-   "src": "Westerdam cruise ship brings nearly 2,000 foreign tourists to Sihanoukville Port",
-   "ru": "Огромный круизный лайнер доставил тысячи туристов в Сиануквиль",
-   "at": "2026-12-12T06:55+07:00"
-  },
-  {
-   "src": "Burglars steal $50,000 from Phnom Penh factory safe",
-   "ru": "Дерзкое ограбление в столице: злоумышленники вскрыли сейф и забрали 50 тысяч долларов",
-   "at": "2026-12-12T14:00+07:00"
-  },
   {
    "src": "Cambodia deports 37 Thai nationals over illegal work",
    "ru": "Массовая депортация: из Камбоджи выслали группу нелегальных иностранных рабочих",
@@ -581,12 +566,26 @@
    "src": "Banking, microfinance sectors’ NPL ratio rises above 10% in 2026",
    "ru": "Финансовый сектор Камбоджи столкнулся с рекордным ростом невозврата долгов",
    "at": "2026-12-20T20:00+07:00"
+  },
+  {
+   "src": "ICG warns Cambodia-Thailand ceasefire at risk of collapse",
+   "ru": "Хрупкий мир под угрозой: на границе Камбоджи и Таиланда снова могут начаться бои",
+   "at": "2026-12-21T08:00+07:00"
+  },
+  {
+   "src": "Family seeks help after 27-year-old man goes missing in Cambodia for three months",
+   "ru": "Уехал и бесследно исчез: семья разыскивает пропавшего в Камбодже молодого парня",
+   "at": "2026-12-21T08:00+07:00"
+  },
+  {
+   "src": "Cambodia and Vietnam plan border trade infrastructure upgrades",
+   "ru": "Камбоджа и Вьетнам готовят масштабную модернизацию границ ради расширения торговли",
+   "at": "2026-12-21T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-20T20:00+07:00",
+ "last_run": "2026-12-21T08:00+07:00",
  "slots_done": [
-  "2026-12-11 08:00",
   "2026-12-11 14:00",
   "2026-12-11 20:00",
   "2026-12-12 08:00",
@@ -615,6 +614,7 @@
   "2026-12-19 20:00",
   "2026-12-20 08:00",
   "2026-12-20 14:00",
-  "2026-12-20 20:00"
+  "2026-12-20 20:00",
+  "2026-12-21 08:00"
  ]
 }
