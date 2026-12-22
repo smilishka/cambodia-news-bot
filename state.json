@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/100438": "2026-12-12T14:00+07:00",
-  "https://khmertimeskh.com?p=2071530": "2026-12-12T14:00+07:00",
-  "https://khmertimeskh.com?p=2071516": "2026-12-12T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100436": "2026-12-12T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100435": "2026-12-12T14:00+07:00",
-  "https://khmertimeskh.com?p=2071510": "2026-12-12T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100434": "2026-12-12T20:00+07:00",
   "https://khmertimeskh.com?p=2071491": "2026-12-12T20:00+07:00",
   "https://t.me/thephnompenhpost/35248": "2026-12-12T20:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/100893": "2026-12-22T08:00+07:00",
   "https://khmertimeskh.com/502076576/prey-vor-binh-hiep-cambodia-vietnam-market-opens-in-svay-rieng-to-strengthen-cross-border-trade-and-business-cooperation": "2026-12-22T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100895": "2026-12-22T08:00+07:00",
-  "https://khmertimeskh.com/502076584/serc-seeks-to-streamline-investor-access-to-csx-with-acleda-app": "2026-12-22T08:00+07:00"
+  "https://khmertimeskh.com/502076584/serc-seeks-to-streamline-investor-access-to-csx-with-acleda-app": "2026-12-22T08:00+07:00",
+  "https://khmertimeskh.com/502077250/foreigner-arrested-with-guns-9kg-of-assorted-narcotics": "2026-12-22T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100967": "2026-12-22T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100978": "2026-12-22T14:00+07:00",
+  "https://khmertimeskh.com/502077378/banks-plans-cybersecurity-safety-measures-in-response-to-threats-abc-says": "2026-12-22T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/100983": "2026-12-22T14:00+07:00",
+  "https://khmertimeskh.com/502077402/104-killed-in-road-accidents-in-20-days": "2026-12-22T14:00+07:00"
  },
  "recent": [
-  {
-   "src": "Almost 400 scam centres closed in Cambodia this year",
-   "ru": "Грандиозная зачистка: сотни мошеннических кол-центров ликвидированы",
-   "at": "2026-12-13T11:57+07:00"
-  },
-  {
-   "src": "Illegal cigarette factory raided",
-   "ru": "Полиция накрыла подпольное табачное производство прямо в столице",
-   "at": "2026-12-13T11:57+07:00"
-  },
-  {
-   "src": "220 Cambodians prevented from leaving Kingdom since October",
-   "ru": "Более двухсот граждан не выпустили из Камбоджи за последние два месяца",
-   "at": "2026-12-13T20:00+07:00"
-  },
   {
    "src": "Environment Ministry urges vigilance as dry season raises air pollution risks",
    "ru": "Сухой сезон несет скрытую угрозу для чистого воздуха в Камбодже",
@@ -581,12 +566,26 @@
    "src": "SERC seeks to streamline investor access to CSX with ACLEDA app",
    "ru": "Инвестировать в камбоджийские компании теперь можно через приложение",
    "at": "2026-12-22T08:00+07:00"
+  },
+  {
+   "src": "Foreigner arrested with guns, 9kg of assorted narcotics",
+   "ru": "Иностранца задержали в Бавете с целым арсеналом и килограммами наркотиков",
+   "at": "2026-12-22T14:00+07:00"
+  },
+  {
+   "src": "Banks plans cybersecurity safety measures in response to threats, ABC says",
+   "ru": "Банки Камбоджи готовят новые меры защиты клиентов из-за киберугроз",
+   "at": "2026-12-22T14:00+07:00"
+  },
+  {
+   "src": "104 killed in road accidents in 20 days",
+   "ru": "Страшная статистика на дорогах Камбоджи свыше ста погибших за двадцать дней",
+   "at": "2026-12-22T14:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-22T08:00+07:00",
+ "last_run": "2026-12-22T14:00+07:00",
  "slots_done": [
-  "2026-12-12 14:00",
   "2026-12-12 20:00",
   "2026-12-13 08:00",
   "2026-12-13 14:00",
@@ -615,6 +614,7 @@
   "2026-12-21 08:00",
   "2026-12-21 14:00",
   "2026-12-21 20:00",
-  "2026-12-22 08:00"
+  "2026-12-22 08:00",
+  "2026-12-22 14:00"
  ]
 }
