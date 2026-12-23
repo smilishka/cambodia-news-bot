@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/100459": "2026-12-13T20:00+07:00",
-  "https://khmertimeskh.com?p=2071805": "2026-12-13T20:00+07:00",
-  "https://khmertimeskh.com?p=2071841": "2026-12-13T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100460": "2026-12-13T20:00+07:00",
-  "https://khmertimeskh.com?p=2071848": "2026-12-13T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100462": "2026-12-13T20:00+07:00",
   "https://t.me/thephnompenhpost/35254": "2026-12-14T05:14+07:00",
   "https://phnompenhpost.com/lifestyle/three-ways-to-explore-siem-reaps-lotus-ponds-lake-communities-and-countryside": "2026-12-14T05:14+07:00",
   "https://khmertimeskh.com?p=2071777": "2026-12-14T05:14+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/101027": "2026-12-23T14:00+07:00",
   "https://khmertimeskh.com/502077497/koh-rong-ranks-among-the-worlds-best-beaches-putting-cambodias-island-tourism-in-the-spotlight": "2026-12-23T14:00+07:00",
   "https://khmertimeskh.com/502077966/police-vow-immediate-action-against-bodyguards-beating-a-peanut-seller-and-onlookers": "2026-12-23T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/101028": "2026-12-23T14:00+07:00"
+  "https://t.me/khmertimesbreakingnews/101028": "2026-12-23T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101076": "2026-12-23T20:00+07:00",
+  "https://khmertimeskh.com/502078313/cambodia-promotes-digital-immigration-services-to-facilitate-cross-border-travel": "2026-12-23T20:00+07:00",
+  "https://khmertimeskh.com/502078251/bassac-river-bridge-nears-90-completion": "2026-12-23T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101063": "2026-12-23T20:00+07:00",
+  "https://khmertimeskh.com/502077760/commerce-ministry-signs-deals-with-five-retailers-to-promote-local-products": "2026-12-23T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101037": "2026-12-23T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Drunk driver causes chaos in Phnom Penh",
-   "ru": "Пьяный водитель на элитном авто устроил тяжелую аварию в столице",
-   "at": "2026-12-14T20:00+07:00"
-  },
-  {
-   "src": "National Book Fair turns the page with 319 stalls",
-   "ru": "Сотни палаток и море гостей: в столице стартует масштабная ярмарка",
-   "at": "2026-12-14T20:00+07:00"
-  },
-  {
-   "src": "TUI Airways to launch seasonal Prague-Sihanoukville charter flights",
-   "ru": "Прямые рейсы из Европы на пляжи Сиануквиля запускает крупная авиакомпания",
-   "at": "2026-12-15T08:00+07:00"
-  },
   {
    "src": "Court detains 17, freezes nearly $500,000 after Pailin scam busts",
    "ru": "Суд Пномпеня арестовал 17 иностранцев и заморозил полмиллиона долларов",
@@ -581,12 +566,26 @@
    "src": "Police vow immediate action against bodyguards beating a peanut seller and onlookers",
    "ru": "В Пномпене телохранители избили продавца арахиса и прохожих",
    "at": "2026-12-23T14:00+07:00"
+  },
+  {
+   "src": "Cambodia promotes digital immigration services to facilitate cross-border travel",
+   "ru": "Камбоджа ускоряет цифровизацию пограничного контроля для путешественников",
+   "at": "2026-12-23T20:00+07:00"
+  },
+  {
+   "src": "Bassac River Bridge nears 90% completion",
+   "ru": "Новый мост через реку Бассак готов почти на 90 процентов и скоро откроется",
+   "at": "2026-12-23T20:00+07:00"
+  },
+  {
+   "src": "Commerce Ministry signs deals with five retailers to promote local products",
+   "ru": "Власти продвигают местные бренды на полки крупнейших супермаркетов страны",
+   "at": "2026-12-23T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-23T14:00+07:00",
+ "last_run": "2026-12-23T20:00+07:00",
  "slots_done": [
-  "2026-12-13 20:00",
   "2026-12-14 08:00",
   "2026-12-14 14:00",
   "2026-12-14 20:00",
@@ -615,6 +614,7 @@
   "2026-12-22 14:00",
   "2026-12-22 20:00",
   "2026-12-23 08:00",
-  "2026-12-23 14:00"
+  "2026-12-23 14:00",
+  "2026-12-23 20:00"
  ]
 }
