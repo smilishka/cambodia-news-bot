@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com?p=2071768": "2026-12-13T11:57+07:00",
-  "https://t.me/khmertimesbreakingnews/100454": "2026-12-13T11:57+07:00",
-  "https://t.me/khmertimesbreakingnews/100458": "2026-12-13T11:57+07:00",
-  "https://khmertimeskh.com?p=2071803": "2026-12-13T11:57+07:00",
-  "https://khmertimeskh.com?p=2071798": "2026-12-13T11:57+07:00",
-  "https://t.me/khmertimesbreakingnews/100457": "2026-12-13T11:57+07:00",
   "https://t.me/khmertimesbreakingnews/100459": "2026-12-13T20:00+07:00",
   "https://khmertimeskh.com?p=2071805": "2026-12-13T20:00+07:00",
   "https://khmertimeskh.com?p=2071841": "2026-12-13T20:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/100962": "2026-12-23T08:00+07:00",
   "https://khmertimeskh.com/502076942/phnom-penh-sets-bicycle-lanes-for-early-2027": "2026-12-23T08:00+07:00",
   "https://khmertimeskh.com/502077336/thai-influencer-who-threatened-cambodia-with-noise-and-sewage-faces-criminal-investigation": "2026-12-23T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100973": "2026-12-23T08:00+07:00"
+  "https://t.me/khmertimesbreakingnews/100973": "2026-12-23T08:00+07:00",
+  "https://khmertimeskh.com/502077833/bavet-deputy-governor-and-husband-arrested-over-alleged-scammer-rentals": "2026-12-23T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101020": "2026-12-23T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101027": "2026-12-23T14:00+07:00",
+  "https://khmertimeskh.com/502077497/koh-rong-ranks-among-the-worlds-best-beaches-putting-cambodias-island-tourism-in-the-spotlight": "2026-12-23T14:00+07:00",
+  "https://khmertimeskh.com/502077966/police-vow-immediate-action-against-bodyguards-beating-a-peanut-seller-and-onlookers": "2026-12-23T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101028": "2026-12-23T14:00+07:00"
  },
  "recent": [
-  {
-   "src": "Police arrest five over Kandal family killings",
-   "ru": "Спустя годы расследования полиция задержала убийц семьи в провинции Кандаль",
-   "at": "2026-12-14T14:00+07:00"
-  },
-  {
-   "src": "Cambodia’s 11-month trade surges 20.3% to nearly $70B",
-   "ru": "Внешняя торговля Камбоджи взлетела почти до 70 миллиардов долларов",
-   "at": "2026-12-14T14:00+07:00"
-  },
-  {
-   "src": "Employers encouraged to introduce five-and-a-half-day working week",
-   "ru": "В Камбодже крупному бизнесу предложили сократить привычную шестидневку",
-   "at": "2026-12-14T20:00+07:00"
-  },
   {
    "src": "Drunk driver causes chaos in Phnom Penh",
    "ru": "Пьяный водитель на элитном авто устроил тяжелую аварию в столице",
@@ -581,12 +566,26 @@
    "src": "Thai influencer, who threatened Cambodia with noise and sewage, faces criminal investigation",
    "ru": "Скандальный тайский блогер попал под специальное уголовное расследование",
    "at": "2026-12-23T08:00+07:00"
+  },
+  {
+   "src": "Bavet deputy governor and husband arrested over alleged scammer rentals",
+   "ru": "Замглавы города и ее мужа арестовали за помощь киберпреступникам",
+   "at": "2026-12-23T14:00+07:00"
+  },
+  {
+   "src": "Koh Rong Ranks Among the World’s Best Beaches, Putting Cambodia’s Island Tourism in the Spotlight",
+   "ru": "Камбоджийский остров вошел в топ-10 лучших пляжей мира",
+   "at": "2026-12-23T14:00+07:00"
+  },
+  {
+   "src": "Police vow immediate action against bodyguards beating a peanut seller and onlookers",
+   "ru": "В Пномпене телохранители избили продавца арахиса и прохожих",
+   "at": "2026-12-23T14:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-23T08:00+07:00",
+ "last_run": "2026-12-23T14:00+07:00",
  "slots_done": [
-  "2026-12-13 14:00",
   "2026-12-13 20:00",
   "2026-12-14 08:00",
   "2026-12-14 14:00",
@@ -615,6 +614,7 @@
   "2026-12-22 08:00",
   "2026-12-22 14:00",
   "2026-12-22 20:00",
-  "2026-12-23 08:00"
+  "2026-12-23 08:00",
+  "2026-12-23 14:00"
  ]
 }
