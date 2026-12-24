@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com/502072432/cambodia-deports-nearly-60000-foreign-nationals-in-11-months-nearly-20000-linked-to-online-scams": "2026-12-14T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100497": "2026-12-14T14:00+07:00",
-  "https://khmertimeskh.com/502072002/police-arrest-five-over-kandal-family-killings": "2026-12-14T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100494": "2026-12-14T14:00+07:00",
-  "https://khmertimeskh.com/502072000/cambodias-11-month-trade-surges-20-3-to-nearly-70b": "2026-12-14T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100472": "2026-12-14T14:00+07:00",
   "https://t.me/thephnompenhpost/35261": "2026-12-14T20:00+07:00",
   "https://phnompenhpost.com/business/employers-encouraged-to-introduce-five-and-a-half-day-working-week": "2026-12-14T20:00+07:00",
   "https://khmertimeskh.com/502072327/drunk-driver-causes-chaos-in-phnom-penh": "2026-12-14T20:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com/502077851/environment-ministry-warns-against-illegal-timber-trade-on-social-media": "2026-12-24T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/101055": "2026-12-24T08:00+07:00",
   "https://khmertimeskh.com?p=2078572": "2026-12-24T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/101088": "2026-12-24T08:00+07:00"
+  "https://t.me/khmertimesbreakingnews/101088": "2026-12-24T08:00+07:00",
+  "https://khmertimeskh.com/502078913/breaking-news-national-bank-of-cambodia-imposes-two-week-emergency-cap-on-khqr-and-interbank-transfers-amid-surge-in-cyberattacks": "2026-12-24T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101094": "2026-12-24T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101095": "2026-12-24T14:00+07:00",
+  "https://khmertimeskh.com/502078567/tycoons-bodyguard-arrested-over-brutal-assault-on-motorcyclist": "2026-12-24T14:00+07:00",
+  "https://khmertimeskh.com/502078535/siem-reap-airport-tolls-questioned-over-2-5km-walk": "2026-12-24T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101098": "2026-12-24T14:00+07:00"
  },
  "recent": [
-  {
-   "src": "Cambodia inaugurates National Road 48, strengthening connectivity and tourism in Koh Kong",
-   "ru": "В Камбодже торжественно открыли обновленную национальную трассу к Кох Конгу",
-   "at": "2026-12-15T14:00+07:00"
-  },
-  {
-   "src": "CGMC revokes 22 casino licences, suspends 27",
-   "ru": "Власти Камбоджи массово лишают лицензий и закрывают казино по всей стране",
-   "at": "2026-12-15T14:00+07:00"
-  },
-  {
-   "src": "Foreigner mistakenly pays $2,900 for tuk-tuk ride",
-   "ru": "Иностранец по ошибке заплатил $2900 за поездку на тук-туке",
-   "at": "2026-12-15T17:26+07:00"
-  },
   {
    "src": "Residents flee ammonia leak in Phnom Penh",
    "ru": "Жители Пномпеня спасаются от утечки аммиака",
@@ -581,12 +566,26 @@
    "src": "Battambang to showcase culinary heritage at Khmer Food Fair",
    "ru": "Грандиозный фестиваль кхмерской кухни пройдет в Баттамбанг",
    "at": "2026-12-24T08:00+07:00"
+  },
+  {
+   "src": "Breaking news: National Bank of Cambodia imposes two-week emergency cap on KHQR and interbank transfers amid surge in cyberattacks",
+   "ru": "Национальный банк Камбоджи срочно ограничил банковские переводы и платежи по KHQR",
+   "at": "2026-12-24T14:00+07:00"
+  },
+  {
+   "src": "Tycoon’s bodyguard arrested over brutal assault on motorcyclist",
+   "ru": "Охранник камбоджийского магната арестован за избиение мотоциклиста в Пномпене",
+   "at": "2026-12-24T14:00+07:00"
+  },
+  {
+   "src": "Siem Reap airport tolls questioned over 2.5km walk",
+   "ru": "Пассажиры идут пешком 2,5 км из аэропорта Сиемреапа из-за дорожных сборов",
+   "at": "2026-12-24T14:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-24T08:00+07:00",
+ "last_run": "2026-12-24T14:00+07:00",
  "slots_done": [
-  "2026-12-14 14:00",
   "2026-12-14 20:00",
   "2026-12-15 08:00",
   "2026-12-15 14:00",
@@ -615,6 +614,7 @@
   "2026-12-23 08:00",
   "2026-12-23 14:00",
   "2026-12-23 20:00",
-  "2026-12-24 08:00"
+  "2026-12-24 08:00",
+  "2026-12-24 14:00"
  ]
 }
