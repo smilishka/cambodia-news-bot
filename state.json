@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/thephnompenhpost/35261": "2026-12-14T20:00+07:00",
-  "https://phnompenhpost.com/business/employers-encouraged-to-introduce-five-and-a-half-day-working-week": "2026-12-14T20:00+07:00",
-  "https://khmertimeskh.com/502072327/drunk-driver-causes-chaos-in-phnom-penh": "2026-12-14T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100482": "2026-12-14T20:00+07:00",
-  "https://khmertimeskh.com/502072004/national-book-fair-turns-the-page-with-319-stalls": "2026-12-14T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100527": "2026-12-14T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/100532": "2026-12-15T08:00+07:00",
   "https://khmertimeskh.com/category/business": "2026-12-15T08:00+07:00",
   "https://t.me/thephnompenhpost/35266": "2026-12-15T08:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/101095": "2026-12-24T14:00+07:00",
   "https://khmertimeskh.com/502078567/tycoons-bodyguard-arrested-over-brutal-assault-on-motorcyclist": "2026-12-24T14:00+07:00",
   "https://khmertimeskh.com/502078535/siem-reap-airport-tolls-questioned-over-2-5km-walk": "2026-12-24T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/101098": "2026-12-24T14:00+07:00"
+  "https://t.me/khmertimesbreakingnews/101098": "2026-12-24T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101148": "2026-12-24T20:00+07:00",
+  "https://khmertimeskh.com/502079160/air-cambodia-launches-first-russia-flights-resumes-haikou-route-to-expand-international-connectivity": "2026-12-24T20:00+07:00",
+  "https://khmertimeskh.com/502079107/11-vietnamese-nationals-deported-over-immigration-and-drug-related-offences": "2026-12-24T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101131": "2026-12-24T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101151": "2026-12-24T20:00+07:00",
+  "https://khmertimeskh.com/502079169/border-closures-halt-nearly-3-billion-in-thai-cambodian-trade-anutin-says": "2026-12-24T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Residents flee ammonia leak in Phnom Penh",
-   "ru": "Жители Пномпеня спасаются от утечки аммиака",
-   "at": "2026-12-15T17:26+07:00"
-  },
-  {
-   "src": "Preah Sihanouk investment incentives attract $8.8B in projects over three years",
-   "ru": "Инвестиционные стимулы Преа Сианука привлекли $8,8 млрд в проекты за три года",
-   "at": "2026-12-15T17:26+07:00"
-  },
-  {
-   "src": "Ministry suggests ‘family code words’ to guard against AI voice scams",
-   "ru": "Мошенники подделывают голоса родных через ИИ: властями предложен способ защиты",
-   "at": "2026-12-16T08:00+07:00"
-  },
   {
    "src": "Cambodia-Korea Friendship bridge construction to begin next year",
    "ru": "Мост камбоджийско-корейской дружбы построят в Пномпене для борьбы с пробками",
@@ -581,12 +566,26 @@
    "src": "Siem Reap airport tolls questioned over 2.5km walk",
    "ru": "Пассажиры идут пешком 2,5 км из аэропорта Сиемреапа из-за дорожных сборов",
    "at": "2026-12-24T14:00+07:00"
+  },
+  {
+   "src": "Air Cambodia launches first Russia flights, resumes Haikou route to expand international connectivity",
+   "ru": "Исторический момент: Камбоджа запустила первые в истории регулярные рейсы в Россию",
+   "at": "2026-12-24T20:00+07:00"
+  },
+  {
+   "src": "11 Vietnamese nationals deported over immigration and drug-related offences",
+   "ru": "Жесткие меры иммиграции: из Камбоджи депортировали группу иностранцев за наркотики",
+   "at": "2026-12-24T20:00+07:00"
+  },
+  {
+   "src": "Border closures halt nearly $3 billion in Thai-Cambodian trade, Anutin says",
+   "ru": "Закрытие границ ударило по торговле: убытки между странами достигли трех миллиардов",
+   "at": "2026-12-24T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-24T14:00+07:00",
+ "last_run": "2026-12-24T20:00+07:00",
  "slots_done": [
-  "2026-12-14 20:00",
   "2026-12-15 08:00",
   "2026-12-15 14:00",
   "2026-12-15 20:00",
@@ -615,6 +614,7 @@
   "2026-12-23 14:00",
   "2026-12-23 20:00",
   "2026-12-24 08:00",
-  "2026-12-24 14:00"
+  "2026-12-24 14:00",
+  "2026-12-24 20:00"
  ]
 }
