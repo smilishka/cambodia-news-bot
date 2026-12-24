@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/thephnompenhpost/35254": "2026-12-14T05:14+07:00",
-  "https://phnompenhpost.com/lifestyle/three-ways-to-explore-siem-reaps-lotus-ponds-lake-communities-and-countryside": "2026-12-14T05:14+07:00",
-  "https://khmertimeskh.com?p=2071777": "2026-12-14T05:14+07:00",
-  "https://t.me/khmertimesbreakingnews/100456": "2026-12-14T05:14+07:00",
-  "https://khmertimeskh.com?p=2071881": "2026-12-14T05:14+07:00",
-  "https://t.me/khmertimesbreakingnews/100463": "2026-12-14T05:14+07:00",
   "https://khmertimeskh.com/502072432/cambodia-deports-nearly-60000-foreign-nationals-in-11-months-nearly-20000-linked-to-online-scams": "2026-12-14T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100497": "2026-12-14T14:00+07:00",
   "https://khmertimeskh.com/502072002/police-arrest-five-over-kandal-family-killings": "2026-12-14T14:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com/502078251/bassac-river-bridge-nears-90-completion": "2026-12-23T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/101063": "2026-12-23T20:00+07:00",
   "https://khmertimeskh.com/502077760/commerce-ministry-signs-deals-with-five-retailers-to-promote-local-products": "2026-12-23T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/101037": "2026-12-23T20:00+07:00"
+  "https://t.me/khmertimesbreakingnews/101037": "2026-12-23T20:00+07:00",
+  "https://phnompenhpost.com/nssf-explains-higher-contribution-ceiling-following-social-media-criticism": "2026-12-24T08:00+07:00",
+  "https://t.me/thephnompenhpost/35386": "2026-12-24T08:00+07:00",
+  "https://khmertimeskh.com/502077851/environment-ministry-warns-against-illegal-timber-trade-on-social-media": "2026-12-24T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101055": "2026-12-24T08:00+07:00",
+  "https://khmertimeskh.com?p=2078572": "2026-12-24T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101088": "2026-12-24T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Court detains 17, freezes nearly $500,000 after Pailin scam busts",
-   "ru": "Суд Пномпеня арестовал 17 иностранцев и заморозил полмиллиона долларов",
-   "at": "2026-12-15T08:00+07:00"
-  },
-  {
-   "src": "Government rules out widening Bavet road, following residents’ appeal",
-   "ru": "Власти Камбоджи отказались расширять трассу у границы после жалоб жителей",
-   "at": "2026-12-15T08:00+07:00"
-  },
-  {
-   "src": "AMK Bank reports cyber hack attempt on online platform",
-   "ru": "Популярный банк в Камбодже экстренно отключил онлайн-сервисы из-за хакеров",
-   "at": "2026-12-15T14:00+07:00"
-  },
   {
    "src": "Cambodia inaugurates National Road 48, strengthening connectivity and tourism in Koh Kong",
    "ru": "В Камбодже торжественно открыли обновленную национальную трассу к Кох Конгу",
@@ -581,12 +566,26 @@
    "src": "Commerce Ministry signs deals with five retailers to promote local products",
    "ru": "Власти продвигают местные бренды на полки крупнейших супермаркетов страны",
    "at": "2026-12-23T20:00+07:00"
+  },
+  {
+   "src": "NSSF explains higher contribution ceiling, following social media criticism",
+   "ru": "Почему выросли взносы в фонд соцобеспечения в Камбодже",
+   "at": "2026-12-24T08:00+07:00"
+  },
+  {
+   "src": "Environment Ministry warns against illegal timber trade on social media",
+   "ru": "Минприроды Камбоджи грозит тюрьмой за покупку древесины в соцсетях",
+   "at": "2026-12-24T08:00+07:00"
+  },
+  {
+   "src": "Battambang to showcase culinary heritage at Khmer Food Fair",
+   "ru": "Грандиозный фестиваль кхмерской кухни пройдет в Баттамбанг",
+   "at": "2026-12-24T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-23T20:00+07:00",
+ "last_run": "2026-12-24T08:00+07:00",
  "slots_done": [
-  "2026-12-14 08:00",
   "2026-12-14 14:00",
   "2026-12-14 20:00",
   "2026-12-15 08:00",
@@ -615,6 +614,7 @@
   "2026-12-22 20:00",
   "2026-12-23 08:00",
   "2026-12-23 14:00",
-  "2026-12-23 20:00"
+  "2026-12-23 20:00",
+  "2026-12-24 08:00"
  ]
 }
