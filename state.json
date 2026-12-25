@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/100532": "2026-12-15T08:00+07:00",
-  "https://khmertimeskh.com/category/business": "2026-12-15T08:00+07:00",
-  "https://t.me/thephnompenhpost/35266": "2026-12-15T08:00+07:00",
-  "https://phnompenhpost.com/national/court-detains-17-freezes-nearly-500000-after-pailin-scam-busts": "2026-12-15T08:00+07:00",
-  "https://phnompenhpost.com/national/government-rules-out-widening-bavet-road-following-residents-appeal": "2026-12-15T08:00+07:00",
-  "https://t.me/thephnompenhpost/35256": "2026-12-15T08:00+07:00",
   "https://khmertimeskh.com/502072673/amk-bank-reports-cyber-hack-attempt-on-online-platform": "2026-12-15T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100543": "2026-12-15T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100572": "2026-12-15T14:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com/502079107/11-vietnamese-nationals-deported-over-immigration-and-drug-related-offences": "2026-12-24T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/101131": "2026-12-24T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/101151": "2026-12-24T20:00+07:00",
-  "https://khmertimeskh.com/502079169/border-closures-halt-nearly-3-billion-in-thai-cambodian-trade-anutin-says": "2026-12-24T20:00+07:00"
+  "https://khmertimeskh.com/502079169/border-closures-halt-nearly-3-billion-in-thai-cambodian-trade-anutin-says": "2026-12-24T20:00+07:00",
+  "https://khmertimeskh.com/502079325/russia-acknowledges-dozens-of-cambodians-serving-in-its-military-says-they-knowingly-signed-contracts": "2026-12-25T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101163": "2026-12-25T08:00+07:00",
+  "https://khmertimeskh.com/502079068/new-direct-flights-connect-south-korea-with-siem-reap": "2026-12-25T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101127": "2026-12-25T08:00+07:00",
+  "https://t.me/thephnompenhpost/35396": "2026-12-25T08:00+07:00",
+  "https://phnompenhpost.com/national/laos-nationals-detained-over-wildlife-trafficking-in-srepok-sanctuary": "2026-12-25T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Cambodia-Korea Friendship bridge construction to begin next year",
-   "ru": "Мост камбоджийско-корейской дружбы построят в Пномпене для борьбы с пробками",
-   "at": "2026-12-16T08:00+07:00"
-  },
-  {
-   "src": "A Very Factory Christmas: Celebrate Cambodian Creativity and Community Spirit",
-   "ru": "Трехдневный рождественский фестиваль с бесплатным входом пройдет в Пномпене",
-   "at": "2026-12-16T08:00+07:00"
-  },
-  {
-   "src": "£20,000 reward offered for information on British man ‘missing in Cambodia’",
-   "ru": "За информацию об исчезнувшем в Пномпене иностранце объявлена огромная награда",
-   "at": "2026-12-16T13:08+07:00"
-  },
   {
    "src": "Laos Mobile, 5 Cambodian security firms sanctioned by US",
    "ru": "США ввели жесткие санкции против охранных компаний и организаций в Камбодже",
@@ -581,12 +566,26 @@
    "src": "Border closures halt nearly $3 billion in Thai-Cambodian trade, Anutin says",
    "ru": "Закрытие границ ударило по торговле: убытки между странами достигли трех миллиардов",
    "at": "2026-12-24T20:00+07:00"
+  },
+  {
+   "src": "Russia acknowledges dozens of Cambodians serving in its military, says they knowingly signed contracts",
+   "ru": "Россия официально подтвердила участие камбоджийцев в военном конфликте",
+   "at": "2026-12-25T08:00+07:00"
+  },
+  {
+   "src": "New direct flights connect South Korea with Siem Reap",
+   "ru": "Запущены новые прямые авиарейсы между Южной Кореей и Сиемреапом",
+   "at": "2026-12-25T08:00+07:00"
+  },
+  {
+   "src": "Laos nationals detained over wildlife trafficking in Srepok sanctuary",
+   "ru": "Граждан Лаоса отправили под арест за поджог заповедника в Камбодже",
+   "at": "2026-12-25T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-24T20:00+07:00",
+ "last_run": "2026-12-25T08:00+07:00",
  "slots_done": [
-  "2026-12-15 08:00",
   "2026-12-15 14:00",
   "2026-12-15 20:00",
   "2026-12-16 08:00",
@@ -615,6 +614,7 @@
   "2026-12-23 20:00",
   "2026-12-24 08:00",
   "2026-12-24 14:00",
-  "2026-12-24 20:00"
+  "2026-12-24 20:00",
+  "2026-12-25 08:00"
  ]
 }
