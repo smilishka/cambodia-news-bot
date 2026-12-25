@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/100545": "2026-12-15T17:26+07:00",
-  "https://khmertimeskh.com/502073025/foreigner-mistakenly-pays-2900-for-tuk-tuk-ride": "2026-12-15T17:26+07:00",
-  "https://khmertimeskh.com/502073064/residents-flee-ammonia-leak-in-phnom-penh": "2026-12-15T17:26+07:00",
-  "https://t.me/khmertimesbreakingnews/100549": "2026-12-15T17:26+07:00",
-  "https://khmertimeskh.com/502073041/preah-sihanouk-investment-incentives-attract-8-8b-in-projects-over-three-years": "2026-12-15T17:26+07:00",
-  "https://t.me/khmertimesbreakingnews/100553": "2026-12-15T17:26+07:00",
   "https://t.me/thephnompenhpost/35281": "2026-12-16T08:00+07:00",
   "https://phnompenhpost.com/national/ministry-suggests-family-code-words-to-guard-against-ai-voice-scams": "2026-12-16T08:00+07:00",
   "https://khmertimeskh.com/502073240/cambodia-korea-friendship-bridge-construction-to-begin-next-year": "2026-12-16T08:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com/502079562/cambodia-braces-for-cold-wave-as-temperatures-drop-to-16-degrees": "2026-12-25T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/101184": "2026-12-25T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/101170": "2026-12-25T14:00+07:00",
-  "https://khmertimeskh.com/502079308/chaktomuk-walk-street-to-open-for-four-day-new-year-celebration": "2026-12-25T14:00+07:00"
+  "https://khmertimeskh.com/502079308/chaktomuk-walk-street-to-open-for-four-day-new-year-celebration": "2026-12-25T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101208": "2026-12-25T20:00+07:00",
+  "https://khmertimeskh.com/502079670/closing-time-for-cambodias-last-7-eleven-stores": "2026-12-25T20:00+07:00",
+  "https://khmertimeskh.com/502079881/cambodia-deports-60-indonesian-nationals-over-illegal-stay-and-employment": "2026-12-25T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101220": "2026-12-25T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101204": "2026-12-25T20:00+07:00",
+  "https://khmertimeskh.com?p=2079296": "2026-12-25T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Cambodia’s Koh Rong ranks ninth among World’s 50 Best Beaches in 2026",
-   "ru": "Камбоджийский остров Ко Ронг попал в десятку лучших пляжей мира",
-   "at": "2026-12-16T18:57+07:00"
-  },
-  {
-   "src": "Extreme heat warning issued for Cambodia",
-   "ru": "Жителей Камбоджи предупредили об экстремальной жаре почти до сорока градусов",
-   "at": "2026-12-16T18:57+07:00"
-  },
-  {
-   "src": "Cambodia deports 468 foreign nationals from 24 countries in 15 days",
-   "ru": "Массовая зачистка: сотни иностранцев высланы из Камбоджи всего за две недели",
-   "at": "2026-12-17T08:00+07:00"
-  },
   {
    "src": "Govt invests $40 million to boost Siem Reap tourism",
    "ru": "Власти Камбоджи вложат 40 миллионов долларов в спасение туризма в Сиемреапе",
@@ -581,12 +566,26 @@
    "src": "Chaktomuk Walk Street to open for four-day New Year celebration",
    "ru": "В столице Камбоджи откроют четырехдневный пешеходный бульвар к Новому году",
    "at": "2026-12-25T14:00+07:00"
+  },
+  {
+   "src": "Closing time for Cambodia’s last 7-Eleven stores",
+   "ru": "В Камбодже окончательно закрылись все магазины 7-Eleven",
+   "at": "2026-12-25T20:00+07:00"
+  },
+  {
+   "src": "Cambodia deports 60 Indonesian nationals over illegal stay and employment",
+   "ru": "Массовая депортация: Камбоджу принудительно покинули 60 иностранцев",
+   "at": "2026-12-25T20:00+07:00"
+  },
+  {
+   "src": "Kingdom’s draft virtual asset law receives in-principle approval",
+   "ru": "В Камбодже готовят масштабное регулирование виртуальных активов",
+   "at": "2026-12-25T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-25T14:00+07:00",
+ "last_run": "2026-12-25T20:00+07:00",
  "slots_done": [
-  "2026-12-15 20:00",
   "2026-12-16 08:00",
   "2026-12-16 14:00",
   "2026-12-16 20:00",
@@ -615,6 +614,7 @@
   "2026-12-24 14:00",
   "2026-12-24 20:00",
   "2026-12-25 08:00",
-  "2026-12-25 14:00"
+  "2026-12-25 14:00",
+  "2026-12-25 20:00"
  ]
 }
