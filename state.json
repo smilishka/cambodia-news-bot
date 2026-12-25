@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com/502072673/amk-bank-reports-cyber-hack-attempt-on-online-platform": "2026-12-15T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100543": "2026-12-15T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100572": "2026-12-15T14:00+07:00",
-  "https://khmertimeskh.com/502073143/cambodia-inaugurates-national-road-48-strengthening-connectivity-and-tourism-in-koh-kong": "2026-12-15T14:00+07:00",
-  "https://khmertimeskh.com/502072671/cgmc-revokes-22-casino-licences-suspends-27": "2026-12-15T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100541": "2026-12-15T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100545": "2026-12-15T17:26+07:00",
   "https://khmertimeskh.com/502073025/foreigner-mistakenly-pays-2900-for-tuk-tuk-ride": "2026-12-15T17:26+07:00",
   "https://khmertimeskh.com/502073064/residents-flee-ammonia-leak-in-phnom-penh": "2026-12-15T17:26+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com/502079068/new-direct-flights-connect-south-korea-with-siem-reap": "2026-12-25T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/101127": "2026-12-25T08:00+07:00",
   "https://t.me/thephnompenhpost/35396": "2026-12-25T08:00+07:00",
-  "https://phnompenhpost.com/national/laos-nationals-detained-over-wildlife-trafficking-in-srepok-sanctuary": "2026-12-25T08:00+07:00"
+  "https://phnompenhpost.com/national/laos-nationals-detained-over-wildlife-trafficking-in-srepok-sanctuary": "2026-12-25T08:00+07:00",
+  "https://khmertimeskh.com/502079622/authorities-raid-suspected-online-scam-operation-arrest-76-foreign-nationals-in-chamkar-mon-district": "2026-12-25T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101176": "2026-12-25T14:00+07:00",
+  "https://khmertimeskh.com/502079562/cambodia-braces-for-cold-wave-as-temperatures-drop-to-16-degrees": "2026-12-25T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101184": "2026-12-25T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101170": "2026-12-25T14:00+07:00",
+  "https://khmertimeskh.com/502079308/chaktomuk-walk-street-to-open-for-four-day-new-year-celebration": "2026-12-25T14:00+07:00"
  },
  "recent": [
-  {
-   "src": "Laos Mobile, 5 Cambodian security firms sanctioned by US",
-   "ru": "США ввели жесткие санкции против охранных компаний и организаций в Камбодже",
-   "at": "2026-12-16T13:09+07:00"
-  },
-  {
-   "src": "Police target crash-prone roads with speed cameras",
-   "ru": "На дорогах Камбоджи массово устанавливают новые камеры фиксации скорости",
-   "at": "2026-12-16T13:09+07:00"
-  },
-  {
-   "src": "Chinese scammers arrested, drugs, firearm seized in Phnom Penh raids",
-   "ru": "Крупный рейд в Пномпене: задержаны 17 скамеров, изъяты наркотики и пистолет",
-   "at": "2026-12-16T18:57+07:00"
-  },
   {
    "src": "Cambodia’s Koh Rong ranks ninth among World’s 50 Best Beaches in 2026",
    "ru": "Камбоджийский остров Ко Ронг попал в десятку лучших пляжей мира",
@@ -581,12 +566,26 @@
    "src": "Laos nationals detained over wildlife trafficking in Srepok sanctuary",
    "ru": "Граждан Лаоса отправили под арест за поджог заповедника в Камбодже",
    "at": "2026-12-25T08:00+07:00"
+  },
+  {
+   "src": "Authorities raid suspected online scam operation, arrest 76 foreign nationals in Chamkar Mon district",
+   "ru": "В Пномпене накрыли скам-центр и задержали 76 иностранных граждан",
+   "at": "2026-12-25T14:00+07:00"
+  },
+  {
+   "src": "Cambodia braces for cold wave as temperatures drop to 16 degrees",
+   "ru": "В Камбоджу идут аномальные холода: температура воздуха опустится до 16 градусов",
+   "at": "2026-12-25T14:00+07:00"
+  },
+  {
+   "src": "Chaktomuk Walk Street to open for four-day New Year celebration",
+   "ru": "В столице Камбоджи откроют четырехдневный пешеходный бульвар к Новому году",
+   "at": "2026-12-25T14:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-25T08:00+07:00",
+ "last_run": "2026-12-25T14:00+07:00",
  "slots_done": [
-  "2026-12-15 14:00",
   "2026-12-15 20:00",
   "2026-12-16 08:00",
   "2026-12-16 14:00",
@@ -615,6 +614,7 @@
   "2026-12-24 08:00",
   "2026-12-24 14:00",
   "2026-12-24 20:00",
-  "2026-12-25 08:00"
+  "2026-12-25 08:00",
+  "2026-12-25 14:00"
  ]
 }
