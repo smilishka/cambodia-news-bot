@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://phnompenhpost.com/national/chinese-scammers-arrested-drugs-firearm-seized-in-phnom-penh-raids": "2026-12-16T18:57+07:00",
-  "https://t.me/thephnompenhpost/35292": "2026-12-16T18:57+07:00",
-  "https://t.me/khmertimesbreakingnews/100646": "2026-12-16T18:57+07:00",
-  "https://khmertimeskh.com/502073952/cambodias-koh-rong-ranks-ninth-among-worlds-50-best-beaches-in-2026": "2026-12-16T18:57+07:00",
-  "https://khmertimeskh.com/502073940/extreme-heat-warning-issued-for-cambodia": "2026-12-16T18:57+07:00",
-  "https://t.me/khmertimesbreakingnews/100641": "2026-12-16T18:57+07:00",
   "https://khmertimeskh.com/502073923/cambodia-deports-468-foreign-nationals-from-24-countries-in-15-days": "2026-12-17T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100645": "2026-12-17T08:00+07:00",
   "https://khmertimeskh.com/502074153/govt-invests-40-million-to-boost-siem-reap-tourism": "2026-12-17T08:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/101244": "2026-12-26T14:00+07:00",
   "https://khmertimeskh.com?p=2079985": "2026-12-26T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/101248": "2026-12-26T14:00+07:00",
-  "https://khmertimeskh.com?p=2080021": "2026-12-26T14:00+07:00"
+  "https://khmertimeskh.com?p=2080021": "2026-12-26T14:00+07:00",
+  "https://phnompenhpost.com/national/kampong-thom-reports-decline-in-forestry-crimes-13-detained-timber-seized": "2026-12-26T20:00+07:00",
+  "https://t.me/thephnompenhpost/35418": "2026-12-26T20:00+07:00",
+  "https://khmertimeskh.com/502079961/siem-reap-welcomes-169-passengers-on-new-south-korea-direct-flight": "2026-12-26T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101239": "2026-12-26T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101245": "2026-12-26T20:00+07:00",
+  "https://khmertimeskh.com?p=2080006": "2026-12-26T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Road accidents kill 79 people in first 15 days of December",
-   "ru": "Смертельная статистика на дорогах Камбоджи: почти 80 погибших за полмесяца",
-   "at": "2026-12-17T20:00+07:00"
-  },
-  {
-   "src": "Cambodia and Russia eye development of new vehicle assembly factory",
-   "ru": "Российские автомобили камбоджийской сборки: стороны обсуждают новый завод",
-   "at": "2026-12-17T20:00+07:00"
-  },
-  {
-   "src": "Cambodia raids 1,018 online scam sites, arrests over 32,000 and freezes over $300 million",
-   "ru": "Масштабная облава в Камбодже: тысячи арестов и сотни миллионов долларов",
-   "at": "2026-12-18T08:00+07:00"
-  },
   {
    "src": "Northeast monsoon brings cool nights and foggy mornings",
    "ru": "Туманы и прохладные ночи: в Камбоджу идет мощный северо-восточный муссон",
@@ -581,12 +566,26 @@
    "src": "Thailand arrests four nationals over $8.8 million Cambodia-based gambling ring",
    "ru": "В Бангкоке арестовали тайцев за онлайн-казино из Камбоджи на 8.8 миллиона долларов",
    "at": "2026-12-26T14:00+07:00"
+  },
+  {
+   "src": "Kampong Thom reports decline in forestry crimes; 13 detained, timber seized",
+   "ru": "Масштабная зачистка: в провинции Кампхонтхом задержаны 13 лесных нарушителей",
+   "at": "2026-12-26T20:00+07:00"
+  },
+  {
+   "src": "Siem Reap welcomes 169 passengers on new South Korea direct flight",
+   "ru": "Новый южнокорейский рейс доставил туристов прямо к храмам Сиемреапа",
+   "at": "2026-12-26T20:00+07:00"
+  },
+  {
+   "src": "Dry, mild weather forecast for Cambodia until Monday",
+   "ru": "Освежающий бриз и сухая погода: метеорологи поделились прогнозом на выходные",
+   "at": "2026-12-26T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-26T14:00+07:00",
+ "last_run": "2026-12-26T20:00+07:00",
  "slots_done": [
-  "2026-12-16 20:00",
   "2026-12-17 08:00",
   "2026-12-17 14:00",
   "2026-12-17 20:00",
@@ -615,6 +614,7 @@
   "2026-12-25 14:00",
   "2026-12-25 20:00",
   "2026-12-26 08:00",
-  "2026-12-26 14:00"
+  "2026-12-26 14:00",
+  "2026-12-26 20:00"
  ]
 }
