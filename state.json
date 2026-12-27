@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/thephnompenhpost/35318": "2026-12-17T20:00+07:00",
-  "https://phnompenhpost.com/business/hopes-high-that-cambodia-uk-aviation-agreement-will-boost-tourism-trade": "2026-12-17T20:00+07:00",
-  "https://khmertimeskh.com/502074606/road-accidents-kill-79-people-in-first-15-days-of-december": "2026-12-17T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100695": "2026-12-17T20:00+07:00",
-  "https://khmertimeskh.com/502074643/cambodia-and-russia-eye-development-of-new-vehicle-assembly-factory": "2026-12-17T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100698": "2026-12-17T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/100710": "2026-12-18T08:00+07:00",
   "https://khmertimeskh.com/502074665/cambodia-raids-1018-online-scam-sites-arrests-over-32000-and-freezes-over-300-million": "2026-12-18T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100748": "2026-12-18T08:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com?p=2080192": "2026-12-27T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/101260": "2026-12-27T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/101264": "2026-12-27T14:00+07:00",
-  "https://khmertimeskh.com?p=2080227": "2026-12-27T14:00+07:00"
+  "https://khmertimeskh.com?p=2080227": "2026-12-27T14:00+07:00",
+  "https://khmertimeskh.com?p=2080184": "2026-12-27T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101259": "2026-12-27T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101257": "2026-12-27T20:00+07:00",
+  "https://khmertimeskh.com?p=2080166": "2026-12-27T20:00+07:00",
+  "https://phnompenhpost.com/business/chip-mong-breaks-ground-on-5-hectare-ican-international-school-campus-at-grand-landmark-271-plans-expansion-to-two-more-communities": "2026-12-27T20:00+07:00",
+  "https://t.me/thephnompenhpost/35420": "2026-12-27T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Russian diplomats, Cambodian royals celebrate ties through football",
-   "ru": "Российские дипломаты и члены королевской семьи Камбоджи сошлись на футбольном поле",
-   "at": "2026-12-18T20:00+07:00"
-  },
-  {
-   "src": "Bassac River Bridge project reaches 88.33% completion",
-   "ru": "Важнейший мост через реку Бассак готов почти на девяносто процентов",
-   "at": "2026-12-18T20:00+07:00"
-  },
-  {
-   "src": "Asset confiscation on way: Cambodia eyes January hearings in Prince Group, other scam cases",
-   "ru": "Суды над крупнейшими скам-сетями и Prince Group могут начаться уже в январе",
-   "at": "2026-12-19T08:00+07:00"
-  },
   {
    "src": "Sihanoukville kicks off 12th Sea Festival celebrating blue economy",
    "ru": "В провинции Преа Сианук стартовал двенадцатый Морской фестиваль",
@@ -581,12 +566,26 @@
    "src": "Dry weather brings lows of 16°C nationwide",
    "ru": "Неожиданное похолодание в Камбодже: температура опустится до 16 градусов",
    "at": "2026-12-27T14:00+07:00"
+  },
+  {
+   "src": "NBC halts online account openings and lifts merchant KHQR limits",
+   "ru": "Национальный банк Камбоджи срочно ограничил онлайн-операции из-за киберугроз",
+   "at": "2026-12-27T20:00+07:00"
+  },
+  {
+   "src": "Seabourn Encore brings 580 tourists to Sihanoukville",
+   "ru": "Роскошный лайнер привез сотни иностранных туристов в порт Сиануквиля",
+   "at": "2026-12-27T20:00+07:00"
+  },
+  {
+   "src": "Chip Mong Breaks Ground on 5-Hectare iCAN International School Campus at Grand Landmark 271, Plans Expansion to Two More Communities",
+   "ru": "В Пномпене начали строить гигантский международный кампус за 100 миллионов долларов",
+   "at": "2026-12-27T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-27T14:00+07:00",
+ "last_run": "2026-12-27T20:00+07:00",
  "slots_done": [
-  "2026-12-17 20:00",
   "2026-12-18 08:00",
   "2026-12-18 14:00",
   "2026-12-18 20:00",
@@ -615,6 +614,7 @@
   "2026-12-26 14:00",
   "2026-12-26 20:00",
   "2026-12-27 08:00",
-  "2026-12-27 14:00"
+  "2026-12-27 14:00",
+  "2026-12-27 20:00"
  ]
 }
