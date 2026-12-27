@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com/502073923/cambodia-deports-468-foreign-nationals-from-24-countries-in-15-days": "2026-12-17T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100645": "2026-12-17T08:00+07:00",
-  "https://khmertimeskh.com/502074153/govt-invests-40-million-to-boost-siem-reap-tourism": "2026-12-17T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100673": "2026-12-17T08:00+07:00",
-  "https://phnompenhpost.com/business/gs25-koreas-cvs-meta-retail-and-kpbiz-sign-10-year-strategic-partnership-to-develop-20-gs25-stores-in-kampot-province": "2026-12-17T08:00+07:00",
-  "https://t.me/thephnompenhpost/35299": "2026-12-17T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100694": "2026-12-17T14:00+07:00",
   "https://khmertimeskh.com/502074515/scam-villa-was-rented-from-deputy-governors-husband-say-police": "2026-12-17T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/100686": "2026-12-17T14:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com/502079961/siem-reap-welcomes-169-passengers-on-new-south-korea-direct-flight": "2026-12-26T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/101239": "2026-12-26T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/101245": "2026-12-26T20:00+07:00",
-  "https://khmertimeskh.com?p=2080006": "2026-12-26T20:00+07:00"
+  "https://khmertimeskh.com?p=2080006": "2026-12-26T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101254": "2026-12-27T08:00+07:00",
+  "https://khmertimeskh.com?p=2080142": "2026-12-27T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101246": "2026-12-27T08:00+07:00",
+  "https://khmertimeskh.com?p=2080011": "2026-12-27T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101258": "2026-12-27T08:00+07:00",
+  "https://khmertimeskh.com?p=2080178": "2026-12-27T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Northeast monsoon brings cool nights and foggy mornings",
-   "ru": "Туманы и прохладные ночи: в Камбоджу идет мощный северо-восточный муссон",
-   "at": "2026-12-18T08:00+07:00"
-  },
-  {
-   "src": "GDT hosts workshop to guide businesses on 2026 income tax declarations",
-   "ru": "Налоговая служба Камбоджи проводит обучающий семинар для владельцев бизнеса",
-   "at": "2026-12-18T08:00+07:00"
-  },
-  {
-   "src": "Ganzberg ordered to stop calling product ‘German Premium Beer’",
-   "ru": "Популярное пиво Ganzberg лишили статуса немецкого премиума",
-   "at": "2026-12-18T12:58+07:00"
-  },
   {
    "src": "3 foreigners arrested in Phnom Penh scam raids",
    "ru": "Масштабные облавы на скамеров в Пномпене закончились арестами иностранцев",
@@ -581,12 +566,26 @@
    "src": "Dry, mild weather forecast for Cambodia until Monday",
    "ru": "Освежающий бриз и сухая погода: метеорологи поделились прогнозом на выходные",
    "at": "2026-12-26T20:00+07:00"
+  },
+  {
+   "src": "MEF extends real estate capital gains tax deadline to 2029",
+   "ru": "Отсрочка по налогам: в Камбодже заморозили важный платеж для владельцев недвижимости",
+   "at": "2026-12-27T08:00+07:00"
+  },
+  {
+   "src": "Woman dies after jumping from Takhmao bridge",
+   "ru": "Трагедия на мосту: молодая женщина погибла после падения в воду в провинции Кандаль",
+   "at": "2026-12-27T08:00+07:00"
+  },
+  {
+   "src": "Battambang marks new year with Khmer food, shows and fireworks",
+   "ru": "Праздник вкуса: Баттамбанг масштабно встретит Новый год грандиозным фестивалем еды",
+   "at": "2026-12-27T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-26T20:00+07:00",
+ "last_run": "2026-12-27T08:00+07:00",
  "slots_done": [
-  "2026-12-17 08:00",
   "2026-12-17 14:00",
   "2026-12-17 20:00",
   "2026-12-18 08:00",
@@ -615,6 +614,7 @@
   "2026-12-25 20:00",
   "2026-12-26 08:00",
   "2026-12-26 14:00",
-  "2026-12-26 20:00"
+  "2026-12-26 20:00",
+  "2026-12-27 08:00"
  ]
 }
