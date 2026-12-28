@@ -179,24 +179,15 @@
   "https://t.me/khmertimesbreakingnews/101289": "2026-12-28T20:00+07:00",
   "https://khmertimeskh.com/502080697/koh-kong-hit-by-worst-high-tide-flooding-in-over-10-years-submerging-roads-bridges-and-hundreds-of-homes": "2026-12-28T20:00+07:00",
   "https://khmertimeskh.com/502080514/govt-delays-capital-gains-tax-on-property-sales-until-2029": "2026-12-28T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/101309": "2026-12-28T20:00+07:00"
+  "https://t.me/khmertimesbreakingnews/101309": "2026-12-28T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101325": "2026-12-29T06:02+07:00",
+  "https://khmertimeskh.com/502080886/interior-ministry-clarifies-arrest-of-two-south-koreans-over-illegal-worker-recruitment": "2026-12-29T06:02+07:00",
+  "https://khmertimeskh.com/502080502/sihanoukville-deep-sea-port-terminal-targets-may-launch": "2026-12-29T06:02+07:00",
+  "https://t.me/khmertimesbreakingnews/101314": "2026-12-29T06:02+07:00",
+  "https://khmertimeskh.com/502080575/police-warn-of-mule-account-scams": "2026-12-29T06:02+07:00",
+  "https://t.me/khmertimesbreakingnews/101287": "2026-12-29T06:02+07:00"
  },
  "recent": [
-  {
-   "src": "Ganzberg maker ordered to pay fine, drop ‘German Premium Beer’ claim",
-   "ru": "Знаменитое пиво Ganzberg больше не сможет называться немецким",
-   "at": "2026-12-20T08:00+07:00"
-  },
-  {
-   "src": "Dry, warm weekend forecast for Cambodia",
-   "ru": "Никаких дождей и жара до 34 градусов ждут жителей Камбоджи в эти выходные",
-   "at": "2026-12-20T08:00+07:00"
-  },
-  {
-   "src": "Sihanoukville receives direct Czech flights, plans Poland and Romania routes for 2027",
-   "ru": "В Сиануквиль запустили прямые рейсы из Европы: туристов повезут из Праги",
-   "at": "2026-12-20T12:41+07:00"
-  },
   {
    "src": "Chinese man arrested at hospital over suspected murder of Cambodian girlfriend in Phnom Penh",
    "ru": "В Пномпене иностранца задержали в больнице по подозрению в убийстве девушки",
@@ -581,12 +572,26 @@
    "src": "Govt delays capital gains tax on property sales until 2029",
    "ru": "Правительство Камбоджи отложило введение налога на прирост капитала",
    "at": "2026-12-28T20:00+07:00"
+  },
+  {
+   "src": "Interior Ministry clarifies arrest of two South Koreans over illegal worker recruitment",
+   "ru": "Двух южнокорейцев задержали в Камбодже за вербовку нелегальных рабочих",
+   "at": "2026-12-29T06:02+07:00"
+  },
+  {
+   "src": "Sihanoukville deep-sea port terminal targets May launch",
+   "ru": "Морской порт Сиануквиля готовится к запуску глубоководного терминала",
+   "at": "2026-12-29T06:02+07:00"
+  },
+  {
+   "src": "Police warn of mule account scams",
+   "ru": "МВД Камбоджи предупреждает об опасности передачи своих банковских карт",
+   "at": "2026-12-29T06:02+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-28T20:00+07:00",
+ "last_run": "2026-12-29T06:02+07:00",
  "slots_done": [
-  "2026-12-19 08:00",
   "2026-12-19 14:00",
   "2026-12-19 20:00",
   "2026-12-20 08:00",
@@ -615,6 +620,7 @@
   "2026-12-27 20:00",
   "2026-12-28 08:00",
   "2026-12-28 14:00",
-  "2026-12-28 20:00"
+  "2026-12-28 20:00",
+  "2026-12-29 08:00"
  ]
 }
