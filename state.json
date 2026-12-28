@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/100764": "2026-12-18T20:00+07:00",
-  "https://khmertimeskh.com/502075152/in-pictures-14-arrested-in-gambling-raid-on-shopping-mall": "2026-12-18T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100804": "2026-12-18T20:00+07:00",
-  "https://khmertimeskh.com/502074850/russian-diplomats-cambodian-royals-celebrate-ties-through-football": "2026-12-18T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100774": "2026-12-18T20:00+07:00",
-  "https://khmertimeskh.com/502075327/bassac-river-bridge-project-reaches-88-33-completion": "2026-12-18T20:00+07:00",
   "https://phnompenhpost.com/national/asset-confiscation-on-way-cambodia-eyes-january-hearings-in-prince-group-other-scam-cases": "2026-12-19T08:00+07:00",
   "https://t.me/thephnompenhpost/35334": "2026-12-19T08:00+07:00",
   "https://khmertimeskh.com?p=2075528": "2026-12-19T08:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/101303": "2026-12-28T14:00+07:00",
   "https://khmertimeskh.com/502080824/cambodia-drafts-pricing-rules-for-ride-hailing-apps": "2026-12-28T14:00+07:00",
   "https://khmertimeskh.com/502080837/direct-prague-flight-brings-305-tourists-to-sihanoukville": "2026-12-28T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/101304": "2026-12-28T14:00+07:00"
+  "https://t.me/khmertimesbreakingnews/101304": "2026-12-28T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101339": "2026-12-28T20:00+07:00",
+  "https://khmertimeskh.com?p=2081042": "2026-12-28T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101289": "2026-12-28T20:00+07:00",
+  "https://khmertimeskh.com/502080697/koh-kong-hit-by-worst-high-tide-flooding-in-over-10-years-submerging-roads-bridges-and-hundreds-of-homes": "2026-12-28T20:00+07:00",
+  "https://khmertimeskh.com/502080514/govt-delays-capital-gains-tax-on-property-sales-until-2029": "2026-12-28T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101309": "2026-12-28T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Australian man charged over alleged child sexual exploitation in Cambodia",
-   "ru": "Австралиец предстал перед судом за растление детей в Камбодже",
-   "at": "2026-12-19T20:00+07:00"
-  },
-  {
-   "src": "NBC to introduce Khmer Riel savings guarantee next year",
-   "ru": "Вклады в национальной валюте Камбоджи получат государственную защиту",
-   "at": "2026-12-19T20:00+07:00"
-  },
-  {
-   "src": "Man arrested for selling bank account to Telegram scammers",
-   "ru": "Продал свой банковский счет мошенникам в Telegram и попал под арест",
-   "at": "2026-12-20T08:00+07:00"
-  },
   {
    "src": "Ganzberg maker ordered to pay fine, drop ‘German Premium Beer’ claim",
    "ru": "Знаменитое пиво Ganzberg больше не сможет называться немецким",
@@ -581,12 +566,26 @@
    "src": "Direct Prague flight brings 305 tourists to Sihanoukville",
    "ru": "Прямой рейс из Праги доставил в Сиануквиль 305 туристов",
    "at": "2026-12-28T14:00+07:00"
+  },
+  {
+   "src": "Reservations now open for Gordon Ramsay Burger Phnom Penh",
+   "ru": "Легендарный шеф Гордон Рамзи открывает свой первый ресторан в ЮВА",
+   "at": "2026-12-28T20:00+07:00"
+  },
+  {
+   "src": "Koh Kong hit by worst high-tide flooding in over 10 years, submerging roads, bridges and hundreds of homes",
+   "ru": "Провинция Кох Конг переживает сильнейшее приливное наводнение за 10 лет",
+   "at": "2026-12-28T20:00+07:00"
+  },
+  {
+   "src": "Govt delays capital gains tax on property sales until 2029",
+   "ru": "Правительство Камбоджи отложило введение налога на прирост капитала",
+   "at": "2026-12-28T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-28T14:00+07:00",
+ "last_run": "2026-12-28T20:00+07:00",
  "slots_done": [
-  "2026-12-18 20:00",
   "2026-12-19 08:00",
   "2026-12-19 14:00",
   "2026-12-19 20:00",
@@ -615,6 +614,7 @@
   "2026-12-27 14:00",
   "2026-12-27 20:00",
   "2026-12-28 08:00",
-  "2026-12-28 14:00"
+  "2026-12-28 14:00",
+  "2026-12-28 20:00"
  ]
 }
