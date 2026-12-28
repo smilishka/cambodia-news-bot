@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/100710": "2026-12-18T08:00+07:00",
-  "https://khmertimeskh.com/502074665/cambodia-raids-1018-online-scam-sites-arrests-over-32000-and-freezes-over-300-million": "2026-12-18T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100748": "2026-12-18T08:00+07:00",
-  "https://khmertimeskh.com/502075084/northeast-monsoon-brings-cool-nights-and-foggy-mornings": "2026-12-18T08:00+07:00",
-  "https://khmertimeskh.com/502074369/gdt-hosts-workshop-to-guide-businesses-on-2026-income-tax-declarations": "2026-12-18T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100712": "2026-12-18T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100759": "2026-12-18T12:58+07:00",
   "https://khmertimeskh.com/502075119/ganzberg-ordered-to-stop-calling-product-german-premium-beer": "2026-12-18T12:58+07:00",
   "https://khmertimeskh.com/502075228/3-foreigners-arrested-in-phnom-penh-scam-raids": "2026-12-18T12:58+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/101257": "2026-12-27T20:00+07:00",
   "https://khmertimeskh.com?p=2080166": "2026-12-27T20:00+07:00",
   "https://phnompenhpost.com/business/chip-mong-breaks-ground-on-5-hectare-ican-international-school-campus-at-grand-landmark-271-plans-expansion-to-two-more-communities": "2026-12-27T20:00+07:00",
-  "https://t.me/thephnompenhpost/35420": "2026-12-27T20:00+07:00"
+  "https://t.me/thephnompenhpost/35420": "2026-12-27T20:00+07:00",
+  "https://khmertimeskh.com?p=2080351": "2026-12-28T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101274": "2026-12-28T08:00+07:00",
+  "https://khmertimeskh.com?p=2080594": "2026-12-28T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101276": "2026-12-28T08:00+07:00",
+  "https://khmertimeskh.com?p=2080312": "2026-12-28T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101269": "2026-12-28T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Sihanoukville kicks off 12th Sea Festival celebrating blue economy",
-   "ru": "В провинции Преа Сианук стартовал двенадцатый Морской фестиваль",
-   "at": "2026-12-19T08:00+07:00"
-  },
-  {
-   "src": "Cambodia launches instant stock trading accounts to attract investors",
-   "ru": "Инвестировать станет проще: в Камбодже запустили мгновенное открытие счетов",
-   "at": "2026-12-19T08:00+07:00"
-  },
-  {
-   "src": "Father arrested after hacking son to death with axe",
-   "ru": "Семейная ссора в Баттамбанге закончилась жестокой расправой с топором",
-   "at": "2026-12-19T12:44+07:00"
-  },
   {
    "src": "Cambodia to seize billions of dollars in scam assets next year",
    "ru": "Власти Камбоджи намерены конфисковать миллиарды долларов у организаторов скама",
@@ -581,12 +566,26 @@
    "src": "Chip Mong Breaks Ground on 5-Hectare iCAN International School Campus at Grand Landmark 271, Plans Expansion to Two More Communities",
    "ru": "В Пномпене начали строить гигантский международный кампус за 100 миллионов долларов",
    "at": "2026-12-27T20:00+07:00"
+  },
+  {
+   "src": "Siem Reap airport investor warns of bankruptcy over toll fees",
+   "ru": "Инвестор нового аэропорта Сиемреапа предупредил об угрозе банкротства",
+   "at": "2026-12-28T08:00+07:00"
+  },
+  {
+   "src": "Cambodia to mark 28th Peace Day",
+   "ru": "В Камбодже готовятся отметить 28-й национальный День мира",
+   "at": "2026-12-28T08:00+07:00"
+  },
+  {
+   "src": "NSSF pays $10m in pensions to nearly 11,000 retirees since 2023",
+   "ru": "Пенсионный фонд Камбоджи выплатил пенсионерам около 10 миллионов долларов",
+   "at": "2026-12-28T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-27T20:00+07:00",
+ "last_run": "2026-12-28T08:00+07:00",
  "slots_done": [
-  "2026-12-18 08:00",
   "2026-12-18 14:00",
   "2026-12-18 20:00",
   "2026-12-19 08:00",
@@ -615,6 +614,7 @@
   "2026-12-26 20:00",
   "2026-12-27 08:00",
   "2026-12-27 14:00",
-  "2026-12-27 20:00"
+  "2026-12-27 20:00",
+  "2026-12-28 08:00"
  ]
 }
