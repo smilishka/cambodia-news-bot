@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/100825": "2026-12-20T08:00+07:00",
-  "https://khmertimeskh.com/502075590/man-arrested-for-selling-bank-account-to-telegram-scammers-2": "2026-12-20T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100844": "2026-12-20T08:00+07:00",
-  "https://khmertimeskh.com/502075855/ganzberg-maker-ordered-to-pay-fine-drop-german-premium-beer-claim": "2026-12-20T08:00+07:00",
-  "https://khmertimeskh.com/502075594/dry-warm-weekend-forecast-for-cambodia": "2026-12-20T08:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100826": "2026-12-20T08:00+07:00",
   "https://khmertimeskh.com/502075924/sihanoukville-receives-direct-czech-flights-plans-poland-and-romania-routes-for-2027": "2026-12-20T12:41+07:00",
   "https://t.me/khmertimesbreakingnews/100856": "2026-12-20T12:41+07:00",
   "https://t.me/khmertimesbreakingnews/100859": "2026-12-20T12:41+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/101364": "2026-12-29T20:00+07:00",
   "https://khmertimeskh.com/502081153/electricity-tariff-schedule-for-2027-released": "2026-12-29T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/101365": "2026-12-29T20:00+07:00",
-  "https://khmertimeskh.com/502081532/acu-sends-26-corruption-cases-to-court-as-more-than-21000-officials-declare-assets-in-2026": "2026-12-29T20:00+07:00"
+  "https://khmertimeskh.com/502081532/acu-sends-26-corruption-cases-to-court-as-more-than-21000-officials-declare-assets-in-2026": "2026-12-29T20:00+07:00",
+  "https://khmertimeskh.com/502081475/two-arrested-in-takeo-guesthouse-drug-and-weapon-raid": "2026-12-30T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101363": "2026-12-30T08:00+07:00",
+  "https://khmertimeskh.com/502081545/pochentong-public-park-sets-flat-rate-parking-fees": "2026-12-30T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101370": "2026-12-30T08:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101376": "2026-12-30T08:00+07:00",
+  "https://khmertimeskh.com/502081141/cambodia-us-advance-open-skies-deal-with-atlas-air-designation": "2026-12-30T08:00+07:00"
  },
  "recent": [
-  {
-   "src": "Family seeks help after 27-year-old man goes missing in Cambodia for three months",
-   "ru": "Уехал и бесследно исчез: семья разыскивает пропавшего в Камбодже молодого парня",
-   "at": "2026-12-21T08:00+07:00"
-  },
-  {
-   "src": "Cambodia and Vietnam plan border trade infrastructure upgrades",
-   "ru": "Камбоджа и Вьетнам готовят масштабную модернизацию границ ради расширения торговли",
-   "at": "2026-12-21T08:00+07:00"
-  },
-  {
-   "src": "41 arrested in Pailin casino raid",
-   "ru": "В Пайлине полиция штурмом взяла казино и задержала десятки иностранцев",
-   "at": "2026-12-21T14:00+07:00"
-  },
   {
    "src": "New Phnom Penh-Haikou flight launched",
    "ru": "Из Пномпеня запустили прямые рейсы на популярный китайский остров Хайнань",
@@ -581,12 +566,26 @@
    "src": "ACU sends 26 corruption cases to court as more than 21,000 officials declare assets in 2026",
    "ru": "Десятки чиновников под судом: Антикоррупционный комитет Камбоджи подвел итоги",
    "at": "2026-12-29T20:00+07:00"
+  },
+  {
+   "src": "Two arrested in Takeo guesthouse drug and weapon raid",
+   "ru": "Ночной рейд в гестхаусе провинции Такео закончился захватом оружия",
+   "at": "2026-12-30T08:00+07:00"
+  },
+  {
+   "src": "Pochentong Public Park sets flat-rate parking fees",
+   "ru": "Стоянка без ограничений по времени: в новом парке утвердили тарифы",
+   "at": "2026-12-30T08:00+07:00"
+  },
+  {
+   "src": "Cambodia, US advance Open Skies deal with Atlas Air designation",
+   "ru": "США и Камбоджа делают важный шаг в развитии прямых авиаперевозок",
+   "at": "2026-12-30T08:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-29T20:00+07:00",
+ "last_run": "2026-12-30T08:00+07:00",
  "slots_done": [
-  "2026-12-20 08:00",
   "2026-12-20 14:00",
   "2026-12-20 20:00",
   "2026-12-21 08:00",
@@ -615,6 +614,7 @@
   "2026-12-28 20:00",
   "2026-12-29 08:00",
   "2026-12-29 14:00",
-  "2026-12-29 20:00"
+  "2026-12-29 20:00",
+  "2026-12-30 08:00"
  ]
 }
