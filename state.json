@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://t.me/khmertimesbreakingnews/100885": "2026-12-21T14:00+07:00",
-  "https://khmertimeskh.com/502076452/41-arrested-in-pailin-casino-raid": "2026-12-21T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100887": "2026-12-21T14:00+07:00",
-  "https://khmertimeskh.com/502076468/new-phnom-penh-haikou-flight-launched": "2026-12-21T14:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100896": "2026-12-21T14:00+07:00",
-  "https://khmertimeskh.com/502076595/cambodia-china-friendship-mekong-kratie-bridge-to-open-on-january-5": "2026-12-21T14:00+07:00",
   "https://khmertimeskh.com/502076463/man-torched-family-home-after-being-refused-10000-riel-loan": "2026-12-21T20:00+07:00",
   "https://t.me/khmertimesbreakingnews/100886": "2026-12-21T20:00+07:00",
   "https://phnompenhpost.com/direct-prague-sihanoukville-flight-tipped-to-boost-european-tourism": "2026-12-21T20:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/101484": "2026-12-31T08:00+07:00",
   "https://khmertimeskh.com/502082606/cambodias-external-debt-drops-to-19-6b-in-2025-world-bank-reports": "2026-12-31T08:00+07:00",
   "https://t.me/thephnompenhpost/35454": "2026-12-31T08:00+07:00",
-  "https://phnompenhpost.com/national/thai-brands-lose-share-as-prolonged-border-dispute-forces-cambodian-economy-to-adapt": "2026-12-31T08:00+07:00"
+  "https://phnompenhpost.com/national/thai-brands-lose-share-as-prolonged-border-dispute-forces-cambodian-economy-to-adapt": "2026-12-31T08:00+07:00",
+  "https://khmertimeskh.com/502082869/cambodian-family-speaks-of-father-recruited-to-fight-for-russia-now-missing-for-8-months": "2026-12-31T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101499": "2026-12-31T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101512": "2026-12-31T14:00+07:00",
+  "https://khmertimeskh.com/502082554/us-embassy-launches-online-portal-to-report-visa-fraud": "2026-12-31T14:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101492": "2026-12-31T14:00+07:00",
+  "https://khmertimeskh.com/502082549/ex-koh-kong-customs-chief-jailed-seven-years-for-abuse-of-power": "2026-12-31T14:00+07:00"
  },
  "recent": [
-  {
-   "src": "Banks plans cybersecurity safety measures in response to threats, ABC says",
-   "ru": "Банки Камбоджи готовят новые меры защиты клиентов из-за киберугроз",
-   "at": "2026-12-22T14:00+07:00"
-  },
-  {
-   "src": "104 killed in road accidents in 20 days",
-   "ru": "Страшная статистика на дорогах Камбоджи свыше ста погибших за двадцать дней",
-   "at": "2026-12-22T14:00+07:00"
-  },
-  {
-   "src": "Scam-linked South Korean criminals deported from Cambodia",
-   "ru": "Масштабная депортация: из Камбоджи выслали десятки корейцев",
-   "at": "2026-12-22T20:00+07:00"
-  },
   {
    "src": "Cambodia, South Korea’s KDIC reach deal on Camko City",
    "ru": "Многолетний тупик позади: прорыв в проекте Camko City",
@@ -581,12 +566,26 @@
    "src": "Thai brands lose share as prolonged border dispute forces Cambodian economy to adapt",
    "ru": "Затянувшийся конфликт на границе заставляет тайский бизнес закрываться в Камбодже",
    "at": "2026-12-31T08:00+07:00"
+  },
+  {
+   "src": "Cambodian family speaks of father recruited to fight for Russia, now missing for 8 months",
+   "ru": "Камбоджийский отец уехал на заработки в Россию и пропал без вести на восемь месяцев",
+   "at": "2026-12-31T14:00+07:00"
+  },
+  {
+   "src": "US embassy launches online portal to report visa fraud",
+   "ru": "Посольство США открыло специальный онлайн-портал для жалоб на визовое мошенничество",
+   "at": "2026-12-31T14:00+07:00"
+  },
+  {
+   "src": "Ex-Koh Kong customs chief jailed seven years for abuse of power",
+   "ru": "Бывший начальник таможни в Кох Конге получил семь лет тюрьмы за злоупотребления",
+   "at": "2026-12-31T14:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-31T08:00+07:00",
+ "last_run": "2026-12-31T14:00+07:00",
  "slots_done": [
-  "2026-12-21 14:00",
   "2026-12-21 20:00",
   "2026-12-22 08:00",
   "2026-12-22 14:00",
@@ -615,6 +614,7 @@
   "2026-12-30 08:00",
   "2026-12-30 14:00",
   "2026-12-30 20:00",
-  "2026-12-31 08:00"
+  "2026-12-31 08:00",
+  "2026-12-31 14:00"
  ]
 }
