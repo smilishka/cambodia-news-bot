@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://khmertimeskh.com/502076463/man-torched-family-home-after-being-refused-10000-riel-loan": "2026-12-21T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100886": "2026-12-21T20:00+07:00",
-  "https://phnompenhpost.com/direct-prague-sihanoukville-flight-tipped-to-boost-european-tourism": "2026-12-21T20:00+07:00",
-  "https://t.me/thephnompenhpost/35346": "2026-12-21T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100912": "2026-12-21T20:00+07:00",
-  "https://khmertimeskh.com/502076666/commerce-ministry-sets-new-fuel-prices-6": "2026-12-21T20:00+07:00",
   "https://khmertimeskh.com/502076158/authorities-bust-36-cross-border-drug-trafficking-cases": "2026-12-22T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100916": "2026-12-22T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100893": "2026-12-22T08:00+07:00",
@@ -179,24 +173,15 @@
   "https://t.me/khmertimesbreakingnews/101512": "2026-12-31T14:00+07:00",
   "https://khmertimeskh.com/502082554/us-embassy-launches-online-portal-to-report-visa-fraud": "2026-12-31T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/101492": "2026-12-31T14:00+07:00",
-  "https://khmertimeskh.com/502082549/ex-koh-kong-customs-chief-jailed-seven-years-for-abuse-of-power": "2026-12-31T14:00+07:00"
+  "https://khmertimeskh.com/502082549/ex-koh-kong-customs-chief-jailed-seven-years-for-abuse-of-power": "2026-12-31T14:00+07:00",
+  "https://khmertimeskh.com/502083200/sar-sokha-warns-against-abusing-foreign-resident-system": "2026-12-31T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101540": "2026-12-31T20:00+07:00",
+  "https://t.me/thephnompenhpost/35474": "2026-12-31T20:00+07:00",
+  "https://phnompenhpost.com/business/annual-tax-declarations-payments-begin-january-1": "2026-12-31T20:00+07:00",
+  "https://khmertimeskh.com/502083021/suspected-counterfeiter-wanted-by-interpol-arrested-in-kep": "2026-12-31T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101506": "2026-12-31T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Cambodia, South Korea’s KDIC reach deal on Camko City",
-   "ru": "Многолетний тупик позади: прорыв в проекте Camko City",
-   "at": "2026-12-22T20:00+07:00"
-  },
-  {
-   "src": "ACU files charges against 'ID Poor bandit' over unauthorised issuance of social benefit cards",
-   "ru": "Раздавал льготы налево и направо: в Сиемреапе поймали мошенника",
-   "at": "2026-12-22T20:00+07:00"
-  },
-  {
-   "src": "Nearly 29,000 arrested, over 8 tonnes of drugs seized in 11 months",
-   "ru": "Масштабные облавы по всей Камбодже: тысячи задержанных и тонны изъятого яда",
-   "at": "2026-12-23T08:00+07:00"
-  },
   {
    "src": "Phnom Penh sets bicycle lanes for early 2027",
    "ru": "В Пномпене готовят масштабные изменения для велосипедистов и электробайков",
@@ -581,12 +566,26 @@
    "src": "Ex-Koh Kong customs chief jailed seven years for abuse of power",
    "ru": "Бывший начальник таможни в Кох Конге получил семь лет тюрьмы за злоупотребления",
    "at": "2026-12-31T14:00+07:00"
+  },
+  {
+   "src": "Sar Sokha warns against abusing foreign resident system",
+   "ru": "Глава МВД Камбоджи выступил с жестким предупреждением к полиции из-за иностранцев",
+   "at": "2026-12-31T20:00+07:00"
+  },
+  {
+   "src": "Annual tax declarations, payments begin January 1",
+   "ru": "Налогоплательщиков в Камбодже обязали подать декларации и заплатить три вида налогов",
+   "at": "2026-12-31T20:00+07:00"
+  },
+  {
+   "src": "Suspected counterfeiter wanted by Interpol arrested in Kep",
+   "ru": "В Кепе полиция схватила фальшивомонетчика по международному запросу Интерпола",
+   "at": "2026-12-31T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2026-12-31T14:00+07:00",
+ "last_run": "2026-12-31T20:00+07:00",
  "slots_done": [
-  "2026-12-21 20:00",
   "2026-12-22 08:00",
   "2026-12-22 14:00",
   "2026-12-22 20:00",
@@ -615,6 +614,7 @@
   "2026-12-30 14:00",
   "2026-12-30 20:00",
   "2026-12-31 08:00",
-  "2026-12-31 14:00"
+  "2026-12-31 14:00",
+  "2026-12-31 20:00"
  ]
 }
