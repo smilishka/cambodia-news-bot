@@ -1,11 +1,5 @@
 {
  "posted": {
-  "https://phnompenhpost.com/scam-linked-south-korean-criminals-deported-from-cambodia": "2026-12-22T20:00+07:00",
-  "https://t.me/thephnompenhpost/35363": "2026-12-22T20:00+07:00",
-  "https://khmertimeskh.com/502076914/cambodia-south-koreas-kdic-reach-deal-on-camko-city": "2026-12-22T20:00+07:00",
-  "https://t.me/khmertimesbreakingnews/100961": "2026-12-22T20:00+07:00",
-  "https://phnompenhpost.com/acu-files-charges-against-id-poor-bandit-over-unauthorised-issuance-of-social-benefit-cards": "2026-12-22T20:00+07:00",
-  "https://t.me/thephnompenhpost/35361": "2026-12-22T20:00+07:00",
   "https://khmertimeskh.com/502076940/nearly-29000-arrested-over-8-tonnes-of-drugs-seized-in-11-months": "2026-12-23T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100977": "2026-12-23T08:00+07:00",
   "https://t.me/khmertimesbreakingnews/100962": "2026-12-23T08:00+07:00",
@@ -179,24 +173,15 @@
   "https://khmertimeskh.com/502083404/kingdoms-212-minimum-wage-takes-effect-today": "2027-01-01T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/101565": "2027-01-01T14:00+07:00",
   "https://t.me/khmertimesbreakingnews/101582": "2027-01-01T14:00+07:00",
-  "https://khmertimeskh.com/502083698/apd-bank-issues-update-on-depositor-payouts": "2027-01-01T14:00+07:00"
+  "https://khmertimeskh.com/502083698/apd-bank-issues-update-on-depositor-payouts": "2027-01-01T14:00+07:00",
+  "https://khmertimeskh.com/502083692/29-indonesians-deported-from-cambodia": "2027-01-01T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101579": "2027-01-01T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101603": "2027-01-01T20:00+07:00",
+  "https://khmertimeskh.com/502083882/cambodia-receives-91-nationals-from-thai-authorities-at-poipet-border-crossing": "2027-01-01T20:00+07:00",
+  "https://khmertimeskh.com/502083429/public-sector-pay-and-allowances-rise-for-2027": "2027-01-01T20:00+07:00",
+  "https://t.me/khmertimesbreakingnews/101580": "2027-01-01T20:00+07:00"
  },
  "recent": [
-  {
-   "src": "Bassac River Bridge nears 90% completion",
-   "ru": "Новый мост через реку Бассак готов почти на 90 процентов и скоро откроется",
-   "at": "2026-12-23T20:00+07:00"
-  },
-  {
-   "src": "Commerce Ministry signs deals with five retailers to promote local products",
-   "ru": "Власти продвигают местные бренды на полки крупнейших супермаркетов страны",
-   "at": "2026-12-23T20:00+07:00"
-  },
-  {
-   "src": "NSSF explains higher contribution ceiling, following social media criticism",
-   "ru": "Почему выросли взносы в фонд соцобеспечения в Камбодже",
-   "at": "2026-12-24T08:00+07:00"
-  },
   {
    "src": "Environment Ministry warns against illegal timber trade on social media",
    "ru": "Минприроды Камбоджи грозит тюрьмой за покупку древесины в соцсетях",
@@ -581,12 +566,26 @@
    "src": "APD bank issues update on depositor payouts",
    "ru": "Азиатско-Тихоокеанский банк поделился хорошими новостями для вкладчиков",
    "at": "2027-01-01T14:00+07:00"
+  },
+  {
+   "src": "29 Indonesians deported from Cambodia",
+   "ru": "Крупная депортация из Камбоджи: десятки иностранцев отправлены на родину",
+   "at": "2027-01-01T20:00+07:00"
+  },
+  {
+   "src": "Cambodia receives 91 nationals from Thai authorities at Poipet border crossing",
+   "ru": "Таиланд массово возвращает нелегалов: на границе в Пойпете передали десятки людей",
+   "at": "2027-01-01T20:00+07:00"
+  },
+  {
+   "src": "Public-sector pay and allowances rise for 2027",
+   "ru": "С нового года в Камбодже повышают зарплаты и выплаты государственному сектору",
+   "at": "2027-01-01T20:00+07:00"
   }
  ],
  "pinned_message_id": null,
- "last_run": "2027-01-01T14:00+07:00",
+ "last_run": "2027-01-01T20:00+07:00",
  "slots_done": [
-  "2026-12-22 20:00",
   "2026-12-23 08:00",
   "2026-12-23 14:00",
   "2026-12-23 20:00",
@@ -615,6 +614,7 @@
   "2026-12-31 14:00",
   "2026-12-31 20:00",
   "2027-01-01 08:00",
-  "2027-01-01 14:00"
+  "2027-01-01 14:00",
+  "2027-01-01 20:00"
  ]
 }
